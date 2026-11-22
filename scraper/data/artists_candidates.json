@@ -40,6 +40,16 @@
     "sample": "Awakenings EXO - Colombia · Bogota"
   },
   {
+    "name": "anamē",
+    "key": "aname",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Miss Bashful (Live) Full Venue Takeover · New York"
+  },
+  {
     "name": "Batu",
     "key": "batu",
     "events": 2,
@@ -50,24 +60,14 @@
     "sample": "Sónar 2027 · Barcelona"
   },
   {
-    "name": "Bibi Seck",
-    "key": "bibiseck",
+    "name": "Brawther",
+    "key": "brawther",
     "events": 2,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Brunello",
-    "key": "brunello",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Time Warp NYC 2026 · New York"
+    "sample": "FUSE 18th Birthday w/ Enzo Siragusa b2b Rossi., Luciano, Marsolo, Rees"
   },
   {
     "name": "Bushbaby",
@@ -90,16 +90,6 @@
     "sample": "fabric: Craig Richards (All Night Long) · London"
   },
   {
-    "name": "DESIREE",
-    "key": "desiree",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Time Warp Mexico 2026 · Mexico City"
-  },
-  {
     "name": "Donato Dozzy",
     "key": "donatodozzy",
     "events": 2,
@@ -118,6 +108,16 @@
     ],
     "onRA": true,
     "sample": "Snowbombing 2027 · Mayrhofen"
+  },
+  {
+    "name": "Gabrielle Kwarteng",
+    "key": "gabriellekwarteng",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Gerd Janson",
@@ -180,16 +180,6 @@
     "sample": "fabric: DJ Seinfeld, Luke Alessi, Gerd Janson + more TBA · London"
   },
   {
-    "name": "Miss Bashful",
-    "key": "missbashful",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Miss Bashful (Live) Full Venue Takeover · New York"
-  },
-  {
     "name": "NTO",
     "key": "nto",
     "events": 2,
@@ -210,16 +200,6 @@
     "sample": "Hamdi FC vs. Austin · Austin"
   },
   {
-    "name": "Paco Osuna",
-    "key": "pacoosuna",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
-  },
-  {
     "name": "Planetary Assault Systems",
     "key": "planetaryassaultsystems",
     "events": 2,
@@ -228,6 +208,27 @@
     ],
     "onRA": true,
     "sample": "Awakenings EXO - Colombia · Bogota"
+  },
+  {
+    "name": "Rhadoo",
+    "key": "rhadoo",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Samm",
+    "key": "samm",
+    "events": 2,
+    "sources": [
+      "ra",
+      "songkick"
+    ],
+    "onRA": true,
+    "sample": "Samm (BE) @ Outernet Live (previously Here at Outernet) · London"
   },
   {
     "name": "southstar",
@@ -280,6 +281,16 @@
     "sample": "CTM 2027: Surging · Berlin"
   },
   {
+    "name": "A Guy Called Gerald",
+    "key": "aguycalledgerald",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Abel Ramos",
     "key": "abelramos",
     "events": 1,
@@ -300,24 +311,34 @@
     "sample": "Awakenings EXO - Colombia · Bogota"
   },
   {
-    "name": "acidheaven",
-    "key": "acidheaven",
+    "name": "adamine",
+    "key": "adamine",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "SubHarmonic: Adam F [LIVE] - Circles Revisited Tour · Liverpool"
   },
   {
-    "name": "Adi",
-    "key": "adi",
+    "name": "Admo",
+    "key": "admo",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Afro Pupo",
+    "key": "afropupo",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
   },
   {
     "name": "Ahadadream",
@@ -340,6 +361,16 @@
     "sample": "MIX TOKYO DJ PARTY 'NEO' · Tokyo"
   },
   {
+    "name": "Airwolf Paradise",
+    "key": "airwolfparadise",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Night Trip: Noizu, Airwolf Paradise, Galo · Los Angeles"
+  },
+  {
     "name": "Akalex",
     "key": "akalex",
     "events": 1,
@@ -360,6 +391,16 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
+    "name": "Albion Street Music",
+    "key": "albionstreetmusic",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Alex Clap",
     "key": "alexclap",
     "events": 1,
@@ -367,7 +408,27 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+  },
+  {
+    "name": "Alexander Skancke",
+    "key": "alexanderskancke",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Alexia",
+    "key": "alexia",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Alien Communications",
@@ -400,16 +461,6 @@
     "sample": "fabric: Gabrielle Kwarteng, Daisy Moon, Amaliah + more · London"
   },
   {
-    "name": "Amelia Holt",
-    "key": "ameliaholt",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "Ammo Avenue",
     "key": "ammoavenue",
     "events": 1,
@@ -440,16 +491,6 @@
     "sample": "fabric Continuum: Planetary Assault Systems, Freddy K, DVS1, Polygonia"
   },
   {
-    "name": "anamē",
-    "key": "aname",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "anamē · Seattle"
-  },
-  {
     "name": "ANASI",
     "key": "anasi",
     "events": 1,
@@ -470,14 +511,14 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
-    "name": "Andy Martin",
-    "key": "andymartin",
+    "name": "Andrea Castells",
+    "key": "andreacastells",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Time Warp Mexico 2026 · Mexico City"
+    "sample": "Nitsa Club New Year's Eve · Barcelona"
   },
   {
     "name": "Angel D'lite",
@@ -487,17 +528,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Antal",
-    "key": "antal",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Anthony Godfather (2)",
@@ -507,7 +538,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "ANXHELA",
@@ -518,6 +549,16 @@
     ],
     "onRA": true,
     "sample": "FCKNYE Festival 2026 · Brussels"
+  },
+  {
+    "name": "Appleblim",
+    "key": "appleblim",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Extended Clubnight · North Rhine-Westphalia"
   },
   {
     "name": "ARMANA KHAN",
@@ -537,7 +578,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "ascendant vierge",
@@ -550,6 +591,16 @@
     "sample": "FCKNYE Festival 2026 · Brussels"
   },
   {
+    "name": "Ash Rah",
+    "key": "ashrah",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Assassin",
     "key": "assassin",
     "events": 1,
@@ -558,16 +609,6 @@
     ],
     "onRA": true,
     "sample": "Assassin @ Warehouse Nantes · Nantes"
-  },
-  {
-    "name": "Audioprophecy",
-    "key": "audioprophecy",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "25+ ONLY - CAVEAU - THURSDAYS · Boston"
   },
   {
     "name": "Aumnï",
@@ -620,6 +661,16 @@
     "sample": "Baby J (Sunset Set) · Bali"
   },
   {
+    "name": "Badlokk",
+    "key": "badlokk",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Camo & Krooked / Koven / BURR OAK / Grafix pres. by RADAR · Cologne"
+  },
+  {
     "name": "Bari",
     "key": "bari",
     "events": 1,
@@ -640,16 +691,6 @@
     "sample": "Snowbombing 2027 · Mayrhofen"
   },
   {
-    "name": "BAVR",
-    "key": "bavr",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "Beamskii",
     "key": "beamskii",
     "events": 1,
@@ -658,6 +699,36 @@
     ],
     "onRA": true,
     "sample": "Igloofest MTL #6: Ninajirachi & Frost Children (DJ set) · Montreal"
+  },
+  {
+    "name": "BENNETT",
+    "key": "bennett",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Open Beatz Festival 2027 · Bavaria"
+  },
+  {
+    "name": "BETÏSES",
+    "key": "betises",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nantes Rave Techno with Nikolina · Nantes"
+  },
+  {
+    "name": "Bibi Seck",
+    "key": "bibiseck",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "A3 Festival 2026 · Melbourne"
   },
   {
     "name": "BIG REG",
@@ -680,6 +751,16 @@
     "sample": "FCKNYE Festival 2026 · Brussels"
   },
   {
+    "name": "Bladerunner",
+    "key": "bladerunner",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
     "name": "Bloody Mary",
     "key": "bloodymary",
     "events": 1,
@@ -688,26 +769,6 @@
     ],
     "onRA": true,
     "sample": "Tresor: Still Awake · Berlin"
-  },
-  {
-    "name": "Border One",
-    "key": "borderone",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Brawther",
-    "key": "brawther",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "FUSE 18th Birthday w/ Enzo Siragusa b2b Rossi., Luciano, Marlie b2b Na"
   },
   {
     "name": "Brenda Serna (2)",
@@ -720,6 +781,36 @@
     "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
   },
   {
+    "name": "Brian Smith",
+    "key": "briansmith",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
+  },
+  {
+    "name": "Britney Speed",
+    "key": "britneyspeed",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nantes Rave Techno with Anetha, Krl Mx · Nantes"
+  },
+  {
+    "name": "Brunello",
+    "key": "brunello",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Brunello (Sunset Set) · Bali"
+  },
+  {
     "name": "Burden",
     "key": "burden",
     "events": 1,
@@ -728,6 +819,16 @@
     ],
     "onRA": true,
     "sample": "fabric Continuum: Planetary Assault Systems, Freddy K, DVS1, Polygonia"
+  },
+  {
+    "name": "Business As Usual",
+    "key": "businessasusual",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
   },
   {
     "name": "Busy P",
@@ -740,6 +841,16 @@
     "sample": "Sónar 2027 · Barcelona"
   },
   {
+    "name": "Cabanne",
+    "key": "cabanne",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "cablu",
     "key": "cablu",
     "events": 1,
@@ -748,6 +859,26 @@
     ],
     "onRA": true,
     "sample": "Weiberfastnacht im Bootshaus with Trash Island, Mickie Krause · Cologn"
+  },
+  {
+    "name": "Calibre",
+    "key": "calibre",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Extended Clubnight · North Rhine-Westphalia"
+  },
+  {
+    "name": "Caravaca",
+    "key": "caravaca",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Abstract · Bali"
   },
   {
     "name": "CARAVEL",
@@ -770,6 +901,36 @@
     "sample": "Guy J, Roy Rosenfeld, Carina Lawrence - FFS Residency · London"
   },
   {
+    "name": "Carl H",
+    "key": "carlh",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Carla Schmitt",
+    "key": "carlaschmitt",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "PERCEVAL & Friends Nantes · Nantes"
+  },
+  {
+    "name": "Caro van Ee",
+    "key": "carovanee",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Open Beatz Festival 2027 · Bavaria"
+  },
+  {
     "name": "Casey Club",
     "key": "caseyclub",
     "events": 1,
@@ -790,16 +951,6 @@
     "sample": "Caspa B2B THE WIDDLER · Seattle"
   },
   {
-    "name": "Casper",
-    "key": "casper",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "Casual P",
     "key": "casualp",
     "events": 1,
@@ -808,6 +959,16 @@
     ],
     "onRA": true,
     "sample": "Lost Sundays Block Party — January 3 feat. Ewan McVicar, Faster Horses"
+  },
+  {
+    "name": "CatLadyHi",
+    "key": "catladyhi",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "OMNOM, ﻿Pedroz, Enzo is Burning, CatLadyHi · New York"
   },
   {
     "name": "CC:DISCO!",
@@ -830,6 +991,16 @@
     "sample": "Open Beatz Festival 2027 · Bavaria"
   },
   {
+    "name": "CHAMOS",
+    "key": "chamos",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "CHAMOS · London"
+  },
+  {
     "name": "charis",
     "key": "charis",
     "events": 1,
@@ -848,6 +1019,16 @@
     ],
     "onRA": true,
     "sample": "30 Years of Chicane, Australian National Tour - Sydney · Sydney"
+  },
+  {
+    "name": "CHIDA",
+    "key": "chida",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Chloé Robinson",
@@ -880,6 +1061,16 @@
     "sample": "Groove Cruise Miami 2027 - Ambassador Code: GrooveCruiseChris · Miami"
   },
   {
+    "name": "Ciel",
+    "key": "ciel",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Cinna Peyghamy",
     "key": "cinnapeyghamy",
     "events": 1,
@@ -908,16 +1099,6 @@
     ],
     "onRA": true,
     "sample": "Time Warp Germany 2027 · Mannheim"
-  },
-  {
-    "name": "Clara D",
-    "key": "clarad",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
   },
   {
     "name": "Colored Craig",
@@ -950,6 +1131,16 @@
     "sample": "Awakenings EXO - Colombia · Bogota"
   },
   {
+    "name": "Convextion",
+    "key": "convextion",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Cosmic Gate",
     "key": "cosmicgate",
     "events": 1,
@@ -970,14 +1161,14 @@
     "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
   },
   {
-    "name": "cyvira",
-    "key": "cyvira",
+    "name": "Cyclops",
+    "key": "cyclops",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Cyclops inside NOIR · Toronto"
   },
   {
     "name": "D. Tiffany",
@@ -1030,6 +1221,16 @@
     "sample": "fabric: Gabrielle Kwarteng, Daisy Moon, Amaliah + more · London"
   },
   {
+    "name": "Dan Andrei",
+    "key": "danandrei",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Dan Bono",
     "key": "danbono",
     "events": 1,
@@ -1047,7 +1248,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "FUSE 18th Birthday w/ Enzo Siragusa b2b Rossi., Luciano, Marlie b2b Na"
+    "sample": "FUSE 18th Birthday w/ Enzo Siragusa b2b Rossi., Luciano, Marsolo, Rees"
   },
   {
     "name": "Darren Styles",
@@ -1090,14 +1291,14 @@
     "sample": "dnb brunch - KOKO · London"
   },
   {
-    "name": "DC Noises",
-    "key": "dcnoises",
+    "name": "Dea (6)",
+    "key": "dea6",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Debit",
@@ -1110,6 +1311,36 @@
     "sample": "CTM 2027: Initialising · Berlin"
   },
   {
+    "name": "Declan Knapp",
+    "key": "declanknapp",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
+    "name": "Dee Diggs",
+    "key": "deediggs",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "DESIREE",
+    "key": "desiree",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Time Warp Los Angeles 2026 · Los Angeles"
+  },
+  {
     "name": "Dhuna",
     "key": "dhuna",
     "events": 1,
@@ -1117,17 +1348,17 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
-    "name": "Dillinja",
-    "key": "dillinja",
+    "name": "Diagnostix",
+    "key": "diagnostix",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
   },
   {
     "name": "DINA",
@@ -1147,7 +1378,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Diossa",
@@ -1190,6 +1421,16 @@
     "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
   },
   {
+    "name": "DJ EZ",
+    "key": "djez",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "KOKO Electronic: East End Dubs · London"
+  },
+  {
     "name": "DJ Holographic",
     "key": "djholographic",
     "events": 1,
@@ -1198,6 +1439,16 @@
     ],
     "onRA": true,
     "sample": "Fatboy Slim, DJ Holographic, Ammo Avenue · New York"
+  },
+  {
+    "name": "Dj Kosmos",
+    "key": "djkosmos",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nitsa Club New Year's Eve · Barcelona"
   },
   {
     "name": "DJ Lady D",
@@ -1230,14 +1481,14 @@
     "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
   },
   {
-    "name": "DJ Rino",
-    "key": "djrino",
+    "name": "DJ Masda",
+    "key": "djmasda",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Dj Schnake",
@@ -1270,16 +1521,6 @@
     "sample": "dnb brunch - KOKO · London"
   },
   {
-    "name": "DJ Stingray 313",
-    "key": "djstingray313",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Time Warp Mexico 2026 · Mexico City"
-  },
-  {
     "name": "DJ Strawberry",
     "key": "djstrawberry",
     "events": 1,
@@ -1288,6 +1529,26 @@
     ],
     "onRA": true,
     "sample": "CTM 2027: Spatial Radiants · Berlin"
+  },
+  {
+    "name": "dj sweet6teen",
+    "key": "djsweet6teen",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Djammin",
+    "key": "djammin",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
   },
   {
     "name": "Doc Brown",
@@ -1320,6 +1581,26 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
+    "name": "Dread (Poland)",
+    "key": "dreadpoland",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
+    "name": "DRIIA",
+    "key": "driia",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
     "name": "Drizzyclare",
     "key": "drizzyclare",
     "events": 1,
@@ -1328,16 +1609,6 @@
     ],
     "onRA": true,
     "sample": "Sónar 2027 · Barcelona"
-  },
-  {
-    "name": "DTM Funk",
-    "key": "dtmfunk",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
   },
   {
     "name": "Dub Pistols",
@@ -1350,14 +1621,44 @@
     "sample": "Snowbombing 2027 · Mayrhofen"
   },
   {
-    "name": "Eclectic Elektra",
-    "key": "eclecticelektra",
+    "name": "Duskee",
+    "key": "duskee",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
+    "name": "Dylan Payne",
+    "key": "dylanpayne",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "E.R.P.",
+    "key": "erp",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "e/tape",
+    "key": "etape",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "ECZODIA",
@@ -1380,14 +1681,24 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
-    "name": "Ede",
-    "key": "ede",
+    "name": "Edward",
+    "key": "edward",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Time Warp Mexico 2026 · Mexico City"
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Efan",
+    "key": "efan",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
   },
   {
     "name": "Efdemin",
@@ -1400,16 +1711,6 @@
     "sample": "fabric Continuum: Planetary Assault Systems, Freddy K, DVS1, Polygonia"
   },
   {
-    "name": "EG (1)",
-    "key": "eg1",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "Ehua",
     "key": "ehua",
     "events": 1,
@@ -1420,6 +1721,16 @@
     "sample": "Sónar 2027 · Barcelona"
   },
   {
+    "name": "Eileen",
+    "key": "eileen",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "BiBi: Ryan Elliott b2b Special Guest · Amsterdam"
+  },
+  {
     "name": "Eli Escobar",
     "key": "eliescobar",
     "events": 1,
@@ -1428,6 +1739,46 @@
     ],
     "onRA": true,
     "sample": "Eli Escobar (Open to Close) · New York"
+  },
+  {
+    "name": "Eli Verveine",
+    "key": "eliverveine",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Elke",
+    "key": "elke",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Extended Clubnight · North Rhine-Westphalia"
+  },
+  {
+    "name": "Ellie Scougall",
+    "key": "elliescougall",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Supa Dupa Fly: R'n'B LDN Day Party · London"
+  },
+  {
+    "name": "Enigmatik",
+    "key": "enigmatik",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nantes Rave Techno with Nikolina · Nantes"
   },
   {
     "name": "Erol Alkan",
@@ -1448,6 +1799,16 @@
     ],
     "onRA": true,
     "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
+  },
+  {
+    "name": "Etienne Nogues",
+    "key": "etiennenogues",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nantes Rave Techno with Anetha, Krl Mx · Nantes"
   },
   {
     "name": "Evie",
@@ -1480,26 +1841,6 @@
     "sample": "Clubnight - Fadi Mohem, South of North · North Rhine-Westphalia"
   },
   {
-    "name": "Fais Le Beau",
-    "key": "faislebeau",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Faisal",
-    "key": "faisal",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "Fatzo",
     "key": "fatzo",
     "events": 1,
@@ -1508,6 +1849,16 @@
     ],
     "onRA": true,
     "sample": "KOKO Electronic: Oden & Fatzo (live) · London"
+  },
+  {
+    "name": "Ferdiyei",
+    "key": "ferdiyei",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nitsa Club New Year's Eve · Barcelona"
   },
   {
     "name": "Flore",
@@ -1540,6 +1891,16 @@
     "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
   },
   {
+    "name": "Franziska Berns",
+    "key": "franziskaberns",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Frederic.",
     "key": "frederic",
     "events": 1,
@@ -1548,6 +1909,16 @@
     ],
     "onRA": true,
     "sample": "Awakenings EXO - Colombia · Bogota"
+  },
+  {
+    "name": "Free Zing",
+    "key": "freezing",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "fun2bjane",
@@ -1580,26 +1951,6 @@
     "sample": "dnb brunch - KOKO · London"
   },
   {
-    "name": "Gabber Eleganza",
-    "key": "gabbereleganza",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Gabrielle Kwarteng",
-    "key": "gabriellekwarteng",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "fabric: Gabrielle Kwarteng, Daisy Moon, Amaliah + more · London"
-  },
-  {
     "name": "Gene Farris",
     "key": "genefarris",
     "events": 1,
@@ -1610,16 +1961,6 @@
     "sample": "Groove Cruise Miami 2027 - Ambassador Code: GrooveCruiseChris · Miami"
   },
   {
-    "name": "Gene On Earth",
-    "key": "geneonearth",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "[SOLD OUT] FUSE - Hivernacle Barcelona · Barcelona"
-  },
-  {
     "name": "George Privatti",
     "key": "georgeprivatti",
     "events": 1,
@@ -1627,7 +1968,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "George Smeddles",
@@ -1640,16 +1981,6 @@
     "sample": "Max Dean b2b Luke Dean · Austin"
   },
   {
-    "name": "GIVIO",
-    "key": "givio",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Jackies Open Air Daytime - Closing 2026 Season La Terrrazza · Barcelon"
-  },
-  {
     "name": "GLXY",
     "key": "glxy",
     "events": 1,
@@ -1658,6 +1989,16 @@
     ],
     "onRA": true,
     "sample": "dnb brunch - KOKO · London"
+  },
+  {
+    "name": "GNMR",
+    "key": "gnmr",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "GNS (1)",
@@ -1690,6 +2031,46 @@
     "sample": "Ministry of Rave Prague · Prague"
   },
   {
+    "name": "Gourski",
+    "key": "gourski",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Camo & Krooked / Koven / BURR OAK / Grafix pres. by RADAR · Cologne"
+  },
+  {
+    "name": "Grace Sands",
+    "key": "gracesands",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Grafix",
+    "key": "grafix",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Camo & Krooked / Koven / BURR OAK / Grafix pres. by RADAR · Cologne"
+  },
+  {
+    "name": "Gray",
+    "key": "gray",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
     "name": "Guille Placencia",
     "key": "guilleplacencia",
     "events": 1,
@@ -1697,7 +2078,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Gumm",
@@ -1708,6 +2089,16 @@
     ],
     "onRA": true,
     "sample": "A3 Festival 2026 · Melbourne"
+  },
+  {
+    "name": "H-Foundation",
+    "key": "hfoundation",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "H1pnos1s",
@@ -1740,6 +2131,16 @@
     "sample": "Halina Rice (Immersive Liveset & AV) · London"
   },
   {
+    "name": "Halo Varga",
+    "key": "halovarga",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Hannah D",
     "key": "hannahd",
     "events": 1,
@@ -1748,6 +2149,16 @@
     ],
     "onRA": true,
     "sample": "A3 Festival 2026 · Melbourne"
+  },
+  {
+    "name": "Hardcore Babes",
+    "key": "hardcorebabes",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "SubHarmonic: Adam F [LIVE] - Circles Revisited Tour · Liverpool"
   },
   {
     "name": "Harriet Jaxxon",
@@ -1770,24 +2181,44 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
-    "name": "Haumea",
-    "key": "haumea",
+    "name": "Heels & Souls",
+    "key": "heelsandsouls",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
-    "name": "Hysope",
-    "key": "hysope",
+    "name": "Hipp-e",
+    "key": "hippe",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Hortense de Beauharnais",
+    "key": "hortensedebeauharnais",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "PERCEVAL & Friends Nantes · Nantes"
+  },
+  {
+    "name": "IAMBP",
+    "key": "iambp",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "IC3",
@@ -1820,14 +2251,14 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
-    "name": "Introspekt",
-    "key": "introspekt",
+    "name": "Infected Mushroom",
+    "key": "infectedmushroom",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Infected Mushroom Live inside Rebel · Toronto"
   },
   {
     "name": "INVT",
@@ -1838,6 +2269,16 @@
     ],
     "onRA": true,
     "sample": "Time Warp Los Angeles 2026 · Los Angeles"
+  },
+  {
+    "name": "Isa Rojas",
+    "key": "isarojas",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nitsa Club New Year's Eve · Barcelona"
   },
   {
     "name": "IsGwan",
@@ -1870,6 +2311,16 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
+    "name": "Jakes",
+    "key": "jakes",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
     "name": "JakoJako",
     "key": "jakojako",
     "events": 1,
@@ -1900,6 +2351,16 @@
     "sample": "Snowbombing 2027 · Mayrhofen"
   },
   {
+    "name": "JAYDAA",
+    "key": "jaydaa",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
+  },
+  {
     "name": "Jean Pierre",
     "key": "jeanpierre",
     "events": 1,
@@ -1907,7 +2368,17 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+  },
+  {
+    "name": "Jennifer Loveless",
+    "key": "jenniferloveless",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Jennifer Walton",
@@ -1930,6 +2401,16 @@
     "sample": "Nico Moreno + NOVAH · Chicago"
   },
   {
+    "name": "Jerome Six",
+    "key": "jeromesix",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
+  },
+  {
     "name": "JERRO",
     "key": "jerro",
     "events": 1,
@@ -1940,6 +2421,16 @@
     "sample": "JERRO: Are You Listening? Tour · Houston"
   },
   {
+    "name": "Jesse Calosso",
+    "key": "jessecalosso",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+  },
+  {
     "name": "Jhobei",
     "key": "jhobei",
     "events": 1,
@@ -1947,7 +2438,17 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "FUSE 18th Birthday w/ Enzo Siragusa b2b Rossi., Luciano, Marlie b2b Na"
+    "sample": "FUSE 18th Birthday w/ Enzo Siragusa b2b Rossi., Luciano, Marsolo, Rees"
+  },
+  {
+    "name": "JÏMONO",
+    "key": "jimono",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
   },
   {
     "name": "Job Jobse",
@@ -1958,16 +2459,6 @@
     ],
     "onRA": true,
     "sample": "Sónar 2027 · Barcelona"
-  },
-  {
-    "name": "Joe Delon",
-    "key": "joedelon",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
   },
   {
     "name": "John Bryars",
@@ -2000,16 +2491,6 @@
     "sample": "Nico Moreno + NOVAH · Chicago"
   },
   {
-    "name": "Jorkes",
-    "key": "jorkes",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "Josh Caffé",
     "key": "joshcaffe",
     "events": 1,
@@ -2028,6 +2509,16 @@
     ],
     "onRA": true,
     "sample": "A3 Festival 2026 · Melbourne"
+  },
+  {
+    "name": "JT Donaldson",
+    "key": "jtdonaldson",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Juliana Huxtable",
@@ -2070,14 +2561,14 @@
     "sample": "Time Warp Germany 2027 · Mannheim"
   },
   {
-    "name": "Kamelot",
-    "key": "kamelot",
+    "name": "Katia Curie",
+    "key": "katiacurie",
     "events": 1,
     "sources": [
-      "songkick"
+      "ra"
     ],
     "onRA": true,
-    "sample": "Kamelot @ Razzmatazz · Barcelona"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Kaytranada",
@@ -2110,24 +2601,24 @@
     "sample": "Snowbombing 2027 · Mayrhofen"
   },
   {
-    "name": "Kode9",
-    "key": "kode9",
+    "name": "Kira (3)",
+    "key": "kira3",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
   },
   {
-    "name": "KŌMA (3)",
-    "key": "koma3",
+    "name": "Klangkarussell",
+    "key": "klangkarussell",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Klangkarussell Live: Americas 2027 Tour · New York"
   },
   {
     "name": "Kontronatura",
@@ -2140,6 +2631,16 @@
     "sample": "CTM 2027: Initialising · Berlin"
   },
   {
+    "name": "Krl Mx",
+    "key": "krlmx",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nantes Rave Techno with Anetha, Krl Mx · Nantes"
+  },
+  {
     "name": "Krowdexx",
     "key": "krowdexx",
     "events": 1,
@@ -2148,6 +2649,16 @@
     ],
     "onRA": true,
     "sample": "FCKNYE Festival 2026 · Brussels"
+  },
+  {
+    "name": "Kuba'97",
+    "key": "kuba97",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "KX CHR",
@@ -2160,6 +2671,26 @@
     "sample": "FCKNYE Festival 2026 · Brussels"
   },
   {
+    "name": "Kyle Toole",
+    "key": "kyletoole",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Kyrist",
+    "key": "kyrist",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
     "name": "L.zwo",
     "key": "lzwo",
     "events": 1,
@@ -2168,16 +2699,6 @@
     ],
     "onRA": true,
     "sample": "FCKNYE Festival 2026 · Brussels"
-  },
-  {
-    "name": "La Bad Curly",
-    "key": "labadcurly",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Time Warp Mexico 2026 · Mexico City"
   },
   {
     "name": "Lacchesi",
@@ -2190,14 +2711,14 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
-    "name": "Lagos",
-    "key": "lagos",
+    "name": "LAMALICE",
+    "key": "lamalice",
     "events": 1,
     "sources": [
-      "songkick"
+      "ra"
     ],
     "onRA": true,
-    "sample": "Lagos @ Razzmatazz · Barcelona"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Late Nite Tuff Guy",
@@ -2210,16 +2731,6 @@
     "sample": "Glitterbox Sydney 2027 · Sydney"
   },
   {
-    "name": "Lauravioli",
-    "key": "lauravioli",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "LB aka LABAT",
     "key": "lbakalabat",
     "events": 1,
@@ -2230,26 +2741,6 @@
     "sample": "FCKNYE Festival 2026 · Brussels"
   },
   {
-    "name": "Lea Occhi",
-    "key": "leaocchi",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Lefto Early Bird",
-    "key": "leftoearlybird",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "Lemarie",
     "key": "lemarie",
     "events": 1,
@@ -2258,16 +2749,6 @@
     ],
     "onRA": true,
     "sample": "Tresor: New Year's Day 2027 · Berlin"
-  },
-  {
-    "name": "Lewis Doherty",
-    "key": "lewisdoherty",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Bedroom Traxx Presents: Nyra · Glasgow"
   },
   {
     "name": "Lewis Taylor",
@@ -2300,6 +2781,16 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
+    "name": "LIL DARK ONE",
+    "key": "lildarkone",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "ALIVE New Chapter: 2HOT2PLAY & AnD · London"
+  },
+  {
     "name": "Lil Texas",
     "key": "liltexas",
     "events": 1,
@@ -2320,14 +2811,14 @@
     "sample": "Bassrush: Liquid Stranger, Sully, Twopercent, CHOZEN · Washington Dc"
   },
   {
-    "name": "Lolalita",
-    "key": "lolalita",
+    "name": "Louis Bekk",
+    "key": "louisbekk",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Open Beatz Festival 2027 · Bavaria"
   },
   {
     "name": "Love, Jess",
@@ -2360,6 +2851,16 @@
     "sample": "Groove Cruise Miami 2027 - Ambassador Code: GrooveCruiseChris · Miami"
   },
   {
+    "name": "luci.",
+    "key": "luci",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FUQIT: LUCI · Seattle"
+  },
+  {
     "name": "Luis Bonias",
     "key": "luisbonias",
     "events": 1,
@@ -2370,6 +2871,16 @@
     "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
   },
   {
+    "name": "Luisa",
+    "key": "luisa",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Luke Una",
     "key": "lukeuna",
     "events": 1,
@@ -2378,6 +2889,26 @@
     ],
     "onRA": true,
     "sample": "Snowbombing 2027 · Mayrhofen"
+  },
+  {
+    "name": "LYNE",
+    "key": "lyne",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Camo & Krooked / Koven / BURR OAK / Grafix pres. by RADAR · Cologne"
+  },
+  {
+    "name": "Mad Professor",
+    "key": "madprofessor",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Madman",
@@ -2420,24 +2951,14 @@
     "sample": "Igloofest MTL #1: Kaytranada · Montreal"
   },
   {
-    "name": "Mala",
-    "key": "mala",
+    "name": "Malika",
+    "key": "malika",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Malo Z",
-    "key": "maloz",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Mampi Swift",
@@ -2448,6 +2969,16 @@
     ],
     "onRA": true,
     "sample": "dnb brunch - KOKO · London"
+  },
+  {
+    "name": "Mandana",
+    "key": "mandana",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Mandidextrous",
@@ -2478,6 +3009,26 @@
     ],
     "onRA": true,
     "sample": "fabric: Francesco Del Garda, Marco Shuttle + more TBA · London"
+  },
+  {
+    "name": "Mari.te",
+    "key": "marite",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Marian Ariss",
+    "key": "marianariss",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nitsa Club New Year's Eve · Barcelona"
   },
   {
     "name": "Mariiin",
@@ -2520,6 +3071,16 @@
     "sample": "Time Warp Los Angeles 2026 · Los Angeles"
   },
   {
+    "name": "Massaï",
+    "key": "massai",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Mateo",
     "key": "mateo",
     "events": 1,
@@ -2530,6 +3091,16 @@
     "sample": "AKUMANDRA: Colyn b2b Sainte Vie, Mateo, Eli · New York"
   },
   {
+    "name": "Matthew Neequaye",
+    "key": "matthewneequaye",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Matthias Tanzmann",
     "key": "matthiastanzmann",
     "events": 1,
@@ -2537,7 +3108,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Mauzius",
@@ -2550,6 +3121,16 @@
     "sample": "Clubnight - Agnes Stark, Markus Suckut, FJAAK, Ballett · North Rhine-W"
   },
   {
+    "name": "Melina Serser",
+    "key": "melinaserser",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Michenlo",
     "key": "michenlo",
     "events": 1,
@@ -2557,7 +3138,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Mikalah Watego",
@@ -2570,24 +3151,14 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
-    "name": "Mikamayonnaise",
-    "key": "mikamayonnaise",
+    "name": "Miki",
+    "key": "miki",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Mike Servito",
-    "key": "mikeservito",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Milion",
@@ -2598,6 +3169,26 @@
     ],
     "onRA": true,
     "sample": "A3 Festival 2026 · Melbourne"
+  },
+  {
+    "name": "Milzy",
+    "key": "milzy",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
+    "name": "Miss Bashful",
+    "key": "missbashful",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Miss Bashful (Live) Full Venue Takeover · New York"
   },
   {
     "name": "Mister Willis",
@@ -2630,6 +3221,16 @@
     "sample": "dnb brunch - KOKO · London"
   },
   {
+    "name": "Morgan",
+    "key": "morgan",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Motives",
     "key": "motives",
     "events": 1,
@@ -2638,6 +3239,16 @@
     ],
     "onRA": true,
     "sample": "Nora En Pure with Eli & Fur, Motives [360°] · Washington Dc"
+  },
+  {
+    "name": "Mountain People",
+    "key": "mountainpeople",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Mowie (2)",
@@ -2660,14 +3271,14 @@
     "sample": "CLUB DE JOUR with Myd, Mayou Picchu & Akalex · Nantes"
   },
   {
-    "name": "myu:sa",
-    "key": "myusa",
+    "name": "MYOHMY",
+    "key": "myohmy",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "SubHarmonic: Adam F [LIVE] - Circles Revisited Tour · Liverpool"
   },
   {
     "name": "Nadia Struiwigh",
@@ -2678,6 +3289,26 @@
     ],
     "onRA": true,
     "sample": "CTM 2027: Spatial Radiants · Berlin"
+  },
+  {
+    "name": "Nahoomie",
+    "key": "nahoomie",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Nitsa Club New Year's Eve · Barcelona"
+  },
+  {
+    "name": "Nakadia",
+    "key": "nakadia",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Open Beatz Festival 2027 · Bavaria"
   },
   {
     "name": "Neek",
@@ -2730,6 +3361,16 @@
     "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
   },
   {
+    "name": "Nina Casth",
+    "key": "ninacasth",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
+  },
+  {
     "name": "Nita Key",
     "key": "nitakey",
     "events": 1,
@@ -2740,14 +3381,24 @@
     "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
   },
   {
-    "name": "NMSS",
-    "key": "nmss",
+    "name": "Noel Holler",
+    "key": "noelholler",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Open Beatz Festival 2027 · Bavaria"
+  },
+  {
+    "name": "Noizar",
+    "key": "noizar",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "NoName",
@@ -2770,24 +3421,14 @@
     "sample": "MIX TOKYO DJ PARTY 'NEO' · Tokyo"
   },
   {
-    "name": "Nosedrip",
-    "key": "nosedrip",
+    "name": "NUUP",
+    "key": "nuup",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "Nyra",
-    "key": "nyra",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Bedroom Traxx Presents: Nyra · Glasgow"
+    "sample": "Nitsa Club New Year's Eve · Barcelona"
   },
   {
     "name": "NZIRIA",
@@ -2800,14 +3441,14 @@
     "sample": "CTM 2027: Initialising · Berlin"
   },
   {
-    "name": "Octave One",
-    "key": "octaveone",
+    "name": "oddzero",
+    "key": "oddzero",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Jackies Open Air Daytime - Closing 2026 Season La Terrrazza · Barcelon"
+    "sample": "Nitsa Club New Year's Eve · Barcelona"
   },
   {
     "name": "Oden",
@@ -2870,16 +3511,6 @@
     "sample": "Sónar 2027 · Barcelona"
   },
   {
-    "name": "Otis",
-    "key": "otis",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "paaradoxx",
     "key": "paaradoxx",
     "events": 1,
@@ -2890,14 +3521,44 @@
     "sample": "Clubnight - Agnes Stark, Markus Suckut, FJAAK, Ballett · North Rhine-W"
   },
   {
-    "name": "PALA10",
-    "key": "pala10",
+    "name": "Pacemaker",
+    "key": "pacemaker",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "SubHarmonic: Adam F [LIVE] - Circles Revisited Tour · Liverpool"
+  },
+  {
+    "name": "Paco Osuna",
+    "key": "pacoosuna",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+  },
+  {
+    "name": "Pancratio",
+    "key": "pancratio",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Paquita Gordon",
+    "key": "paquitagordon",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Part Time Killer",
@@ -2940,6 +3601,16 @@
     "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
   },
   {
+    "name": "Picasso",
+    "key": "picasso",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Polo & Pan",
     "key": "poloandpan",
     "events": 1,
@@ -2978,6 +3649,16 @@
     ],
     "onRA": true,
     "sample": "Purity Ring (DJ Set) · New York"
+  },
+  {
+    "name": "Que Sakamoto",
+    "key": "quesakamoto",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Quentin Schneider",
@@ -3030,14 +3711,14 @@
     "sample": "Tresor: Still Awake · Berlin"
   },
   {
-    "name": "Rhadoo",
-    "key": "rhadoo",
+    "name": "Remove Me",
+    "key": "removeme",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Time Warp Germany 2027 · Mannheim"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Ricardo F",
@@ -3048,6 +3729,16 @@
     ],
     "onRA": true,
     "sample": "REMEMBER PARADISE: EL LEGADO · Madrid"
+  },
+  {
+    "name": "Richard Akingbehin",
+    "key": "richardakingbehin",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Riley",
@@ -3070,6 +3761,16 @@
     "sample": "Groove Cruise Miami 2027 - Ambassador Code: GrooveCruiseChris · Miami"
   },
   {
+    "name": "RODS",
+    "key": "rods",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+  },
+  {
     "name": "Romeo",
     "key": "romeo",
     "events": 1,
@@ -3090,6 +3791,16 @@
     "sample": "Sónar 2027 · Barcelona"
   },
   {
+    "name": "Ron Obvious",
+    "key": "ronobvious",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "RONA.",
     "key": "rona",
     "events": 1,
@@ -3098,6 +3809,16 @@
     ],
     "onRA": true,
     "sample": "A3 Festival 2026 · Melbourne"
+  },
+  {
+    "name": "Roska",
+    "key": "roska",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dark Rhythms: Theo Nasa, Supa D, Roska  & Apple  · London"
   },
   {
     "name": "Ross From Friends",
@@ -3110,6 +3831,16 @@
     "sample": "Snowbombing 2027 · Mayrhofen"
   },
   {
+    "name": "Route 94",
+    "key": "route94",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Supa Dupa Fly: R'n'B LDN Day Party · London"
+  },
+  {
     "name": "Roy Rosenfeld",
     "key": "royrosenfeld",
     "events": 1,
@@ -3120,14 +3851,14 @@
     "sample": "Guy J, Roy Rosenfeld, Carina Lawrence - FFS Residency · London"
   },
   {
-    "name": "Running Hot",
-    "key": "runninghot",
+    "name": "RUZE",
+    "key": "ruze",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Supa Dupa Fly: R'n'B LDN Day Party · London"
   },
   {
     "name": "Ryan Nicholls",
@@ -3138,6 +3869,36 @@
     ],
     "onRA": true,
     "sample": "KOKO Electronic: East End Dubs · London"
+  },
+  {
+    "name": "S FLY",
+    "key": "sfly",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
+  },
+  {
+    "name": "S.Moreira",
+    "key": "smoreira",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Sabrina",
+    "key": "sabrina",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
   },
   {
     "name": "Sainte Vie",
@@ -3160,16 +3921,6 @@
     "sample": "Snowbombing 2027 · Mayrhofen"
   },
   {
-    "name": "Samm",
-    "key": "samm",
-    "events": 1,
-    "sources": [
-      "songkick"
-    ],
-    "onRA": true,
-    "sample": "Samm (BE) @ Outernet Live (previously Here at Outernet) · London"
-  },
-  {
     "name": "Samuel Moriero (2)",
     "key": "samuelmoriero2",
     "events": 1,
@@ -3178,6 +3929,16 @@
     ],
     "onRA": true,
     "sample": "FCKNYE Festival 2026 · Brussels"
+  },
+  {
+    "name": "Sansibar",
+    "key": "sansibar",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Sasha GiGi",
@@ -3198,6 +3959,16 @@
     ],
     "onRA": true,
     "sample": "Lost Sundays Block Party — January 3 feat. Ewan McVicar, Faster Horses"
+  },
+  {
+    "name": "Séarlait",
+    "key": "searlait",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Seebase",
@@ -3240,14 +4011,24 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
-    "name": "She The DJ",
-    "key": "shethedj",
+    "name": "Shena",
+    "key": "shena",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
+  },
+  {
+    "name": "Shenin Amara",
+    "key": "sheninamara",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
   },
   {
     "name": "Shiba",
@@ -3258,6 +4039,16 @@
     ],
     "onRA": true,
     "sample": "A Night of Amapiano: MaWhoo, Njelic, Murumba Pitch, DJ Stokie, Peanuts"
+  },
+  {
+    "name": "Shy One",
+    "key": "shyone",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Sickmode",
@@ -3280,14 +4071,24 @@
     "sample": "Igloofest MTL #1: Kaytranada · Montreal"
   },
   {
-    "name": "Sixsixsixties",
-    "key": "sixsixsixties",
+    "name": "SIMMS",
+    "key": "simms",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
+    "name": "Sinister Souls",
+    "key": "sinistersouls",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Camo & Krooked / Koven / BURR OAK / Grafix pres. by RADAR · Cologne"
   },
   {
     "name": "Skin On Skin",
@@ -3308,6 +4109,16 @@
     ],
     "onRA": true,
     "sample": "FCKNYE Festival 2026 · Brussels"
+  },
+  {
+    "name": "Snad",
+    "key": "snad",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "SNAXX",
@@ -3360,14 +4171,14 @@
     "sample": "CTM 2027: Spatial Radiants · Berlin"
   },
   {
-    "name": "Stella K",
-    "key": "stellak",
+    "name": "Steve O'Sullivan",
+    "key": "steveosullivan",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "STÜM",
@@ -3380,6 +4191,26 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
+    "name": "Sugar Free",
+    "key": "sugarfree",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Supa D",
+    "key": "supad",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dark Rhythms: Theo Nasa, Supa D, Roska  & Apple  · London"
+  },
+  {
     "name": "Supergloss",
     "key": "supergloss",
     "events": 1,
@@ -3390,14 +4221,14 @@
     "sample": "Lost Sundays Block Party — January 3 feat. Ewan McVicar, Faster Horses"
   },
   {
-    "name": "Suze Ijó",
-    "key": "suzeijo",
+    "name": "Sustance",
+    "key": "sustance",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
   },
   {
     "name": "SXCL",
@@ -3408,6 +4239,16 @@
     ],
     "onRA": true,
     "sample": "Tresor: New Year's Day 2027 · Berlin"
+  },
+  {
+    "name": "Sylvie Miles",
+    "key": "sylviemiles",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Open Beatz Festival 2027 · Bavaria"
   },
   {
     "name": "T.NO",
@@ -3438,6 +4279,16 @@
     ],
     "onRA": true,
     "sample": "Sónar 2027 · Barcelona"
+  },
+  {
+    "name": "Tasha",
+    "key": "tasha",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Extended Clubnight · North Rhine-Westphalia"
   },
   {
     "name": "the bald girl",
@@ -3480,6 +4331,26 @@
     "sample": "A3 Festival 2026 · Melbourne"
   },
   {
+    "name": "Theo Nasa",
+    "key": "theonasa",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dark Rhythms: Theo Nasa, Supa D, Roska  & Apple  · London"
+  },
+  {
+    "name": "Theo Parrish",
+    "key": "theoparrish",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "TIISHA",
     "key": "tiisha",
     "events": 1,
@@ -3488,16 +4359,6 @@
     ],
     "onRA": true,
     "sample": "Lost Sundays Block Party — January 3 feat. Ewan McVicar, Faster Horses"
-  },
-  {
-    "name": "Tim Reaper",
-    "key": "timreaper",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
   },
   {
     "name": "TiTi",
@@ -3550,14 +4411,14 @@
     "sample": "Lost Sundays Block Party — January 3 feat. Ewan McVicar, Faster Horses"
   },
   {
-    "name": "TORI ANN",
-    "key": "toriann",
+    "name": "Tonno Disko",
+    "key": "tonnodisko",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "BiBi: Ryan Elliott b2b Special Guest · Amsterdam"
   },
   {
     "name": "Tshegue",
@@ -3570,6 +4431,16 @@
     "sample": "CTM 2027: Surging · Berlin"
   },
   {
+    "name": "Unglued",
+    "key": "unglued",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
     "name": "Unicorn on K",
     "key": "unicornonk",
     "events": 1,
@@ -3578,16 +4449,6 @@
     ],
     "onRA": true,
     "sample": "FCKNYE Festival 2026 · Brussels"
-  },
-  {
-    "name": "UNOS",
-    "key": "unos",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
   },
   {
     "name": "uphoria",
@@ -3608,6 +4469,16 @@
     ],
     "onRA": true,
     "sample": "FCKNYE Festival 2026 · Brussels"
+  },
+  {
+    "name": "VADM",
+    "key": "vadm",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Abstract · Bali"
   },
   {
     "name": "ValaV",
@@ -3637,7 +4508,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Varg²™",
@@ -3650,14 +4521,24 @@
     "sample": "Igloofest MTL #6: Ninajirachi & Frost Children (DJ set) · Montreal"
   },
   {
-    "name": "Vers",
-    "key": "vers",
+    "name": "Vass",
+    "key": "vass",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Vera",
+    "key": "vera",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Violin Girl",
@@ -3670,14 +4551,34 @@
     "sample": "Sirocco Sessions: After Dark Boston · Boston"
   },
   {
-    "name": "Virginia",
-    "key": "virginia",
+    "name": "Visionobi",
+    "key": "visionobi",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
+    "name": "Vlada",
+    "key": "vlada",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Vladimir Ivkovic",
+    "key": "vladimirivkovic",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "VoicemC",
@@ -3710,26 +4611,6 @@
     "sample": "FCKNYE Festival 2026 · Brussels"
   },
   {
-    "name": "Vuur",
-    "key": "vuur",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
-    "name": "wAFF",
-    "key": "waff",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "ELEVATION · Phuket"
-  },
-  {
     "name": "Wally Lopez",
     "key": "wallylopez",
     "events": 1,
@@ -3737,7 +4618,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Wata Igarashi",
@@ -3790,6 +4671,26 @@
     "sample": "CLUB DE JOUR with Worakls présente OVERTURE feat. Ekaterina Shelehova "
   },
   {
+    "name": "Yamagucci",
+    "key": "yamagucci",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Yamagucci (Sunset Set) · Bali"
+  },
+  {
+    "name": "Yamour",
+    "key": "yamour",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
     "name": "Yemisul",
     "key": "yemisul",
     "events": 1,
@@ -3840,6 +4741,26 @@
     "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
   },
   {
+    "name": "Zeina",
+    "key": "zeina",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Zero",
+    "key": "zero",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Zero · London"
+  },
+  {
     "name": "ZEUZ",
     "key": "zeuz",
     "events": 1,
@@ -3848,6 +4769,16 @@
     ],
     "onRA": true,
     "sample": "ZEUZ - TEMPUS THE SKYFALL pres by NIBIRII · Cologne"
+  },
+  {
+    "name": "Zip",
+    "key": "zip",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · Tisno"
   },
   {
     "name": "Zisko",
@@ -3860,26 +4791,6 @@
     "sample": "fabric Continuum: Planetary Assault Systems, Freddy K, DVS1, Polygonia"
   },
   {
-    "name": "Zombies In Miami",
-    "key": "zombiesinmiami",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Time Warp Mexico 2026 · Mexico City"
-  },
-  {
-    "name": "Zora Jones",
-    "key": "zorajones",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Listen Festival 2026 · Brussels"
-  },
-  {
     "name": "zwilling.",
     "key": "zwilling",
     "events": 1,
@@ -3887,7 +4798,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Levi",
@@ -3950,6 +4861,26 @@
     "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
   },
   {
+    "name": "Charles D",
+    "key": "charlesd",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": false,
+    "sample": "Drumcode - Washington DC · Washington Dc"
+  },
+  {
+    "name": "DJ S",
+    "key": "djs",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": false,
+    "sample": "FABRICLIVE: BREYTH, THE ASYLUM, MAK 10, AFROZONE, OH EIGHT, Djammin, S"
+  },
+  {
     "name": "Eli",
     "key": "eli",
     "events": 1,
@@ -3967,7 +4898,7 @@
       "ra"
     ],
     "onRA": false,
-    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Harris",
@@ -3990,13 +4921,23 @@
     "sample": "dnb brunch - KOKO · London"
   },
   {
-    "name": "séa",
-    "key": "sea",
+    "name": "Kia",
+    "key": "kia",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": false,
-    "sample": "Listen Festival 2026 · Brussels"
+    "sample": "Dimensions Festival 2027 · Tisno"
+  },
+  {
+    "name": "Yan",
+    "key": "yan",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": false,
+    "sample": "fabric: Traumer, ISAbella + more TBA · London"
   }
 ]

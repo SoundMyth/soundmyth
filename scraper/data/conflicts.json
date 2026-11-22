@@ -1,36 +1,9 @@
 {
-  "generated": "2026-11-16T00:31:56.271Z",
-  "likelyErrors": 5,
-  "possibleDoubleHeaders": 19,
-  "ignoredFestival": 104,
+  "generated": "2026-11-22T10:10:43.567Z",
+  "likelyErrors": 6,
+  "possibleDoubleHeaders": 26,
+  "ignoredFestival": 95,
   "conflicts": [
-    {
-      "category": "likely-error",
-      "dj": "WHIPPED CREAM",
-      "date": "2026-11-20",
-      "a": {
-        "id": 224522,
-        "source_id": "sk_43387991",
-        "name": "Whipped Cream @ Mosaic",
-        "venue": "Mosaic",
-        "city": "Kansas City",
-        "country": "United States",
-        "date": "2026-11-20",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43387991-whipped-cream-at-mosaic?utm_medium=organic&utm_source=microformat"
-      },
-      "b": {
-        "id": 241737,
-        "source_id": "sk_43201764",
-        "name": "Whipped Cream @ Klüngelpütz Kabarett &theater",
-        "venue": "Klüngelpütz Kabarett &theater",
-        "city": "Cologne",
-        "country": "Germany",
-        "date": "2026-11-20",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43201764-whipped-cream-at-klungelputz-kabarett-and-theater?utm_medium=organic&utm_source=microformat"
-      }
-    },
     {
       "category": "likely-error",
       "dj": "Afrojack",
@@ -47,7 +20,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43281837-afrojack-at-level-1-cannonball-arts?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 239953,
+        "id": 243450,
         "source_id": "sk_43460576",
         "name": "Afrojack @ Werribee Plaza Tavern, Level 1 Upstairs",
         "venue": "Werribee Plaza Tavern, Level 1 Upstairs",
@@ -87,6 +60,33 @@
     },
     {
       "category": "likely-error",
+      "dj": "Solardo",
+      "date": "2026-12-04",
+      "a": {
+        "id": 191175,
+        "source_id": "sk_43406347",
+        "name": "Solardo @ NX Newcastle",
+        "venue": "NX Newcastle",
+        "city": "Newcastle Upon Tyne",
+        "country": "United Kingdom",
+        "date": "2026-12-04",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43406347-solardo-at-nx-newcastle?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 244667,
+        "source_id": "sk_43528966",
+        "name": "Solardo @ Halcyon",
+        "venue": "Halcyon",
+        "city": "Austin",
+        "country": "United States",
+        "date": "2026-12-04",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43528966-solardo-at-halcyon?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "likely-error",
       "dj": "Rossi.",
       "date": "2026-12-11",
       "a": {
@@ -101,7 +101,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43353780-rossi-at-concourse-project?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 241443,
+        "id": 244969,
         "source_id": "sk_43060452",
         "name": "Rossi @ Kulturzentrum Pavillon",
         "venue": "Kulturzentrum Pavillon",
@@ -128,7 +128,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43490108-rossi-at-church?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 241445,
+        "id": 244971,
         "source_id": "sk_43015877",
         "name": "Rossi @ Kulturzentrum Pavillon",
         "venue": "Kulturzentrum Pavillon",
@@ -140,138 +140,30 @@
       }
     },
     {
-      "category": "possible-double-header",
-      "dj": "Delta Heavy",
-      "date": "2026-11-20",
+      "category": "likely-error",
+      "dj": "Layton Giordani",
+      "date": "2027-02-27",
       "a": {
-        "id": 206547,
-        "source_id": "sk_43443813",
-        "name": "Delta Heavy @ Nikki Lopez Philly",
-        "venue": "Nikki Lopez Philly",
-        "city": "Philadelphia",
+        "id": 246785,
+        "source_id": "ra_2587481",
+        "name": "Layton Giordani 'OPEN TO CLOSE - 360 SET' inside Rebel",
+        "venue": "REBEL",
+        "city": "Toronto",
+        "country": "Canada",
+        "date": "2027-02-27",
+        "source": "ra",
+        "ticket_url": ""
+      },
+      "b": {
+        "id": 244178,
+        "source_id": "sk_43527969",
+        "name": "Layton Giordani @ SILO",
+        "venue": "SILO",
+        "city": "Dallas",
         "country": "United States",
-        "date": "2026-11-20",
+        "date": "2027-02-27",
         "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43443813-delta-heavy-at-nikki-lopez-philly?utm_medium=organic&utm_source=microformat"
-      },
-      "b": {
-        "id": 224417,
-        "source_id": "sk_43453261",
-        "name": "Delta Heavy @ Nextdoor",
-        "venue": "Nextdoor",
-        "city": "Honolulu",
-        "country": "United States",
-        "date": "2026-11-20",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43453261-delta-heavy-at-nextdoor?utm_medium=organic&utm_source=microformat"
-      }
-    },
-    {
-      "category": "possible-double-header",
-      "dj": "Space Laces",
-      "date": "2026-11-20",
-      "a": {
-        "id": 205896,
-        "source_id": "sk_43445730",
-        "name": "Space Laces @ Aura",
-        "venue": "Aura",
-        "city": "Raleigh",
-        "country": "United States",
-        "date": "2026-11-20",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43445730-space-laces-at-aura?utm_medium=organic&utm_source=microformat"
-      },
-      "b": {
-        "id": 227338,
-        "source_id": "sk_43475494",
-        "name": "Space Laces @ Nova SD",
-        "venue": "Nova SD",
-        "city": "San Diego",
-        "country": "United States",
-        "date": "2026-11-20",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43475494-space-laces-at-nova-sd?utm_medium=organic&utm_source=microformat"
-      }
-    },
-    {
-      "category": "possible-double-header",
-      "dj": "Gravagerz",
-      "date": "2026-11-21",
-      "a": {
-        "id": 239353,
-        "source_id": "sk_43514295",
-        "name": "GRAVAGERZ @ Seadeck",
-        "venue": "Seadeck",
-        "city": "Sydney",
-        "country": "Australia",
-        "date": "2026-11-21",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43514295-gravagerz-at-seadeck?utm_medium=organic&utm_source=microformat"
-      },
-      "b": {
-        "id": 239354,
-        "source_id": "sk_43514309",
-        "name": "GRAVAGERZ @ The Beaumont Brisbane",
-        "venue": "The Beaumont Brisbane",
-        "city": "Brisbane",
-        "country": "Australia",
-        "date": "2026-11-21",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43514309-gravagerz-at-beaumont-brisbane?utm_medium=organic&utm_source=microformat"
-      }
-    },
-    {
-      "category": "possible-double-header",
-      "dj": "R3hab",
-      "date": "2026-11-21",
-      "a": {
-        "id": 233221,
-        "source_id": "sk_43503145",
-        "name": "R3HAB @ Circuit Dreams",
-        "venue": "Circuit Dreams",
-        "city": "Guanzhou",
-        "country": "China",
-        "date": "2026-11-21",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43503145-r3hab-at-circuit-dreams?utm_medium=organic&utm_source=microformat"
-      },
-      "b": {
-        "id": 233222,
-        "source_id": "sk_43503148",
-        "name": "R3HAB @ Kaos",
-        "venue": "Kaos",
-        "city": "Nanjing",
-        "country": "China",
-        "date": "2026-11-21",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43503148-r3hab-at-kaos?utm_medium=organic&utm_source=microformat"
-      }
-    },
-    {
-      "category": "possible-double-header",
-      "dj": "Tommy phillips",
-      "date": "2026-11-21",
-      "a": {
-        "id": 192942,
-        "source_id": "sk_43352301",
-        "name": "Tommy Phillips @ Secret Vault",
-        "venue": "Secret Vault",
-        "city": "Nottingham",
-        "country": "United Kingdom",
-        "date": "2026-11-21",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43352301-tommy-phillips-at-secret-vault?utm_medium=organic&utm_source=microformat"
-      },
-      "b": {
-        "id": 225562,
-        "source_id": "sk_43432178",
-        "name": "Tommy Phillips @ LAB11",
-        "venue": "LAB11",
-        "city": "Digbeth",
-        "country": "United Kingdom",
-        "date": "2026-11-21",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43432178-tommy-phillips-at-lab11?utm_medium=organic&utm_source=microformat"
+        "ticket_url": "https://www.songkick.com/concerts/43527969-layton-giordani-at-silo?utm_medium=organic&utm_source=microformat"
       }
     },
     {
@@ -353,6 +245,60 @@
         "date": "2026-12-03",
         "source": "songkick",
         "ticket_url": "https://www.songkick.com/concerts/43459077-vianne-at-soul-mama-angel?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "Luca Testa",
+      "date": "2026-12-04",
+      "a": {
+        "id": 190495,
+        "source_id": "sk_43393017",
+        "name": "Luca Testa @ Tabata",
+        "venue": "Tabata",
+        "city": "Sestriere",
+        "country": "Italy",
+        "date": "2026-12-04",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43393017-luca-testa-at-tabata?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 244324,
+        "source_id": "sk_43524587",
+        "name": "Luca Testa @ Centralino",
+        "venue": "Centralino",
+        "city": "Turin",
+        "country": "Italy",
+        "date": "2026-12-04",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43524587-luca-testa-at-centralino?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "Solardo",
+      "date": "2026-12-04",
+      "a": {
+        "id": 223856,
+        "source_id": "sk_43469041",
+        "name": "Solardo @ Halcyon",
+        "venue": "Halcyon",
+        "city": "San Francisco",
+        "country": "United States",
+        "date": "2026-12-04",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43469041-solardo-at-halcyon?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 244667,
+        "source_id": "sk_43528966",
+        "name": "Solardo @ Halcyon",
+        "venue": "Halcyon",
+        "city": "Austin",
+        "country": "United States",
+        "date": "2026-12-04",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43528966-solardo-at-halcyon?utm_medium=organic&utm_source=microformat"
       }
     },
     {
@@ -465,6 +411,87 @@
     },
     {
       "category": "possible-double-header",
+      "dj": "Mungo's Hi Fi",
+      "date": "2026-12-12",
+      "a": {
+        "id": 207950,
+        "source_id": "sk_43441948",
+        "name": "Mungo's Hi Fi @ Frigo 16, Le 109",
+        "venue": "Frigo 16, Le 109",
+        "city": "Nice",
+        "country": "France",
+        "date": "2026-12-12",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43441948-mungos-hi-fi-at-frigo-16-le-109?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 246428,
+        "source_id": "sk_43488531",
+        "name": "Mungo's Hi Fi @ Stadium De Vitrolles",
+        "venue": "Stadium De Vitrolles",
+        "city": "Vitrolles",
+        "country": "France",
+        "date": "2026-12-12",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43488531-eesah-at-stadium-de-vitrolles?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "Max Dean",
+      "date": "2026-12-28",
+      "a": {
+        "id": 210407,
+        "source_id": "sk_43457291",
+        "name": "Max Dean @ LAB11",
+        "venue": "LAB11",
+        "city": "Digbeth",
+        "country": "United Kingdom",
+        "date": "2026-12-28",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43457291-max-dean-at-lab11?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 244034,
+        "source_id": "sk_43528667",
+        "name": "Max Dean @ Mint Xl",
+        "venue": "Mint Xl",
+        "city": "Leeds",
+        "country": "United Kingdom",
+        "date": "2026-12-28",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43528667-max-dean-at-mint-xl?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "Ben Hemsley",
+      "date": "2026-12-31",
+      "a": {
+        "id": 244113,
+        "source_id": "sk_43531202",
+        "name": "Ben Hemsley @ Liquid Room",
+        "venue": "Liquid Room",
+        "city": "Edinburgh",
+        "country": "United Kingdom",
+        "date": "2026-12-31",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43531202-ben-hemsley-at-liquid-room?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 244114,
+        "source_id": "sk_43531201",
+        "name": "Ben Hemsley @ Live House",
+        "venue": "Live House",
+        "city": "Dundee",
+        "country": "United Kingdom",
+        "date": "2026-12-31",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43531201-ben-hemsley-at-live-house?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
       "dj": "Dusky",
       "date": "2026-12-31",
       "a": {
@@ -542,6 +569,60 @@
         "date": "2026-12-31",
         "source": "songkick",
         "ticket_url": "https://www.songkick.com/concerts/43405524-dusky-at-huskisson-hotel?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "Horse Meat Disco",
+      "date": "2026-12-31",
+      "a": {
+        "id": 245819,
+        "source_id": "sk_43522876",
+        "name": "Horse Meat Disco @ Outernet",
+        "venue": "Outernet",
+        "city": "London",
+        "country": "United Kingdom",
+        "date": "2026-12-31",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43522876-crazy-p-at-outernet?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 245820,
+        "source_id": "sk_43525271",
+        "name": "Horse Meat Disco @ The Baltic Market",
+        "venue": "The Baltic Market",
+        "city": "Liverpool",
+        "country": "United Kingdom",
+        "date": "2026-12-31",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43525271-horse-meat-disco-at-baltic-market?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "Low Steppa",
+      "date": "2026-12-31",
+      "a": {
+        "id": 205514,
+        "source_id": "sk_43428383",
+        "name": "Low Steppa @ Depot Mayfield",
+        "venue": "Depot Mayfield",
+        "city": "Manchester",
+        "country": "United Kingdom",
+        "date": "2026-12-31",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43428383-glitterbox-at-depot-mayfield?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 244341,
+        "source_id": "sk_43531185",
+        "name": "Low Steppa @ OVO Arena",
+        "venue": "OVO Arena",
+        "city": "London",
+        "country": "United Kingdom",
+        "date": "2026-12-31",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43531185-basement-jaxx-at-ovo-arena?utm_medium=organic&utm_source=microformat"
       }
     },
     {
@@ -627,6 +708,33 @@
     },
     {
       "category": "possible-double-header",
+      "dj": "Skream",
+      "date": "2027-02-06",
+      "a": {
+        "id": 244716,
+        "source_id": "sk_43521615",
+        "name": "Skream @ Digital",
+        "venue": "Digital",
+        "city": "Newcastle Upon Tyne",
+        "country": "United Kingdom",
+        "date": "2027-02-06",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43521615-skream-at-digital?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 244717,
+        "source_id": "sk_43524513",
+        "name": "Skream @ Mint Xl",
+        "venue": "Mint Xl",
+        "city": "Leeds",
+        "country": "United Kingdom",
+        "date": "2027-02-06",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43524513-skream-at-mint-xl?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
       "dj": "KREAM",
       "date": "2027-02-20",
       "a": {
@@ -650,6 +758,114 @@
         "date": "2027-02-20",
         "source": "songkick",
         "ticket_url": "https://www.songkick.com/concerts/43475231-kream-at-echostage?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "John Summit",
+      "date": "2027-03-13",
+      "a": {
+        "id": 233326,
+        "source_id": "sk_43502056",
+        "name": "John Summit @ Big Sky Events Arena",
+        "venue": "Big Sky Events Arena",
+        "city": "Big Sky",
+        "country": "United States",
+        "date": "2027-03-13",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43502056-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 243521,
+        "source_id": "sk_43526692",
+        "name": "John Summit @ Big Sky Events Arena",
+        "venue": "Big Sky Events Arena",
+        "city": "Gallatin Gateway",
+        "country": "United States",
+        "date": "2027-03-13",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43526692-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "John Summit",
+      "date": "2027-03-13",
+      "a": {
+        "id": 233326,
+        "source_id": "sk_43502056",
+        "name": "John Summit @ Big Sky Events Arena",
+        "venue": "Big Sky Events Arena",
+        "city": "Big Sky",
+        "country": "United States",
+        "date": "2027-03-13",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43502056-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 243522,
+        "source_id": "sk_43526693",
+        "name": "John Summit @ Big Sky Events Arena",
+        "venue": "Big Sky Events Arena",
+        "city": "Gallatin Gateway",
+        "country": "United States",
+        "date": "2027-03-13",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43526693-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "John Summit",
+      "date": "2027-03-14",
+      "a": {
+        "id": 243523,
+        "source_id": "sk_43502057",
+        "name": "John Summit @ Big Sky Events Arena",
+        "venue": "Big Sky Events Arena",
+        "city": "Big Sky",
+        "country": "United States",
+        "date": "2027-03-14",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43502057-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 243524,
+        "source_id": "sk_43526699",
+        "name": "John Summit @ Big Sky Events Arena",
+        "venue": "Big Sky Events Arena",
+        "city": "Gallatin Gateway",
+        "country": "United States",
+        "date": "2027-03-14",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43526699-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "Calvin Harris",
+      "date": "2027-04-25",
+      "a": {
+        "id": 211887,
+        "source_id": "sk_43462918",
+        "name": "Calvin Harris @ Moody Center",
+        "venue": "Moody Center",
+        "city": "Austin",
+        "country": "United States",
+        "date": "2027-04-25",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43462918-calvin-harris-at-moody-center?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 243415,
+        "source_id": "sk_43531277",
+        "name": "Calvin Harris @ Ariat Arena",
+        "venue": "Ariat Arena",
+        "city": "Fort Worth",
+        "country": "United States",
+        "date": "2027-04-25",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43531277-calvin-harris-at-ariat-arena?utm_medium=organic&utm_source=microformat"
       }
     }
   ]

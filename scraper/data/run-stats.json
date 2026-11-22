@@ -1,31 +1,33 @@
 {
   "festivals": {
-    "added": [],
-    "candidates": 42
+    "added": [
+      "Beyond Wonderland at The Gorge"
+    ],
+    "candidates": 50
   },
   "dedupe": {
-    "generated": "2026-11-16T00:33:01.267Z",
-    "likelyErrors": 5,
-    "possibleDoubleHeaders": 19,
-    "ignoredFestival": 104,
+    "generated": "2026-11-22T10:11:57.616Z",
+    "likelyErrors": 6,
+    "possibleDoubleHeaders": 26,
+    "ignoredFestival": 95,
     "fragmentsMerged": 3,
-    "keepersMerged": 175,
-    "rowsDeleted": 1055
+    "keepersMerged": 198,
+    "rowsDeleted": 1070
   },
   "validate": {
-    "generated": "2026-11-16T00:33:08.338Z",
-    "future": 2448,
+    "generated": "2026-11-22T10:12:10.619Z",
+    "future": 2504,
     "cityCanonicalized": 0,
     "cityFromVenue": 0,
     "countryFilled": 0,
     "hubCountryFixed": 0,
     "djListsCleaned": 0,
-    "droppedNoGeo": 0,
+    "droppedNoGeo": 1,
     "droppedDate": 1,
     "droppedLegacyWebsite": 0,
-    "blocked": 3,
+    "blocked": 2,
     "namesakeDropped": 0,
-    "namesakeReview": 263,
+    "namesakeReview": 285,
     "dropped": 4,
     "geoFlags": {
       "hubMismatch": [],
@@ -34,14 +36,7 @@
         {
           "city": "Birmingham",
           "countries": [
-            "United Kingdom (16)",
-            "United States (1)"
-          ]
-        },
-        {
-          "city": "Oxford",
-          "countries": [
-            "United Kingdom (3)",
+            "United Kingdom (17)",
             "United States (1)"
           ]
         },
@@ -74,22 +69,36 @@
           ]
         },
         {
+          "city": "Oxford",
+          "countries": [
+            "United Kingdom (2)",
+            "United States (1)"
+          ]
+        },
+        {
           "city": "Santa Fe",
           "countries": [
-            "United States (1)",
-            "Argentina (1)"
+            "Argentina (1)",
+            "United States (1)"
           ]
         }
       ],
       "multiCountryCount": 7
     },
-    "droppedSamples": []
+    "droppedSamples": [
+      {
+        "name": "Frequency 2027",
+        "date": "2027-08-20",
+        "source": "songkick",
+        "source_id": "brutalismus_3000_2027_08_20_frequency_2027"
+      }
+    ]
   },
   "purge": {
-    "generated": "2026-11-16T00:33:54.671Z",
-    "cutoff": "2026-11-08",
+    "generated": "2026-11-22T10:13:24.777Z",
+    "cutoff": "2026-11-14",
     "retentionDays": 8,
-    "deleted": 109,
+    "deleted": 185,
     "orphanSavedEvents": {
       "status": "ok",
       "found": 0,
@@ -97,12 +106,12 @@
     }
   },
   "namesake": {
-    "generated": "2026-11-16T00:33:08.338Z",
+    "generated": "2026-11-22T10:12:10.620Z",
     "rules": [],
     "allowListed": 0,
     "droppedCount": 0,
     "dropped": [],
-    "reviewCount": 263,
+    "reviewCount": 285,
     "review": [
       {
         "source_id": "diplo_2026_12_04_universidad_sim_n_bol_var",
@@ -121,18 +130,19 @@
         ]
       },
       {
-        "source_id": "sk_43394804",
-        "name": "Azyr @ Y Plas, Cardiff University Students' Union",
-        "dj": "Azyr",
-        "venue": "Y Plas, Cardiff University Students' Union",
-        "city": "Cardiff",
-        "country": "United Kingdom",
-        "date": "2026-11-20",
-        "ticket_url": "https://www.songkick.com/concerts/43394804-azyr-at-y-plas-cardiff-university-students-union?utm_medium=organic&utm_source=microformat",
+        "source_id": "sk_43490108",
+        "name": "Rossi @ The Church",
+        "dj": "Rossi.",
+        "venue": "The Church",
+        "city": "Denver",
+        "country": "United States",
+        "date": "2026-12-12",
+        "ticket_url": "https://www.songkick.com/concerts/43490108-rossi-at-church?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
+          "one-word name (common-name collision risk)",
+          "same DJ listed in another country the next day"
         ]
       },
       {
@@ -174,6 +184,21 @@
         "country": "United States",
         "date": "2026-12-11",
         "ticket_url": "https://www.songkick.com/concerts/43463710-beltran-at-fillmore-auditorium?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43529602",
+        "name": "ANOTR @ St. Regis Hotel",
+        "dj": "ANOTR",
+        "venue": "St. Regis Hotel",
+        "city": "Aspen",
+        "country": "United States",
+        "date": "2026-12-31",
+        "ticket_url": "https://www.songkick.com/concerts/43529602-anotr-at-st-regis-hotel?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
@@ -301,31 +326,17 @@
         ]
       },
       {
-        "source_id": "sk_43471441",
-        "name": "Ben Sims @ Auditorium",
-        "dj": "Ben Sims",
-        "venue": "Auditorium",
-        "city": "Medellin",
-        "country": "Colombia",
-        "date": "2026-11-20",
-        "ticket_url": "https://www.songkick.com/concerts/43471441-assailants-ben-sims-and-truncate-at-auditorium?utm_medium=organic&utm_source=microformat",
+        "source_id": "sk_43526681",
+        "name": "Purple Disco Machine @ Compensa Concert Hall",
+        "dj": "Purple Disco Machine",
+        "venue": "Compensa Concert Hall",
+        "city": "Vilnius",
+        "country": "Lithuania",
+        "date": "2027-10-21",
+        "ticket_url": "https://www.songkick.com/concerts/43526681-purple-disco-machine-at-compensa-concert-hall?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)"
-        ]
-      },
-      {
-        "source_id": "sk_43203345",
-        "name": "Madeon @ The Majestic Café",
-        "dj": "Madeon",
-        "venue": "The Majestic Café",
-        "city": "Detroit",
-        "country": "United States",
-        "date": "2026-11-20",
-        "ticket_url": "https://www.songkick.com/concerts/43203345-madeon-at-majestic-cafe?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "one-word name (common-name collision risk)",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
           "same DJ listed in another country the next day"
         ]
       }

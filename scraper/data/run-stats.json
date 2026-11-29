@@ -1,22 +1,20 @@
 {
   "festivals": {
-    "added": [
-      "Beyond Wonderland at The Gorge"
-    ],
-    "candidates": 50
+    "added": [],
+    "candidates": 56
   },
   "dedupe": {
-    "generated": "2026-11-22T10:11:57.616Z",
-    "likelyErrors": 6,
-    "possibleDoubleHeaders": 26,
-    "ignoredFestival": 95,
+    "generated": "2026-11-29T10:42:16.026Z",
+    "likelyErrors": 8,
+    "possibleDoubleHeaders": 32,
+    "ignoredFestival": 97,
     "fragmentsMerged": 3,
-    "keepersMerged": 198,
-    "rowsDeleted": 1070
+    "keepersMerged": 214,
+    "rowsDeleted": 1161
   },
   "validate": {
-    "generated": "2026-11-22T10:12:10.619Z",
-    "future": 2504,
+    "generated": "2026-11-29T10:42:25.984Z",
+    "future": 2507,
     "cityCanonicalized": 0,
     "cityFromVenue": 0,
     "countryFilled": 0,
@@ -25,10 +23,10 @@
     "droppedNoGeo": 1,
     "droppedDate": 1,
     "droppedLegacyWebsite": 0,
-    "blocked": 2,
+    "blocked": 1,
     "namesakeDropped": 0,
     "namesakeReview": 285,
-    "dropped": 4,
+    "dropped": 3,
     "geoFlags": {
       "hubMismatch": [],
       "hubMismatchCount": 0,
@@ -36,15 +34,8 @@
         {
           "city": "Birmingham",
           "countries": [
-            "United Kingdom (17)",
+            "United Kingdom (16)",
             "United States (1)"
-          ]
-        },
-        {
-          "city": "Saint Martin",
-          "countries": [
-            "Anguilla (1)",
-            "Saint Martin (1)"
           ]
         },
         {
@@ -55,9 +46,16 @@
           ]
         },
         {
+          "city": "Saint Martin",
+          "countries": [
+            "Saint Martin (1)",
+            "Anguilla (1)"
+          ]
+        },
+        {
           "city": "Hamilton",
           "countries": [
-            "Australia (2)",
+            "Australia (1)",
             "Canada (1)"
           ]
         },
@@ -65,7 +63,7 @@
           "city": "Lincoln",
           "countries": [
             "United States (1)",
-            "United Kingdom (1)"
+            "United Kingdom (2)"
           ]
         },
         {
@@ -95,10 +93,10 @@
     ]
   },
   "purge": {
-    "generated": "2026-11-22T10:13:24.777Z",
-    "cutoff": "2026-11-14",
+    "generated": "2026-11-29T10:43:49.718Z",
+    "cutoff": "2026-11-21",
     "retentionDays": 8,
-    "deleted": 185,
+    "deleted": 290,
     "orphanSavedEvents": {
       "status": "ok",
       "found": 0,
@@ -106,7 +104,7 @@
     }
   },
   "namesake": {
-    "generated": "2026-11-22T10:12:10.620Z",
+    "generated": "2026-11-29T10:42:25.984Z",
     "rules": [],
     "allowListed": 0,
     "droppedCount": 0,
@@ -143,6 +141,21 @@
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
           "one-word name (common-name collision risk)",
           "same DJ listed in another country the next day"
+        ]
+      },
+      {
+        "source_id": "sk_43538745",
+        "name": "Alisha @ Groove Club Bremen",
+        "dj": "Alisha",
+        "venue": "Groove Club Bremen",
+        "city": "Bremen",
+        "country": "Germany",
+        "date": "2026-12-04",
+        "ticket_url": "https://www.songkick.com/concerts/43538745-alisha-at-groove-club-bremen?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "one-word name (common-name collision risk)",
+          "same DJ listed in another country the same day"
         ]
       },
       {
@@ -236,21 +249,6 @@
         ]
       },
       {
-        "source_id": "sk_43466353",
-        "name": "Riordan @ Shrine Auditorium",
-        "dj": "Riordan",
-        "venue": "Shrine Auditorium",
-        "city": "Los Angeles",
-        "country": "United States",
-        "date": "2027-01-22",
-        "ticket_url": "https://www.songkick.com/concerts/43466353-riordan-at-shrine-auditorium?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
-        ]
-      },
-      {
         "source_id": "sk_43256703",
         "name": "Luciano @ Kultur- & Festspielhaus Wittenberge",
         "dj": "Luciano",
@@ -326,14 +324,14 @@
         ]
       },
       {
-        "source_id": "sk_43526681",
-        "name": "Purple Disco Machine @ Compensa Concert Hall",
+        "source_id": "sk_43445124",
+        "name": "Purple Disco Machine @ Zenith, die Kulturhalle",
         "dj": "Purple Disco Machine",
-        "venue": "Compensa Concert Hall",
-        "city": "Vilnius",
-        "country": "Lithuania",
-        "date": "2027-10-21",
-        "ticket_url": "https://www.songkick.com/concerts/43526681-purple-disco-machine-at-compensa-concert-hall?utm_medium=organic&utm_source=microformat",
+        "venue": "Zenith, die Kulturhalle",
+        "city": "Munich",
+        "country": "Germany",
+        "date": "2027-10-15",
+        "ticket_url": "https://www.songkick.com/concerts/43445124-purple-disco-machine-at-zenith-die-kulturhalle?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",

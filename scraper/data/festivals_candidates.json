@@ -818,5 +818,83 @@
     "status": "pending",
     "reason": "DB festival-like title; needs review",
     "first_seen": "2026-11-22"
+  },
+  {
+    "key": "havelbeats festival",
+    "name": "Havelbeats Festival",
+    "city": "Berlin",
+    "country": "Germany",
+    "date": "2027-08-06",
+    "ra_id": "2556772",
+    "via": "generic",
+    "artists": 0,
+    "known_artists": 0,
+    "first_seen": "2026-11-29",
+    "status": "pending",
+    "reason": "only 0 listed artists"
+  },
+  {
+    "key": "alle farben x knallblech",
+    "name": "Alle Farben x Knallblech",
+    "city": "Cologne",
+    "country": "Germany",
+    "date": "2027-07-24",
+    "ra_id": "2595512",
+    "via": "generic",
+    "artists": 1,
+    "known_artists": 0,
+    "first_seen": "2026-11-29",
+    "status": "pending",
+    "reason": "title has no festival keyword"
+  },
+  {
+    "key": "pltfrm forest festival",
+    "name": "PLTFRM Forest Festival",
+    "city": "Scotland",
+    "country": "United Kingdom",
+    "date": "2027-06-26",
+    "ra_id": "2584790",
+    "via": "generic",
+    "artists": 0,
+    "known_artists": 0,
+    "first_seen": "2026-11-29",
+    "status": "pending",
+    "reason": "only 0 listed artists"
+  },
+  {
+    "key": "the big 80s summer festival in manchester",
+    "name": "The Big 80s Summer Festival in Manchester!",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 0,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-11-29"
+  },
+  {
+    "key": "breakaway music festival",
+    "name": "Breakaway Music Festival",
+    "city": "Tampa",
+    "country": "United States",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 0,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-11-29"
+  },
+  {
+    "key": "elements music and arts festival",
+    "name": "Elements Music and Arts Festival",
+    "city": "Long Pond",
+    "country": "United States",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 0,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-11-29"
   }
 ]

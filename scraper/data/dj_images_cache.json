@@ -150,6 +150,12 @@
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
   },
+  "addy": {
+    "name": "Addy",
+    "img": "https://static.ra.co/images/profiles/addy.jpg?dateUpdated=1795415352933",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "adhs": {
     "name": "A.D.H.S.",
     "img": "https://static.ra.co/images/profiles/square/adhs.jpg?dateUpdated=1724419154167",
@@ -256,7 +262,8 @@
     "name": "Airwolf Paradise",
     "img": "https://static.ra.co/images/profiles/square/airwolfparadise.jpg?dateUpdated=1693477006000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "akalex": {
     "name": "Akalex",
@@ -803,6 +810,12 @@
     "checked": "2026-11-16",
     "websiteChecked": "2026-11-16"
   },
+  "antoniodeangelis": {
+    "name": "Antonio De Angelis",
+    "img": "https://static.ra.co/images/profiles/square/antoniodeangelis.jpg?dateUpdated=1795097171477",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "anxhela": {
     "name": "ANXHELA",
     "img": "https://static.ra.co/images/profiles/square/anxhela.jpg?dateUpdated=1790899289263",
@@ -1298,6 +1311,12 @@
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
   },
+  "binh": {
+    "name": "Binh",
+    "img": "https://static.ra.co/images/profiles/binh.jpg?dateUpdated=1755614205000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "biscits": {
     "name": "Biscits",
     "img": "https://static.ra.co/images/profiles/biscits.jpg?dateUpdated=1575386597000",
@@ -1369,6 +1388,12 @@
     "checked": "2026-10-18",
     "replaced": "https://static.ra.co/images/profiles/square/blawan.jpg?dateUpdated=1500477833000",
     "freshChecked": "2026-11-15"
+  },
+  "blckmamba": {
+    "name": "Blck Mamba",
+    "img": "https://static.ra.co/images/profiles/square/blckmamba.jpg?dateUpdated=1632238975000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "blk": {
     "name": "blk.",
@@ -1489,7 +1514,8 @@
     "name": "Britney Speed",
     "img": "https://static.ra.co/images/profiles/square/britneyspeed.jpg?dateUpdated=1701188113000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "brunello": {
     "name": "Brunello",
@@ -1593,11 +1619,18 @@
     "replaced": "https://static.ra.co/images/profiles/caiiro.jpg?dateUpdated=1563268088000",
     "freshChecked": "2026-11-15"
   },
+  "caleblaurenson": {
+    "name": "Caleb Laurenson",
+    "img": "https://static.ra.co/images/profiles/square/caleblaurenson.jpg?dateUpdated=1788487651000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "calibre": {
     "name": "Calibre",
     "img": "https://static.ra.co/images/profiles/square/calibre.jpg?dateUpdated=1693476059587",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "callsuper": {
     "name": "Call Super",
@@ -1672,7 +1705,8 @@
     "name": "Carla Schmitt",
     "img": "https://static.ra.co/images/profiles/square/carlaschmitt.jpg?dateUpdated=1669715589000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "carlcox": {
     "name": "Carl Cox",
@@ -1806,6 +1840,12 @@
     "img": "https://static.ra.co/images/profiles/square/chanceknot.jpg?dateUpdated=1790033658510",
     "source": "ra",
     "checked": "2026-10-18"
+  },
+  "chaosinthecbd": {
+    "name": "Chaos In The CBD",
+    "img": "https://static.ra.co/images/profiles/square/chaosinthecbd.jpg?dateUpdated=1773154331617",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "chapterandverse": {
     "name": "Chapter & Verse",
@@ -2006,6 +2046,12 @@
     "source": "ra",
     "checked": "2026-10-18"
   },
+  "cleopard2000": {
+    "name": "Cleopard2000",
+    "img": "https://static.ra.co/images/profiles/square/cleopard2000.jpg?dateUpdated=1678963493000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "cloonee": {
     "name": "Cloonee",
     "img": "https://static.ra.co/images/profiles/square/cloonee.jpg?dateUpdated=1746099364000",
@@ -2017,6 +2063,12 @@
     "img": "https://static.ra.co/images/profiles/square/cloudy.jpg?dateUpdated=1785480278000",
     "source": "ra",
     "checked": "2026-10-18"
+  },
+  "cltx": {
+    "name": "CLTX",
+    "img": "https://static.ra.co/images/profiles/cltx.jpg?dateUpdated=1583842023000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "clubangel": {
     "name": "Club Angel",
@@ -2043,6 +2095,12 @@
     "img": "https://static.ra.co/images/profiles/square/confidentialrecipe.jpg?dateUpdated=1741748047553",
     "source": "ra",
     "checked": "2026-11-16"
+  },
+  "conradtaylor": {
+    "name": "Conrad Taylor",
+    "img": "https://static.ra.co/images/profiles/square/conradtaylor.jpg?dateUpdated=1778186865480",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "coone": {
     "name": "Coone",
@@ -2083,6 +2141,12 @@
     "replaced": "https://static.ra.co/images/profiles/cristoph.jpg?dateUpdated=1685015569000",
     "freshChecked": "2026-11-15"
   },
+  "cromby": {
+    "name": "Cromby",
+    "img": "https://static.ra.co/images/profiles/square/cromby.jpg?dateUpdated=1768400646110",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "crusy": {
     "name": "Crusy",
     "img": "https://static.ra.co/images/profiles/square/crusy.jpg?dateUpdated=1748610294000",
@@ -2107,7 +2171,8 @@
     "name": "Cyclops",
     "img": "https://static.ra.co/images/profiles/cyclops.jpg?dateUpdated=1378156787000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "cyvira": {
     "name": "cyvira",
@@ -2331,7 +2396,8 @@
     "name": "Dazee",
     "img": "https://static.ra.co/images/profiles/dazee.jpg?dateUpdated=1391126400000",
     "source": "ra",
-    "checked": "2026-11-16"
+    "checked": "2026-11-16",
+    "freshChecked": "2026-11-29"
   },
   "dblockandstefan": {
     "name": "D-Block & S-te-Fan",
@@ -2603,7 +2669,8 @@
     "name": "Djammin",
     "img": "https://static.ra.co/images/profiles/square/djammin.jpg?dateUpdated=1730377211000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "djardi": {
     "name": "DJ Ardi",
@@ -2649,7 +2716,8 @@
     "name": "DJ EZ",
     "img": "https://static.ra.co/images/profiles/square/djez.jpg?dateUpdated=1715797096000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "djfuckoff": {
     "name": "DJ Fuckoff",
@@ -2677,6 +2745,12 @@
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
   },
+  "djharri": {
+    "name": "DJ Harri",
+    "img": null,
+    "source": "none",
+    "checked": "2026-11-29"
+  },
   "djheartstring": {
     "name": "DJ HEARTSTRING",
     "img": "https://cdn-images.dzcdn.net/images/artist/023e151042124edc1c2e6c950bc2076a/1000x1000-000000-80-0-0.jpg",
@@ -2702,7 +2776,8 @@
     "name": "Dj Kosmos",
     "img": "https://static.ra.co/images/profiles/square/djkosmos.jpg?dateUpdated=1707820903000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "djkoze": {
     "name": "DJ Koze",
@@ -2815,7 +2890,8 @@
     "name": "DJ SS",
     "img": "https://static.ra.co/images/profiles/square/djss.jpg?dateUpdated=1689588629000",
     "source": "ra",
-    "checked": "2026-11-16"
+    "checked": "2026-11-16",
+    "freshChecked": "2026-11-29"
   },
   "djstingray313": {
     "name": "DJ Stingray 313",
@@ -2862,6 +2938,12 @@
     "checked": "2026-10-18",
     "replaced": "https://static.ra.co/images/profiles/domdolla.jpg?dateUpdated=1680695259000",
     "freshChecked": "2026-11-15"
+  },
+  "domeniccappello": {
+    "name": "Domenic Cappello",
+    "img": "https://static.ra.co/images/profiles/square/domeniccappello.jpg?dateUpdated=1507119370000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "donatodozzy": {
     "name": "Donato Dozzy",
@@ -2934,7 +3016,8 @@
     "name": "DRIIA",
     "img": "https://static.ra.co/images/profiles/square/driia.jpg?dateUpdated=1724101138000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "drizzyclare": {
     "name": "Drizzyclare",
@@ -3148,7 +3231,8 @@
     "name": "Eileen",
     "img": "https://static.ra.co/images/profiles/square/eileen.jpg?dateUpdated=1698838961000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "eksman": {
     "name": "Eksman",
@@ -3178,6 +3262,12 @@
     "img": "https://images.sk-static.com/images/media/profile_images/artists/4093381/huge_avatar",
     "source": "songkick-event",
     "checked": "2026-10-18"
+  },
+  "eliasmazian": {
+    "name": "Elias Mazian",
+    "img": "https://static.ra.co/images/profiles/square/eliasmazian.jpg?dateUpdated=1757681360067",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "elibrown": {
     "name": "Eli Brown",
@@ -3269,6 +3359,18 @@
     "source": "ra",
     "checked": "2026-10-18"
   },
+  "emma2000": {
+    "name": "Emma 2000",
+    "img": "https://static.ra.co/images/profiles/square/emma2000.jpg?dateUpdated=1757960302697",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
+  "emmab": {
+    "name": "Emma B",
+    "img": "https://static.ra.co/images/profiles/square/emmab.jpg?dateUpdated=1635338906000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "empireofthesun": {
     "name": "Empire of the Sun",
     "img": "https://static.ra.co/images/profiles/empireofthesun.jpg?dateUpdated=1778196610177",
@@ -3280,7 +3382,8 @@
     "name": "Enigmatik",
     "img": "https://static.ra.co/images/profiles/square/enigmatik.jpg?dateUpdated=1696951617000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "enricafalqui": {
     "name": "Enrica Falqui",
@@ -3343,6 +3446,12 @@
     "source": "ra",
     "checked": "2026-11-16"
   },
+  "esilise": {
+    "name": "Esilise",
+    "img": "https://static.ra.co/images/profiles/square/esilise.jpg?dateUpdated=1788790412763",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "eskuche": {
     "name": "Eskuche",
     "img": "https://static.ra.co/images/profiles/eskuche.jpg?dateUpdated=1493152039407",
@@ -3402,6 +3511,12 @@
     "img": "https://images.sk-static.com/images/media/profile_images/artists/9038179/huge_avatar",
     "source": "songkick",
     "checked": "2026-10-18"
+  },
+  "fabiosantos": {
+    "name": "Fabio Santos",
+    "img": "https://static.ra.co/images/profiles/square/fabiosantos.jpg?dateUpdated=1795541386603",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "fadimohem": {
     "name": "Fadi Mohem",
@@ -3510,7 +3625,8 @@
     "name": "Ferdiyei",
     "img": "https://static.ra.co/images/profiles/square/ferdiyei.jpg?dateUpdated=1626113920000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "ferreckdawn": {
     "name": "Ferreck Dawn",
@@ -3559,7 +3675,7 @@
     "name": "FISHER",
     "img": "https://www.theaudiodb.com/images/media/artist/thumb/fisher-6191256ae5f21.jpg",
     "source": "override",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
   },
   "fjaak": {
     "name": "FJAAK",
@@ -3575,6 +3691,12 @@
     "source": "ra",
     "checked": "2026-10-18",
     "matched": "fka.m4a"
+  },
+  "flashgea": {
+    "name": "Flash Gea",
+    "img": "https://static.ra.co/images/profiles/square/flashgea.jpg?dateUpdated=1660812850000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "flavad": {
     "name": "Flava D",
@@ -3769,7 +3891,8 @@
     "name": "Funsta",
     "img": "https://static.ra.co/images/profiles/funsta.jpg?dateUpdated=1453303567560",
     "source": "ra",
-    "checked": "2026-11-16"
+    "checked": "2026-11-16",
+    "freshChecked": "2026-11-29"
   },
   "future666": {
     "name": "Future 666",
@@ -4457,7 +4580,8 @@
     "name": "Isa Rojas",
     "img": "https://static.ra.co/images/profiles/square/isarojas.jpg?dateUpdated=1692900349203",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "isgwan": {
     "name": "IsGwan",
@@ -4630,11 +4754,23 @@
     "checked": "2026-11-15",
     "matched": "Jerro"
   },
+  "jessemaas": {
+    "name": "Jesse Maas",
+    "img": "https://static.ra.co/images/profiles/square/jessemaas.jpg?dateUpdated=1770815032270",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "jessicaaudiffred": {
     "name": "Jessica Audiffred",
     "img": "https://images.sk-static.com/images/media/profile_images/artists/8771504/huge_avatar",
     "source": "songkick",
     "checked": "2026-10-18"
+  },
+  "jessiedols": {
+    "name": "Jessie Dols",
+    "img": "https://static.ra.co/images/profiles/square/jessiedols.jpg?dateUpdated=1779353142483",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "jhobei": {
     "name": "Jhobei",
@@ -4662,6 +4798,12 @@
     "checked": "2026-10-18",
     "replaced": "https://static.ra.co/images/profiles/joachimpastor.jpg?dateUpdated=1444046387520",
     "freshChecked": "2026-11-15"
+  },
+  "jobdejong": {
+    "name": "Job de Jong",
+    "img": "https://static.ra.co/images/profiles/square/jobdejong.jpg?dateUpdated=1725297021000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "jobjobse": {
     "name": "Job Jobse",
@@ -4736,6 +4878,12 @@
     "source": "ra",
     "checked": "2026-10-18"
   },
+  "johntalabot": {
+    "name": "John Talabot",
+    "img": "https://cdn-images.dzcdn.net/images/artist/668c61c240e55fa1e1fcfd4534561424/1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "checked": "2026-11-29"
+  },
   "jok": {
     "name": "J-OK",
     "img": "https://cdn-images.dzcdn.net/images/artist/4a0c401cbba53915161d77123bb76188/1000x1000-000000-80-0-0.jpg",
@@ -4782,6 +4930,12 @@
     "source": "ra",
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
+  },
+  "jordino": {
+    "name": "Jordino",
+    "img": "https://static.ra.co/images/profiles/square/jordino.jpg?dateUpdated=1748922600000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "jorisvoorn": {
     "name": "Joris Voorn",
@@ -5362,6 +5516,12 @@
     "source": "ra",
     "checked": "2026-10-18"
   },
+  "kyrakhaldi": {
+    "name": "Kyra Khaldi",
+    "img": "https://static.ra.co/images/profiles/square/kyrakhaldi.jpg?dateUpdated=1675853133000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "kyruh": {
     "name": "KYRUH",
     "img": "https://static.ra.co/images/profiles/square/kyruh.jpg?dateUpdated=1790111807300",
@@ -5373,6 +5533,12 @@
     "img": "https://static.ra.co/images/profiles/square/labadcurly.jpg?dateUpdated=1785316514000",
     "source": "ra",
     "checked": "2026-11-16"
+  },
+  "labouts": {
+    "name": "Labouts",
+    "img": "https://static.ra.co/images/profiles/square/labouts.jpg?dateUpdated=1628585784000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "lacchesi": {
     "name": "Lacchesi",
@@ -5648,6 +5814,13 @@
     "source": "deezer",
     "checked": "2026-10-18"
   },
+  "lizze": {
+    "name": "lizz.e",
+    "img": "https://cdn-images.dzcdn.net/images/artist//1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "checked": "2026-11-29",
+    "matched": "Lizz.E"
+  },
   "lizzywang": {
     "name": "Lizzy Wang",
     "img": "https://images.sk-static.com/images/media/profile_images/artists/10153293/huge_avatar",
@@ -5797,15 +5970,21 @@
   },
   "luci": {
     "name": "luci.",
-    "img": null,
-    "source": "none",
-    "checked": "2026-11-22"
+    "img": "https://cdn-images.dzcdn.net/images/artist//1000x1000-000000-80-0-0.jpg",
+    "source": "deezer",
+    "checked": "2026-11-29"
   },
   "luciano": {
     "name": "Luciano",
     "img": "https://static.ra.co/images/profiles/square/luciano.jpg?dateUpdated=1768981436057",
     "source": "ra",
     "checked": "2026-10-18"
+  },
+  "luckydonegone": {
+    "name": "Lucky Done Gone",
+    "img": null,
+    "source": "none",
+    "checked": "2026-11-29"
   },
   "luigimadonna": {
     "name": "Luigi Madonna",
@@ -6286,6 +6465,12 @@
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
   },
+  "mateclair": {
+    "name": "Mat Eclair",
+    "img": "https://static.ra.co/images/profiles/square/mateclair.jpg?dateUpdated=1792091396000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "mateo": {
     "name": "Mateo",
     "img": "https://static.ra.co/images/profiles/mateo.jpg?dateUpdated=1281301544000",
@@ -6455,6 +6640,18 @@
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
   },
+  "merelhelderman": {
+    "name": "Merel Helderman",
+    "img": "https://static.ra.co/images/profiles/square/merelhelderman.jpg?dateUpdated=1768471583000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
+  "mery": {
+    "name": "Mery",
+    "img": "https://static.ra.co/images/profiles/square/mery.jpg?dateUpdated=1785318043000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "metodihristov": {
     "name": "Metodi Hristov",
     "img": "https://images.sk-static.com/images/media/profile_images/artists/5085308/huge_avatar",
@@ -6507,6 +6704,12 @@
     "img": "https://static.ra.co/images/profiles/square/michenlo.jpg?dateUpdated=1763737216330",
     "source": "ra",
     "checked": "2026-11-16"
+  },
+  "microplastics": {
+    "name": "Microplastics",
+    "img": "https://static.ra.co/images/profiles/square/microplastics.jpg?dateUpdated=1775726814000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "midland": {
     "name": "Midland",
@@ -7002,6 +7205,12 @@
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
   },
+  "niks": {
+    "name": "NIKS",
+    "img": "https://static.ra.co/images/profiles/square/niks.jpg?dateUpdated=1761730731017",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "nilsvanzandt": {
     "name": "Nils Van Zandt",
     "img": "https://cdn-images.dzcdn.net/images/artist/484962bf640b91c38d7284ea778b77de/1000x1000-000000-80-0-0.jpg",
@@ -7396,7 +7605,7 @@
     "name": "Padre Guilherme",
     "img": "https://bpmradar.com/img/djs/padreguilherme.png",
     "source": "override",
-    "checked": "2026-11-27"
+    "checked": "2026-12-02"
   },
   "paigetomlinson": {
     "name": "Paige Tomlinson",
@@ -7433,6 +7642,12 @@
     "img": "https://images.sk-static.com/images/media/profile_images/artists/10316236/huge_avatar",
     "source": "songkick",
     "checked": "2026-10-18"
+  },
+  "paralich": {
+    "name": "Paralich",
+    "img": "https://static.ra.co/images/profiles/square/paralich.jpg?dateUpdated=1645450343000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "paramida": {
     "name": "Paramida",
@@ -7657,6 +7872,12 @@
     "checked": "2026-10-18",
     "matched": "Philou"
   },
+  "philoulouzolo": {
+    "name": "Philou Louzolo",
+    "img": "https://static.ra.co/images/profiles/square/philoulouzolo.jpg?dateUpdated=1502485486070",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "phuturenoize": {
     "name": "Phuture Noize",
     "img": "https://images.sk-static.com/images/media/profile_images/artists/7573409/huge_avatar",
@@ -7769,6 +7990,12 @@
     "img": "https://static.ra.co/images/profiles/priku.jpg?dateUpdated=1759137894140",
     "source": "ra",
     "checked": "2026-10-18"
+  },
+  "priori": {
+    "name": "Priori",
+    "img": "https://static.ra.co/images/profiles/square/priori.jpg?dateUpdated=1616164576640",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "promozo": {
     "name": "Promo ZO",
@@ -8035,6 +8262,12 @@
     "source": "ra",
     "checked": "2026-10-18"
   },
+  "retromigration": {
+    "name": "Retromigration",
+    "img": "https://static.ra.co/images/profiles/square/retromigration.jpg?dateUpdated=1790586218737",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "rezz": {
     "name": "Rezz",
     "img": "https://cdn-images.dzcdn.net/images/artist/d1b32eea9b8b894fd088ea36f15dc52d/1000x1000-000000-80-0-0.jpg",
@@ -8165,6 +8398,18 @@
     "replaced": "https://static.ra.co/images/profiles/square/rogersanchez.jpg?dateUpdated=1517835636000",
     "freshChecked": "2026-11-15"
   },
+  "roiperez": {
+    "name": "Roi Perez",
+    "img": "https://static.ra.co/images/profiles/square/roiperez.jpg?dateUpdated=1668780532000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
+  "romaingarcia": {
+    "name": "Romain Garcia",
+    "img": "https://static.ra.co/images/profiles/square/romaingarcia.jpg?dateUpdated=1573652240000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "romanesantarelli": {
     "name": "Romane Santarelli",
     "img": "https://static.ra.co/images/profiles/square/romanesantarelli.jpg?dateUpdated=1588118400000",
@@ -8214,7 +8459,8 @@
     "name": "Roska",
     "img": "https://static.ra.co/images/profiles/square/roska.jpg?dateUpdated=1609773507000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "rossfromfriends": {
     "name": "Ross From Friends",
@@ -8481,6 +8727,12 @@
     "source": "ra",
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
+  },
+  "sangarang": {
+    "name": "Sangarang",
+    "img": "https://static.ra.co/images/profiles/square/sangarang.jpg?dateUpdated=1792081390713",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "sanholo": {
     "name": "San Holo",
@@ -8839,6 +9091,12 @@
     "matched": "sim0ne",
     "freshChecked": "2026-11-15"
   },
+  "simonedekunovich": {
+    "name": "Simone de Kunovich",
+    "img": "https://static.ra.co/images/profiles/square/simonedekunovich.jpg?dateUpdated=1775764416317",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "simula": {
     "name": "Simula",
     "img": "https://static.ra.co/images/profiles/square/simula.jpg?dateUpdated=1726562813000",
@@ -8967,6 +9225,12 @@
     "replaced": "https://static.ra.co/images/profiles/square/sonnyfodera.jpg?dateUpdated=1651174267000",
     "freshChecked": "2026-11-15"
   },
+  "sophiemcalister": {
+    "name": "Sophie McAlister",
+    "img": "https://static.ra.co/images/profiles/sophiemcalister.jpg?dateUpdated=1707478381000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "soraerebrocken": {
     "name": "Soraere Brocken",
     "img": "https://static.ra.co/images/profiles/square/soraerebrocken.jpg?dateUpdated=1756716172550",
@@ -8987,6 +9251,12 @@
     "source": "ra",
     "checked": "2026-10-18",
     "freshChecked": "2026-11-15"
+  },
+  "soundmetaphorsdjs": {
+    "name": "Sound Metaphors Djs",
+    "img": "https://static.ra.co/images/profiles/square/soundmetaphorsdjs.jpg?dateUpdated=1768310894867",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "southstar": {
     "name": "southstar",
@@ -9111,6 +9381,12 @@
     "replaced": "https://static.ra.co/images/profiles/steveaoki.jpg?dateUpdated=1472640544000",
     "freshChecked": "2026-11-15"
   },
+  "steviecox": {
+    "name": "Stevie Cox",
+    "img": "https://static.ra.co/images/profiles/square/steviecox.jpg?dateUpdated=1790535195417",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "stryv": {
     "name": "Stryv",
     "img": "https://images.sk-static.com/images/media/profile_images/artists/10342354/huge_avatar",
@@ -9144,6 +9420,12 @@
     "source": "songkick",
     "checked": "2026-10-18"
   },
+  "subzero": {
+    "name": "Sub Zero",
+    "img": "https://static.ra.co/images/profiles/subzero.jpg?dateUpdated=1454065625887",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "subzeroproject": {
     "name": "Sub Zero Project",
     "img": "https://images.sk-static.com/images/media/profile_images/artists/8436338/huge_avatar",
@@ -9167,7 +9449,8 @@
     "name": "Supa D",
     "img": "https://static.ra.co/images/profiles/supad.jpg?dateUpdated=1276007413000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "superflu": {
     "name": "Super Flu",
@@ -9238,6 +9521,12 @@
     "img": "https://static.ra.co/images/profiles/square/sxcl.jpg?dateUpdated=1759923222000",
     "source": "ra",
     "checked": "2026-11-16"
+  },
+  "sydneyblu": {
+    "name": "Sydney Blu",
+    "img": "https://static.ra.co/images/profiles/square/sydneyblu.jpg?dateUpdated=1763572372477",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "syreeta": {
     "name": "Syreeta",
@@ -9328,6 +9617,12 @@
     "checked": "2026-10-18",
     "replaced": "https://static.ra.co/images/profiles/square/teenagemutants.jpg?dateUpdated=1701426748000",
     "freshChecked": "2026-11-15"
+  },
+  "telford": {
+    "name": "Telford",
+    "img": "https://static.ra.co/images/profiles/telford.jpg?dateUpdated=1376438220000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "tempza": {
     "name": "Tempza",
@@ -9437,7 +9732,8 @@
     "name": "Theo Nasa",
     "img": "https://static.ra.co/images/profiles/square/theonasa.jpg?dateUpdated=1493226555790",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "therocketman": {
     "name": "The Rocketman",
@@ -9588,6 +9884,12 @@
     "source": "songkick",
     "checked": "2026-10-18"
   },
+  "tommychikara": {
+    "name": "Tommy Chikara",
+    "img": "https://static.ra.co/images/profiles/square/tommychikara.jpg?dateUpdated=1748954682030",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "tommyfourseven": {
     "name": "Tommy Four Seven",
     "img": "https://static.ra.co/images/profiles/square/tommyfourseven.jpg?dateUpdated=1774469145123",
@@ -9605,7 +9907,8 @@
     "name": "Tonno Disko",
     "img": "https://static.ra.co/images/profiles/square/tonnodisko.jpg?dateUpdated=1692102835000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "tonnpiper": {
     "name": "Tonn Piper",
@@ -9647,6 +9950,12 @@
     "source": "songkick",
     "checked": "2026-10-18",
     "matched": "TRACE"
+  },
+  "trancy": {
+    "name": "Trancy",
+    "img": "https://static.ra.co/images/profiles/square/trancy.jpg?dateUpdated=1794849062000",
+    "source": "ra",
+    "checked": "2026-11-29"
   },
   "traumer": {
     "name": "Traumer",
@@ -9811,7 +10120,7 @@
     "name": "¥ØUSUKE ¥UK1MATSU",
     "img": "https://images.sk-static.com/images/media/profile_images/artists/9659529/huge_avatar",
     "source": "override",
-    "checked": "2026-11-22"
+    "checked": "2026-11-29"
   },
   "uukuk1matu": {
     "name": "¥ØU$UK€ ¥UK1MAT$U",
@@ -10226,6 +10535,12 @@
     "replaced": "https://static.ra.co/images/profiles/yotto.jpg?dateUpdated=1510099200000",
     "freshChecked": "2026-11-15"
   },
+  "yukoaraki": {
+    "name": "YUKO ARAKI",
+    "img": "https://static.ra.co/images/profiles/square/yukoaraki.jpg?dateUpdated=1753363724030",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "yulianiko": {
     "name": "Yulia Niko",
     "img": "https://static.ra.co/images/profiles/square/YuliaNiko.jpg?dateUpdated=1781801655763",
@@ -10263,6 +10578,12 @@
     "source": "ra",
     "checked": "2026-11-16"
   },
+  "zaza": {
+    "name": "Zaza",
+    "img": "https://static.ra.co/images/profiles/zaza.jpg?dateUpdated=1562603326000",
+    "source": "ra",
+    "checked": "2026-11-29"
+  },
   "zedd": {
     "name": "Zedd",
     "img": "https://cdn-images.dzcdn.net/images/artist/36b68a066fd883870e35606f8246ebab/1000x1000-000000-80-0-0.jpg",
@@ -10281,7 +10602,8 @@
     "name": "Zero",
     "img": "https://static.ra.co/images/profiles/zero.jpg?dateUpdated=1584548686000",
     "source": "ra",
-    "checked": "2026-11-22"
+    "checked": "2026-11-22",
+    "freshChecked": "2026-11-29"
   },
   "zeuz": {
     "name": "ZEUZ",

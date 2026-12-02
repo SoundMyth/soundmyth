@@ -22,6 +22,7 @@ import { dirname, resolve } from 'path';
 import { withRetry } from '../lib/http.js';
 import { makeClient, loadEnv, fetchAllRows, uniqueById } from '../lib/db.js';
 import { canonCity, todayISO, planFestivalFragments, makeFestivalTest, splitKeeper, mergedDate, venueMatch, festivalEditionName } from '../lib/normalize.js';
+import { makeBrandMatcher } from '../lib/genres.js';
 import { detectConflicts, CATEGORY } from '../lib/conflicts.js';
 import { writeRunStat } from '../lib/run-stats.js';
 import { writeFileSync } from 'fs';
@@ -257,6 +258,36 @@ async function main() {
       }
     }
     console.log(`  Festival groups consolidated: ${festMerged}`);
+  }
+
+  // Pass 3b: touring festival BRANDS (data/festival_brands.json). Sources spell the city of one
+  // edition differently ("Pattaya", "Chon Buri", "Khao Mai Kaeo"), so Pass 3 leaves "Tomorrowland
+  // Thailand" as several loose cards. Same brand + same country + dates within one weekend = one event.
+  {
+    const matchBrand = makeBrandMatcher(JSON.parse(readFileSync(resolve(__dirname, '../data/festival_brands.json'), 'utf8')));
+    const entries = [];
+    for (const [key, evs] of groups) for (const ev of evs) {
+      const brand = matchBrand(ev);
+      if (brand && ev.country && ev.date) entries.push({ key, ev, id: `${norm(brand)}|${norm(ev.country)}` });
+    }
+    const byEdition = new Map();
+    for (const e of entries) { if (!byEdition.has(e.id)) byEdition.set(e.id, []); byEdition.get(e.id).push(e); }
+    let brandMerged = 0;
+    for (const list of byEdition.values()) {
+      list.sort((a, b) => a.ev.date.localeCompare(b.ev.date));
+      let cur = list[0];
+      for (let i = 1; i < list.length; i++) {
+        const next = list[i];
+        const gap = (new Date(next.ev.date) - new Date(cur.ev.date)) / 86400000;
+        if (next.key === cur.key) { continue; }
+        if (gap <= 3 && groups.has(cur.key) && groups.has(next.key)) {
+          groups.get(cur.key).push(...groups.get(next.key));
+          groups.delete(next.key);
+          brandMerged++;
+        } else { cur = next; }
+      }
+    }
+    console.log(`  Festival brand editions consolidated: ${brandMerged}`);
   }
 
   // ── Pass 3b: festival per-artist fragments → festival event ──

@@ -283,3 +283,12 @@ test('Deezer: an artist picture that is one of their album covers is not a photo
   assert.equal(isAlbumCover(pic, [{ cover_xl: 'https://cdn-images.dzcdn.net/images/cover/ffffffffffffffffffffffffffffffff/1000x1000.jpg' }]), false);
   assert.equal(isAlbumCover('', []), false);
 });
+
+import { makeBrandMatcher } from '../lib/genres.js';
+test('brand matcher returns the brand so one edition can be grouped across city spellings', () => {
+  const m = makeBrandMatcher([{ brand: 'Tomorrowland', aliases: ['Tomorrowland', 'Tomorrowland Winter'], exclude: 'after ?party|presents' }]);
+  assert.equal(m({ name: 'Tomorrowland Thailand 2026', venue: 'Pattaya Area' }), 'Tomorrowland');
+  assert.equal(m({ name: 'Marsh @ Tomorrowland Thailand 2026', venue: 'Tomorrowland Thailand 2026' }), 'Tomorrowland');
+  assert.equal(m({ name: 'Tomorrowland Winter After Party', venue: 'Club' }), '');
+  assert.equal(m({ name: 'Some Club Night', venue: 'Club' }), '');
+});

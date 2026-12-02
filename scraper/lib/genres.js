@@ -142,7 +142,7 @@ export function normVibes(input) {
  * in festivals_all. Only aliases of 7+ characters or with a space are used ("EDC" and "Ultra" are
  * too ambiguous on their own). A brand's `exclude` regex (after parties, "presents", warm-ups) wins.
  */
-export function makeBrandTest(brands = []) {
+export function makeBrandMatcher(brands = []) {
   const rules = [];
   for (const b of brands || []) {
     const phrases = [...new Set([b.brand, ...(b.aliases || [])]
@@ -150,18 +150,23 @@ export function makeBrandTest(brands = []) {
     if (!phrases.length) continue;
     let exclude = null;
     try { exclude = b.exclude ? new RegExp(b.exclude, 'i') : null; } catch { exclude = null; }
-    rules.push({ phrases: phrases.map(p => ' ' + p + ' '), exclude });
+    rules.push({ brand: b.brand, phrases: phrases.map(p => ' ' + p + ' '), exclude });
   }
+  /** The brand name an event belongs to ("Tomorrowland"), or '' when it matches none. */
   return ev => {
     const fields = [ev?.name, ev?.venue].map(x => normText(x)).filter(Boolean);
     for (const f of fields) {
       const t = ' ' + f + ' ';
       for (const r of rules) {
-        if (r.phrases.some(p => t.includes(p)) && !(r.exclude && r.exclude.test(f))) return true;
+        if (r.phrases.some(p => t.includes(p)) && !(r.exclude && r.exclude.test(f))) return r.brand;
       }
     }
-    return false;
+    return '';
   };
+}
+export function makeBrandTest(brands = []) {
+  const match = makeBrandMatcher(brands);
+  return ev => match(ev) !== '';
 }
 
 /**

@@ -182,7 +182,7 @@ img{display:block;}
 .ev-mon{color:var(--text-mute);font-size:9.5px;font-weight:600;letter-spacing:.3px;margin-top:1px;text-transform:uppercase;}
 .ev-divider{width:1px;height:30px;background:var(--border);flex-shrink:0;}
 .ev-info{flex:1;min-width:0;}
-.ev-name{color:var(--text);font-size:14px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.ev-name{color:var(--text);font-size:14px;font-weight:700;letter-spacing:-.2px;line-height:1.25;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-break:break-word;}
 .ev-sub{color:var(--text-dim);font-size:12px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .ev-right{display:flex;align-items:center;gap:10px;flex-shrink:0;}
 .ev-price{color:var(--text);font-size:12px;font-weight:600;}
@@ -191,6 +191,21 @@ img{display:block;}
 .ev-save.saved{color:var(--accent);}
 .ev-month-sep{position:sticky;top:51px;z-index:5;background:var(--bg);margin:6px -20px 10px;padding:10px 20px 8px;font-size:13px;font-weight:800;letter-spacing:.2px;color:var(--text);border-bottom:1px solid var(--border);}
 
+
+/* ── DESKTOP: wider shell, two-column lists, roomier overlays (phones are unchanged) ── */
+@media (min-width:900px){
+  #app{max-width:1080px;}
+  #navwrap{max-width:560px;}
+  #detail,#dj-detail{max-width:780px;}
+  #sm-sheet{max-width:560px;}
+  #events-list,#saved-list,#dj-list,#country-list,#city-list{display:grid;grid-template-columns:1fr 1fr;column-gap:18px;align-items:start;}
+  #events-list .ev-month-sep,#events-list>*:not(.event-row){grid-column:1/-1;}
+  .home-hero{min-height:360px;}
+}
+@media (min-width:1300px){
+  #app{max-width:1240px;}
+  #events-list,#saved-list{grid-template-columns:1fr 1fr 1fr;}
+}
 /* ── DETAIL ── */
 #detail{position:fixed;inset:0;z-index:200;background:var(--bg);overflow-y:auto;overflow-x:hidden;display:none;max-width:430px;margin:0 auto;}
 #detail.open{display:block;animation:fadeup 0.22s ease;}
@@ -1020,7 +1035,57 @@ function dedupeEvents(list){
   const byDDC={};
   out.forEach(e=>{ if(remove.has(e)||(e.tags&&e.tags.includes('festival'))||!e.djs||!e.djs.length) return; const k=`${e.date}|${djKey(e.city)}|${djKey(e.djs[0])}`; (byDDC[k]=byDDC[k]||[]).push(e); });
   for(const k in byDDC){ const evs=byDDC[k]; if(evs.length<2) continue; evs.sort((a,b)=>(SRC_RANK[a.source]??9)-(SRC_RANK[b.source]??9)); const keep=evs[0]; for(let i=1;i<evs.length;i++){ mergeInto(keep,evs[i]); remove.add(evs[i]); } }
-  return out.filter(e=>!remove.has(e));
+  const kept=out.filter(e=>!remove.has(e));
+  return consolidateFestivalEditions(kept);
+}
+// ── One festival edition = one event ─────────────────────────────────────────
+// Sources list a festival several ways: the festival itself, one row per artist ("Marsh @ Tomorrowland
+// Thailand 2026") and spellings of the city that differ. Rows are one edition when they share the festival
+// title (the part after " @ " when the part before it is a performer, without the year) and the country, and
+// fall within one weekend. The pipeline merges them in the database (step 09); this keeps the app right
+// until that run and for rows no source has merged yet.
+function festivalTitle(e){
+  const name=(e.name||'').trim();
+  const m=name.match(/^(.+?)\s@\s(.+)$/);
+  if(m){
+    const left=djKey(m[1]);
+    if((e.djs||[]).some(d=>djKey(d)===left) || normFestKey(m[2])===normFestKey(m[1])) return m[2].trim();
+    if(isFest(e) && djKey(m[2])===djKey(e.venue||'')) return name;   // "Name @ Venue": keep as is
+  }
+  return name;
+}
+function normFestKey(s){ return djKey((s||'').replace(/\b20\d{2}\b/g,'')); }
+function consolidateFestivalEditions(list){
+  const groups=new Map();
+  for(const e of list){
+    if(!isFest(e)) continue;
+    const title=festivalTitle(e), key=normFestKey(title);
+    if(key.length<5 || !e.country) continue;
+    const k=key+'|'+djKey(e.country);
+    (groups.get(k)||groups.set(k,[]).get(k)).push({e,title});
+  }
+  const drop=new Set();
+  for(const arr of groups.values()){
+    if(arr.length<2){ const {e,title}=arr[0]; if(title!==e.name && normFestKey(title)===normFestKey(e.name.split(' @ ')[0])) e.name=title; continue; }
+    arr.sort((a,b)=>a.e.date.localeCompare(b.e.date));
+    let cluster=[arr[0]];
+    const flush=()=>{
+      if(cluster.length>1){
+        // keeper = the row with the biggest line-up; its title carries the year when any row has one
+        const keeper=cluster.slice().sort((a,b)=>(b.e.djs||[]).length-(a.e.djs||[]).length)[0].e;
+        const withYear=cluster.map(c=>c.title).find(x=>/\b20\d{2}\b/.test(x));
+        keeper.name=withYear||cluster[0].title;
+        keeper.date=cluster[0].e.date;                  // the edition starts with its first day
+        for(const c of cluster) if(c.e!==keeper){ mergeInto(keeper,c.e); drop.add(c.e); }
+      }
+    };
+    for(let i=1;i<arr.length;i++){
+      const gap=(new Date(arr[i].e.date)-new Date(cluster[cluster.length-1].e.date))/86400000;
+      if(gap<=3) cluster.push(arr[i]); else { flush(); cluster=[arr[i]]; }
+    }
+    flush();
+  }
+  return list.filter(e=>!drop.has(e));
 }
 // real festival vs a mistagged artist club-night (Bandsintown often tags "X and DJ"
 // artist listings as 'festival' with venue==name and a single act → not a festival)
@@ -1916,7 +1981,6 @@ function eventRowHTML(ev){
       <div class="ev-sub">${FLAGS[ev.country]||''} ${esc(ev.city||ev.country)} · ${esc(who)}${ev.djs.length>1?` +${ev.djs.length-1}`:''}</div>
     </div>
     <div class="ev-right">
-      <div class="ev-genre">${esc(eventGenre(ev))}</div>
       <button aria-label="Save event" class="ev-save${isSaved?' saved':''}" onclick='event.stopPropagation();${isPast?'':'toggleSave('+JSON.stringify(ev.id)+')'}'>${isSaved?'♥':'♡'}</button>
     </div>
   </div>`;

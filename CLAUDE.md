@@ -33,7 +33,7 @@ There is no frontend test suite. `test/maps-sync.test.js` checks the frontend lo
 
 `.github/workflows/weekly-scrape.yml` runs `scraper/steps/01-…` to `17-…` in that order. The order matters:
 
-`01 enrich-songkick-urls → 02 scrape-extended → 03 discover-festivals → 04 scrape-festivals-bit → 05 scrape-festivals-direct → 06 scrape-festivals-ra → 07 enrich-clubs-ra → 08 scrape-clubs-ra → 09 dedupe → 10 discover-djs → 11 cleanup-junk → 12 validate → 13 classify → 14 enrich-images → 15 build-artists → 16 purge → commit → verify → 17 report`
+`01 enrich-songkick-urls → 02 scrape-extended → 03 discover-festivals → 04 scrape-festivals-bit → 05 scrape-festivals-direct → 06 scrape-festivals-ra → 07 enrich-clubs-ra → 08 scrape-clubs-ra → 08b scrape-ra-by-dj → 09 dedupe → 10 discover-djs → 11 cleanup-junk → 12 validate → 13 classify → 14 enrich-images → 15 build-artists → 16 purge → commit → verify → 17 report`
 
 - `09-dedupe` must run after every scrape (see invariants).
 - `11-cleanup-junk` and `16-purge` **delete** events. `12-validate` deletes only the `events_block.json` list (plus any namesake rule enabled in `lib/namesake.js`; none today). `16-purge` is the only step that deletes by date.

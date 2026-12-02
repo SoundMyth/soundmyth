@@ -128,6 +128,18 @@ jobs:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: node steps/08-scrape-clubs-ra.js
 
+      - name: Scrape RA events by DJ (our curated list)
+        id: ra_by_dj
+        continue-on-error: true
+        timeout-minutes: 35
+        # One RA request per DJ in artists_all.json: finds a known DJ playing a club we do not track.
+        # Same source_id (ra_<id>) as step 08, so an event found by both is one row. Time-budgeted.
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          RA_DJ_TIME_BUDGET_MIN: 25
+        run: node steps/08b-scrape-ra-by-dj.js
+
       - name: Deduplicate events
         id: dedupe
         continue-on-error: true
@@ -263,6 +275,7 @@ jobs:
             "Festivals (RA)": "${{ steps.fest_ra.outcome }}",
             "Enrich Clubs (RA URLs)": "${{ steps.clubs_enrich.outcome }}",
             "Clubs (RA)": "${{ steps.clubs.outcome }}",
+            "RA by DJ": "${{ steps.ra_by_dj.outcome }}",
             "Deduplicate": "${{ steps.dedupe.outcome }}",
             "Discover DJs": "${{ steps.discover.outcome }}",
             "Clean junk": "${{ steps.cleanup.outcome }}",

@@ -32,6 +32,7 @@ Each step is `scraper/steps/NN-name.js`. Run one locally with `npm run step:<nam
 | 06 | `06-scrape-festivals-ra.js` | Festivals via Resident Advisor (matches on name prefix and area) |
 | 07 | `07-enrich-clubs-ra.js` | Fills `ra_url` for clubs that lack one (ra.co only) |
 | 08 | `08-scrape-clubs-ra.js` | Clubs × RA GraphQL |
+| 08b | `08b-scrape-ra-by-dj.js` | One RA request per DJ in `artists_all.json`: that DJ's upcoming events anywhere (same `ra_<id>` source_id as step 08, so no duplicates). Product rule: we follow our DJs, not whole cities. Own User-Agent, ~900 ms between requests, 25 min budget, aborts after repeated errors. Manual dry run: `node steps/08b-scrape-ra-by-dj.js --dry --limit=50` (writes nothing). See `docs/ra-api-analisis.md` for the terms-of-use risk |
 | 09 | `09-dedupe.js` | Merges duplicates and festival fragments, and names merged festival keepers by edition. Detects double bookings into `conflicts.json` and **never deletes** them. Skips merge/delete passes if the event load was partial |
 | 10 | `10-discover-djs.js` | Finds DJs in events that are not in our list and verifies them on RA → `artists_candidates.json` |
 | 11 | `11-cleanup-junk.js` | **Deletes** events whose lineup has no EDM presence; canonicalises DJ and city spellings. Respects `artists_allow.json` and `artists_block.json` |

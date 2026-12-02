@@ -1,32 +1,34 @@
 {
   "festivals": {
-    "added": [],
-    "candidates": 56
+    "added": [
+      "S festival"
+    ],
+    "candidates": 62
   },
   "dedupe": {
-    "generated": "2026-11-29T10:42:16.026Z",
-    "likelyErrors": 8,
-    "possibleDoubleHeaders": 32,
-    "ignoredFestival": 97,
-    "fragmentsMerged": 3,
-    "keepersMerged": 214,
-    "rowsDeleted": 1161
+    "generated": "2026-12-02T20:37:39.738Z",
+    "likelyErrors": 16,
+    "possibleDoubleHeaders": 136,
+    "ignoredFestival": 501,
+    "fragmentsMerged": 7,
+    "keepersMerged": 678,
+    "rowsDeleted": 1739
   },
   "validate": {
-    "generated": "2026-11-29T10:42:25.984Z",
-    "future": 2507,
-    "cityCanonicalized": 0,
-    "cityFromVenue": 0,
+    "generated": "2026-12-02T20:40:43.127Z",
+    "future": 4303,
+    "cityCanonicalized": 3,
+    "cityFromVenue": 3,
     "countryFilled": 0,
     "hubCountryFixed": 0,
     "djListsCleaned": 0,
-    "droppedNoGeo": 1,
-    "droppedDate": 1,
+    "droppedNoGeo": 139,
+    "droppedDate": 2,
     "droppedLegacyWebsite": 0,
     "blocked": 1,
     "namesakeDropped": 0,
-    "namesakeReview": 285,
-    "dropped": 3,
+    "namesakeReview": 240,
+    "dropped": 142,
     "geoFlags": {
       "hubMismatch": [],
       "hubMismatchCount": 0,
@@ -34,7 +36,7 @@
         {
           "city": "Birmingham",
           "countries": [
-            "United Kingdom (16)",
+            "United Kingdom (18)",
             "United States (1)"
           ]
         },
@@ -67,10 +69,17 @@
           ]
         },
         {
-          "city": "Oxford",
+          "city": "Victoria",
           "countries": [
-            "United Kingdom (2)",
-            "United States (1)"
+            "Canada (1)",
+            "Australia (1)"
+          ]
+        },
+        {
+          "city": "Hesse",
+          "countries": [
+            "Australia (1)",
+            "Germany (2)"
           ]
         },
         {
@@ -79,24 +88,168 @@
             "Argentina (1)",
             "United States (1)"
           ]
+        },
+        {
+          "city": "South",
+          "countries": [
+            "Spain (9)",
+            "Italy (5)"
+          ]
+        },
+        {
+          "city": "North",
+          "countries": [
+            "Italy (8)",
+            "France (1)",
+            "Spain (8)",
+            "United Kingdom (1)"
+          ]
+        },
+        {
+          "city": "East",
+          "countries": [
+            "France (1)",
+            "Spain (4)"
+          ]
+        },
+        {
+          "city": "Central",
+          "countries": [
+            "France (1)",
+            "Italy (2)"
+          ]
         }
       ],
-      "multiCountryCount": 7
+      "multiCountryCount": 12
     },
     "droppedSamples": [
       {
-        "name": "Frequency 2027",
-        "date": "2027-08-20",
-        "source": "songkick",
-        "source_id": "brutalismus_3000_2027_08_20_frequency_2027"
+        "name": "EDC Thailand 2026",
+        "date": "2026-12-18",
+        "source": "ra",
+        "source_id": "ra_2466189"
+      },
+      {
+        "name": "Carl Cox B2B Nic Fanciulli",
+        "date": "2027-01-03",
+        "source": "ra",
+        "source_id": "ra_2554163"
+      },
+      {
+        "name": "Marco Carola",
+        "date": "2027-01-13",
+        "source": "ra",
+        "source_id": "ra_2554112"
+      },
+      {
+        "name": "Francis Mercier",
+        "date": "2027-01-06",
+        "source": "ra",
+        "source_id": "ra_2564567"
+      },
+      {
+        "name": "BLOND:ISH",
+        "date": "2027-01-07",
+        "source": "ra",
+        "source_id": "ra_2566283"
+      },
+      {
+        "name": "Argy",
+        "date": "2027-01-08",
+        "source": "ra",
+        "source_id": "ra_2567418"
+      },
+      {
+        "name": "Snowbombing 2027",
+        "date": "2027-04-05",
+        "source": "ra",
+        "source_id": "ra_2577505"
+      },
+      {
+        "name": "Rampa",
+        "date": "2027-01-02",
+        "source": "ra",
+        "source_id": "ra_2584519"
+      },
+      {
+        "name": "Adam Ten",
+        "date": "2027-01-27",
+        "source": "ra",
+        "source_id": "ra_2597730"
+      },
+      {
+        "name": "Hugel",
+        "date": "2027-01-28",
+        "source": "ra",
+        "source_id": "ra_2597728"
+      },
+      {
+        "name": "EDC AFTER PARTY",
+        "date": "2026-12-18",
+        "source": "ra",
+        "source_id": "ra_2579798"
+      },
+      {
+        "name": "ALLMusicParties Diciembre 2026",
+        "date": "2026-12-21",
+        "source": "ra",
+        "source_id": "ra_2579530"
+      },
+      {
+        "name": "TAKEOVER",
+        "date": "2026-12-11",
+        "source": "ra",
+        "source_id": "ra_2592301"
+      },
+      {
+        "name": "TIËSTO at STAGE IN THE AIR: LIVE FROM THE SKIES OF CAPPADOCIA",
+        "date": "2027-06-25",
+        "source": "ra",
+        "source_id": "ra_2594085"
+      },
+      {
+        "name": "John Summit – EUROPE CTRL ESCAPE ARENA TOUR",
+        "date": "2027-02-12",
+        "source": "ra",
+        "source_id": "ra_2554695"
+      },
+      {
+        "name": "Extrema Outdoor Belgium 2027",
+        "date": "2027-05-14",
+        "source": "ra",
+        "source_id": "ra_2590705"
+      },
+      {
+        "name": "EDC AFTER PARTY",
+        "date": "2026-12-20",
+        "source": "ra",
+        "source_id": "ra_2584545"
+      },
+      {
+        "name": "SIGNAL FESTIVAL x CAPTIVE SOUL",
+        "date": "2026-12-11",
+        "source": "ra",
+        "source_id": "ra_2525388"
+      },
+      {
+        "name": "Korolova",
+        "date": "2027-02-06",
+        "source": "ra",
+        "source_id": "ra_2583892"
+      },
+      {
+        "name": "THE LINE presents Korolova",
+        "date": "2027-02-12",
+        "source": "ra",
+        "source_id": "ra_2598499"
       }
     ]
   },
   "purge": {
-    "generated": "2026-11-29T10:43:49.718Z",
-    "cutoff": "2026-11-21",
+    "generated": "2026-12-02T21:00:26.106Z",
+    "cutoff": "2026-11-24",
     "retentionDays": 8,
-    "deleted": 290,
+    "deleted": 163,
     "orphanSavedEvents": {
       "status": "ok",
       "found": 0,
@@ -104,13 +257,29 @@
     }
   },
   "namesake": {
-    "generated": "2026-11-29T10:42:25.984Z",
+    "generated": "2026-12-02T20:40:43.128Z",
     "rules": [],
     "allowListed": 0,
     "droppedCount": 0,
     "dropped": [],
-    "reviewCount": 285,
+    "reviewCount": 240,
     "review": [
+      {
+        "source_id": "sk_43538745",
+        "name": "Alisha @ Groove Club Bremen",
+        "dj": "Alisha",
+        "venue": "Groove Club Bremen",
+        "city": "Bremen",
+        "country": "Germany",
+        "date": "2026-12-04",
+        "ticket_url": "https://www.songkick.com/concerts/43538745-alisha-at-groove-club-bremen?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "one-word name (common-name collision risk)",
+          "same DJ listed in another country the same day",
+          "same DJ listed in another country the next day"
+        ]
+      },
       {
         "source_id": "diplo_2026_12_04_universidad_sim_n_bol_var",
         "name": "Diplo @ Universidad Simón Bolívar",
@@ -144,18 +313,34 @@
         ]
       },
       {
-        "source_id": "sk_43538745",
-        "name": "Alisha @ Groove Club Bremen",
-        "dj": "Alisha",
-        "venue": "Groove Club Bremen",
-        "city": "Bremen",
-        "country": "Germany",
-        "date": "2026-12-04",
-        "ticket_url": "https://www.songkick.com/concerts/43538745-alisha-at-groove-club-bremen?utm_medium=organic&utm_source=microformat",
+        "source_id": "sk_43517126",
+        "name": "Kanine @ Glaz'art",
+        "dj": "Kanine",
+        "venue": "Glaz'art",
+        "city": "Paris",
+        "country": "France",
+        "date": "2027-02-26",
+        "ticket_url": "https://www.songkick.com/concerts/43517126-a-night-in-texas-at-glazart?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "one-word name (common-name collision risk)",
-          "same DJ listed in another country the same day"
+          "same DJ listed in another country the same day",
+          "same DJ listed in another country the next day"
+        ]
+      },
+      {
+        "source_id": "sk_43528863",
+        "name": "HUGEL @ National hotel Miami Beach",
+        "dj": "Hugel",
+        "venue": "National hotel Miami Beach",
+        "city": "Miami",
+        "country": "United States",
+        "date": "2026-12-03",
+        "ticket_url": "https://www.songkick.com/concerts/43528863-hugel-at-national-hotel-miami-beach?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
         ]
       },
       {
@@ -204,6 +389,21 @@
         ]
       },
       {
+        "source_id": "sk_43519042",
+        "name": "Magda @ The Bunker Club",
+        "dj": "Magda",
+        "venue": "The Bunker Club",
+        "city": "London",
+        "country": "United Kingdom",
+        "date": "2026-12-11",
+        "ticket_url": "https://www.songkick.com/concerts/43519042-magda-at-bunker-club?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "one-word name (common-name collision risk)",
+          "same DJ listed in another country the same day"
+        ]
+      },
+      {
         "source_id": "sk_43529602",
         "name": "ANOTR @ St. Regis Hotel",
         "dj": "ANOTR",
@@ -249,6 +449,21 @@
         ]
       },
       {
+        "source_id": "sk_43018667",
+        "name": "Luciano @ Die Glocke",
+        "dj": "Luciano",
+        "venue": "Die Glocke",
+        "city": "Bremen",
+        "country": "Germany",
+        "date": "2027-01-01",
+        "ticket_url": "https://www.songkick.com/concerts/43018667-luciano-at-die-glocke?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "one-word name (common-name collision risk)",
+          "same DJ listed in another country the same day"
+        ]
+      },
+      {
         "source_id": "sk_43256703",
         "name": "Luciano @ Kultur- & Festspielhaus Wittenberge",
         "dj": "Luciano",
@@ -276,66 +491,6 @@
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
           "one-word name (common-name collision risk)"
-        ]
-      },
-      {
-        "source_id": "sk_43323016",
-        "name": "Luciano @ Kulturzentrum Kreuzkirche",
-        "dj": "Luciano",
-        "venue": "Kulturzentrum Kreuzkirche",
-        "city": "Nurtingen",
-        "country": "Germany",
-        "date": "2027-04-04",
-        "ticket_url": "https://www.songkick.com/concerts/43323016-luciano-at-kulturzentrum-kreuzkirche?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
-        ]
-      },
-      {
-        "source_id": "sk_43478410",
-        "name": "ASCO @ Teatro Cartiere Carrara",
-        "dj": "ASCO",
-        "venue": "Teatro Cartiere Carrara",
-        "city": "Florence",
-        "country": "Italy",
-        "date": "2027-04-09",
-        "ticket_url": "https://www.songkick.com/concerts/43478410-asco-at-teatro-cartiere-carrara?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
-        ]
-      },
-      {
-        "source_id": "sk_43323020",
-        "name": "Luciano @ Maritim Hotel Bad Wildungen",
-        "dj": "Luciano",
-        "venue": "Maritim Hotel Bad Wildungen",
-        "city": "Bad Wildungen",
-        "country": "Germany",
-        "date": "2027-04-24",
-        "ticket_url": "https://www.songkick.com/concerts/43323020-luciano-at-maritim-hotel-bad-wildungen?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
-        ]
-      },
-      {
-        "source_id": "sk_43445124",
-        "name": "Purple Disco Machine @ Zenith, die Kulturhalle",
-        "dj": "Purple Disco Machine",
-        "venue": "Zenith, die Kulturhalle",
-        "city": "Munich",
-        "country": "Germany",
-        "date": "2027-10-15",
-        "ticket_url": "https://www.songkick.com/concerts/43445124-purple-disco-machine-at-zenith-die-kulturhalle?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "same DJ listed in another country the next day"
         ]
       }
     ]

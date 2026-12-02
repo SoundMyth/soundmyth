@@ -2346,5 +2346,15 @@
     "date_raw": "2027-06-25",
     "style": "Bass",
     "discovered": "2026-11-22"
+  },
+  {
+    "ranking": 274,
+    "name": "S festival",
+    "city": "Lyon",
+    "country": "France",
+    "website": "",
+    "date_raw": "2026-12-09",
+    "style": "Multi-genre",
+    "discovered": "2026-12-02"
   }
 ]

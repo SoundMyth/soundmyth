@@ -1548,6 +1548,10 @@ const CITY_IMG={
 const CITY_IMG_FALLBACK='https://images.unsplash.com/photo-1755428642736-951036a304ea?w=200&h=130&fit=crop&auto=format';
 function cityImg(city){return CITY_IMG[city]||CITY_IMG_FALLBACK;}
 // The DJ featured in the title (else the first act): the "headliner" for photos.
+// Search folding: "rufus du sol" finds "RÜFÜS DU SOL", "rodhad" finds "Rødhåd", "hilo" finds "HI-LO"
+const S_FOLD={'ø':'o','đ':'d','ł':'l','æ':'ae','œ':'oe','ß':'ss','ð':'d','þ':'th'};
+function sfold(s){ return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[øđłæœßðþ]/g,c=>S_FOLD[c]).replace(/[^a-z0-9]+/g,' ').trim(); }
+function sHas(text,q){ const a=sfold(text), b=sfold(q); if(!b) return true; return a.includes(b) || a.replace(/ /g,'').includes(b.replace(/ /g,'')); }
 function featDJ(ev){ const d=ev.djs||[]; if(!d.length) return ''; const n=(ev.name||'').toLowerCase(); return d.find(x=>x&&n.includes(x.toLowerCase()))||d[0]; }
 // Stored event image, unless it is a Songkick flyer placeholder.
 function realImg(ev){ const u=ev.img; return (u && !/profile_images\/events\//.test(u)) ? u : ''; }
@@ -1986,7 +1990,7 @@ function countryCount(c){ return UPCOMING.filter(e=>e.country===c).length; }
 function renderCountries(){
   const el=document.getElementById('country-list'); if(!el) return;
   const q=(document.getElementById('country-search')||{value:''}).value.toLowerCase();
-  el.innerHTML=ALL_COUNTRIES.filter(c=>c.toLowerCase().includes(q)).map(country=>{
+  el.innerHTML=ALL_COUNTRIES.filter(c=>sHas(c,q)).map(country=>{
     const evs=UPCOMING.filter(e=>e.country===country);
     const cities=new Set(evs.map(e=>e.city).filter(Boolean)).size;
     return`<button class="city-btn" onclick='selectCountry(${esc(JSON.stringify(country))})'>
@@ -2011,7 +2015,7 @@ function renderCities(){
   const q=(document.getElementById('city-search')||{value:''}).value.toLowerCase();
   const counts=new Map();
   for(const e of UPCOMING) if(e.country===selCountry) counts.set(e.city, (counts.get(e.city)||0)+1);   // '' = no city
-  const names=[...counts.keys()].filter(c=>c && c.toLowerCase().includes(q)).sort((a,b)=>a.localeCompare(b));
+  const names=[...counts.keys()].filter(c=>c && sHas(c,q)).sort((a,b)=>a.localeCompare(b));
   const row=(city,n,label)=>`<button class="city-btn" onclick='selectCity(${esc(JSON.stringify(city))})'>
       <span style="font-size:20px">${FLAGS[selCountry]||'🌍'}</span>
       <div style="flex:1;text-align:left"><div class="city-name">${esc(label)}</div><div class="city-country">${esc(selCountry)}</div></div>
@@ -2027,7 +2031,7 @@ function renderCities(){
 function renderDJs(){
   const el=document.getElementById('dj-list'); if(!el) return;
   const q=(document.getElementById('dj-search')||{value:''}).value.toLowerCase();
-  const djs=q ? ALL_DJS.filter(d=>d.toLowerCase().includes(q)).slice(0,150)
+  const djs=q ? ALL_DJS.filter(d=>sHas(d,q)).slice(0,150)
               : [...new Set(DJ_MAG_ORDER.map(n=>(DJ_INDEX.get(djKey(n))||{}).name).filter(Boolean))];
   const hint=!q?`<div style="color:var(--text-mute);font-size:12px;text-align:center;padding:12px 0;">DJ Mag ranking · type to search among ${ALL_DJS.length} DJs</div>`:'';
   el.innerHTML=djs.map(dj=>{
@@ -2055,7 +2059,7 @@ function renderFestList(){
   const q=(document.getElementById('fest-search')||{value:''}).value.toLowerCase();
   const festMap=new Map();
   for(const ev of UPCOMING){ if(!isFest(ev)||festMap.has(ev.name)) continue; festMap.set(ev.name,ev); }
-  const fests=[...festMap.values()].filter(f=>f.name.toLowerCase().includes(q)).sort(byDate);
+  const fests=[...festMap.values()].filter(f=>sHas(f.name,q)).sort(byDate);
   const hint=!q?`<div style="color:var(--text-mute);font-size:12px;text-align:center;padding:12px 0;">Upcoming festivals sorted by date</div>`:'';
   el.innerHTML=fests.slice(0,50).map(f=>`<button class="city-btn" onclick='openDetail(${JSON.stringify(f.id)})'>
       <span style="font-size:20px">${FLAGS[f.country]||'🎪'}</span>
@@ -2078,7 +2082,7 @@ function renderVenues(){
     const v=venueMap.get(ev.venue)||{name:ev.venue,city:ev.city,country:ev.country,count:0};
     v.count++; venueMap.set(ev.venue,v);
   }
-  const venues=[...venueMap.values()].filter(v=>v.name.toLowerCase().includes(q))
+  const venues=[...venueMap.values()].filter(v=>sHas(v.name,q))
     .sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name));
   const hint=!q?`<div style="color:var(--text-mute);font-size:12px;text-align:center;padding:12px 0;">Top clubs by event count · type to search</div>`:'';
   el.innerHTML=venues.map(v=>`
@@ -2581,18 +2585,18 @@ function renderGlobalSearch(){
   const fut=EVENTS.filter(e=>e.date>=today);
   // DJs — by name, ranked by # of upcoming shows
   const djc={};
-  for(const e of fut) for(const d of (e.djs||[])) if((d||'').toLowerCase().includes(q)){ const k=djKey(d); (djc[k]=djc[k]||{name:d,n:0}).n++; }
+  for(const e of fut) for(const d of (e.djs||[])) if(sHas((d||''),q)){ const k=djKey(d); (djc[k]=djc[k]||{name:d,n:0}).n++; }
   const djs=Object.values(djc).sort((a,b)=>b.n-a.n);
   // Festivals — festival-tagged events by name, by date
   const fm={};
-  for(const e of fut) if((e.tags||[]).includes('festival') && (e.name||'').toLowerCase().includes(q)){ const k=(e.name||'').toLowerCase()+'|'+(e.city||''); if(!fm[k]) fm[k]=e; }
+  for(const e of fut) if((e.tags||[]).includes('festival') && sHas((e.name||''),q)){ const k=(e.name||'').toLowerCase()+'|'+(e.city||''); if(!fm[k]) fm[k]=e; }
   const fests=Object.values(fm).sort((a,b)=>new Date(a.date)-new Date(b.date));
   // Clubs — venues, ranked by # of events
   const cc={};
-  for(const e of fut){ const v=(e.venue||'').trim(); if(v && v!==e.name && v.toLowerCase().includes(q)){ const k=v.toLowerCase(); (cc[k]=cc[k]||{venue:v,city:e.city,country:e.country,n:0}).n++; } }
+  for(const e of fut){ const v=(e.venue||'').trim(); if(v && v!==e.name && sHas(v,q)){ const k=v.toLowerCase(); (cc[k]=cc[k]||{venue:v,city:e.city,country:e.country,n:0}).n++; } }
   const clubs=Object.values(cc).sort((a,b)=>b.n-a.n);
   // Events — non-festival, by name / city / country / genre
-  const events=groupEvents(fut.filter(e=>!(e.tags||[]).includes('festival') && ((e.name||'').toLowerCase().includes(q)||(e.city||'').toLowerCase().includes(q)||(e.country||'').toLowerCase().includes(q)||(e.genre||'').toLowerCase().includes(q)))).sort((a,b)=>new Date(a.date)-new Date(b.date));
+  const events=groupEvents(fut.filter(e=>!(e.tags||[]).includes('festival') && (sHas((e.name||''),q)||sHas((e.city||''),q)||sHas((e.country||''),q)||sHas((e.genre||''),q)))).sort((a,b)=>new Date(a.date)-new Date(b.date));
   const djRow=o=>`<button class="srch-row" role="button" tabindex="0" onclick='openDJ(${esc(JSON.stringify(o.name))})'>${djAvatarHTML(o.name,'srch-av')}<div class="srch-meta"><div class="srch-nm">${esc(o.name)}</div><div class="srch-sub">${o.n} upcoming event${o.n!==1?'s':''}</div></div><span class="city-arrow">›</span></button>`;
   const clubRow=o=>`<button class="srch-row" role="button" tabindex="0" onclick='searchClub(${esc(JSON.stringify(o.venue))})'><div class="srch-ico">📍</div><div class="srch-meta"><div class="srch-nm">${esc(o.venue)}</div><div class="srch-sub">${FLAGS[o.country]||''} ${esc(o.city||'')} · ${o.n} event${o.n!==1?'s':''}</div></div><span class="city-arrow">›</span></button>`;
   let html='', total=0;
@@ -2793,7 +2797,7 @@ function renderObStep(filter,keepFocus){
   filter=filter||''; const st=OB_STEPS[sm_ob.step], sel=sm_ob.draft[st.key], f=filter.toLowerCase();
   let inner;
   if(st.key==='djs'){
-    const opts=ALL_DJS.filter(o=>o.toLowerCase().includes(f));
+    const opts=ALL_DJS.filter(o=>sHas(o,f));
     const sug=opts.filter(o=>sm_ob.draft.genres.includes(djStyle(o)));
     const rest=opts.filter(o=>!sm_ob.draft.genres.includes(djStyle(o)));
     sm_obList=[...sug,...rest];
@@ -2802,7 +2806,7 @@ function renderObStep(filter,keepFocus){
       +`<div class="sm-grouplbl">${sug.length?'All DJs':''}</div><div class="sm-chips">${rest.map((o,i)=>chip(o,sug.length+i)).join('')||'<span style="color:var(--text-mute)">No matches</span>'}</div>`;
   } else {
     let opts, label='';
-    if(f){ opts=st.list().filter(o=>o.toLowerCase().includes(f)); }
+    if(f){ opts=st.list().filter(o=>sHas(o,f)); }
     else {
       opts=(st.key==='cities'?citiesByCount():genresByCount()).slice(0,12);
       sel.forEach(s=>{ if(!opts.includes(s)) opts.push(s); });   // keep already-picked visible
@@ -2837,7 +2841,7 @@ function renderPicker(filter,keepFocus){
   const titleMap={cities:'My cities',genres:'My styles',djs:'My DJs'}, phMap={cities:'Search a city…',genres:'Search a style…',djs:'Search a DJ…'};
   let inner;
   if(kind==='djs'){
-    const opts=ALL_DJS.filter(o=>o.toLowerCase().includes(f));
+    const opts=ALL_DJS.filter(o=>sHas(o,f));
     const sug=opts.filter(o=>prefs.genres.includes(djStyle(o)));
     const rest=opts.filter(o=>!prefs.genres.includes(djStyle(o)));
     sm_pkList=[...sug,...rest];
@@ -2845,7 +2849,7 @@ function renderPicker(filter,keepFocus){
     inner=(sug.length?`<div class="sm-grouplbl">Suggested by your styles</div><div class="sm-chips">${sug.map((o,i)=>chip(o,i)).join('')}</div>`:'')
       +`<div class="sm-grouplbl">${sug.length?'All DJs':''}</div><div class="sm-chips">${rest.map((o,i)=>chip(o,sug.length+i)).join('')||'<span style="color:var(--text-mute)">No matches</span>'}</div>`;
   } else {
-    const list=kind==='cities'?ALL_CITIES:PREF_GENRES; const opts=list.filter(o=>o.toLowerCase().includes(f)); sm_pkList=opts;
+    const list=kind==='cities'?ALL_CITIES:PREF_GENRES; const opts=list.filter(o=>sHas(o,f)); sm_pkList=opts;
     inner=`<div class="sm-chips">${opts.map((o,i)=>`<span role="button" tabindex="0" class="sm-chip ${sm_pkDraft.includes(o)?'on':''}" data-pk="${i}">${esc(o)}</span>`).join('')||'<span style="color:var(--text-mute)">No matches</span>'}</div>`;
   }
   if(keepFocus){ const w=document.getElementById('sm-chips-wrap'); if(w){ w.innerHTML=inner; return; } }

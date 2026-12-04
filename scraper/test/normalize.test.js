@@ -116,3 +116,19 @@ test('buildDjCanon: one canonical spelling per artist', () => {
   assert.equal(map[djNorm('alok')], 'Alok');
   assert.equal(map[djNorm('charlotte de witte')], 'Charlotte de Witte');
 });
+
+// RA regional areas and the city from a venue address
+import { cityFromAddress } from '../lib/normalize.js';
+test('RA regions ("East", "South", "North East") are never cities', () => {
+  for (const r of ['East', 'South', 'North', 'Central', 'South East', 'north west']) assert.equal(canonCity(r), '', r);
+  assert.equal(canonCity('Eastbourne'), 'Eastbourne');
+});
+test('cityFromAddress reads the city after a postcode, else the last plain part', () => {
+  assert.equal(cityFromAddress('Carrer Poima, 24, 07011 Palma, Illes Balears', 'Spain'), 'Palma');
+  assert.equal(cityFromAddress('Calle Carlos de Cepeda, 2 41005 Sevilla, Spain', 'Spain'), 'Seville');
+  assert.equal(cityFromAddress('Viale Jonio 150, Taranto', 'Italy'), 'Taranto');
+  assert.equal(cityFromAddress('Route de Tournai, 59500, Douai', 'France'), 'Douai');
+  assert.equal(cityFromAddress('rue Théodore Monod  31520 RAMONVILLE SAINT AGNE', 'France'), 'Ramonville Saint Agne');
+  assert.equal(cityFromAddress('Gremi Fusters 44', 'Spain'), '');
+  assert.equal(cityFromAddress('', 'Spain'), '');
+});

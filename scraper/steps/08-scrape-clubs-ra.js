@@ -13,7 +13,7 @@
 import { readFileSync, existsSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, resolve } from 'path';
-import { cleanEvent, canonCity, localDate, todayISO } from '../lib/normalize.js';
+import { cleanEvent, canonCity, cityFromAddress, localDate, todayISO } from '../lib/normalize.js';
 import { loadEnv, makeClient } from '../lib/db.js';
 import { raPost } from '../lib/ra.js';
 
@@ -44,7 +44,7 @@ const FETCH_NEXT = new Date().getMonth() >= 9;  // Oct–Dec: also fetch next ye
 const VENUE_EVENTS_QUERY = `
 query GetVenueEvents($id: ID!, $year: Int!) {
   venue(id: $id) {
-    id name
+    id name address
     area { name country { name } }
     events(type: FROMDATE, year: $year) {
       id title startTime endTime lineup
@@ -62,7 +62,7 @@ query GetPromoterEvents($id: ID!, $year: Int!) {
     events(type: FROMDATE, year: $year) {
       id title startTime endTime lineup
       artists { name contentUrl }
-      venue { name area { name country { name } } }
+      venue { name address area { name country { name } } }
       flyerFront contentUrl
     }
   }
@@ -74,7 +74,7 @@ query GetPromoterEvents($id: ID!, $year: Int!) {
 const VENUE_LISTING_QUERY = `
 query GetVenueListings($id: ID!, $pageSize: Int) {
   venue(id: $id) {
-    id name
+    id name address
     area { name country { name } }
     eventListings(pageSize: $pageSize) {
       id title startTime endTime lineup
@@ -92,7 +92,7 @@ query GetPromoterListings($id: ID!, $pageSize: Int) {
     eventListings(pageSize: $pageSize) {
       id title startTime endTime lineup
       artists { name contentUrl }
-      venue { name area { name country { name } } }
+      venue { name address area { name country { name } } }
       flyerFront contentUrl
     }
   }
@@ -233,7 +233,7 @@ function normaliseRAEvent(e, clubName, city, country) {
 
   // For promoter events, the venue info is on each event — prefer it over parent
   const evVenue   = e.venue?.name || '';
-  const evCity    = canonCity(e.venue?.area?.name) || '';   // RA "All" is an area, not a city
+  const evCity    = canonCity(e.venue?.area?.name) || cityFromAddress(e.venue?.address, e.venue?.area?.country?.name) || '';   // RA "All" / "East" are areas, not cities
   const evCountry = e.venue?.area?.country?.name || '';
 
   return {
@@ -321,7 +321,7 @@ async function main() {
     }
 
     // RA area "All" (e.g. Cafe del Mar → "All / Thailand") is not a city: fall back to clubs_all.json
-    const city    = canonCity(venue.area?.name) || club.city || '';
+    const city    = canonCity(venue.area?.name) || club.city || cityFromAddress(venue.address, venue.area?.country?.name) || '';
     const country = venue.area?.country?.name || club.country || '';
     const evs = (venue.events || [])
       .map(e => normaliseRAEvent(e, club.name, city, country))

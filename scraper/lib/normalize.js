@@ -44,7 +44,10 @@ export const CITY_ALIAS_RAW = {
 // Scraper-only folds (sub-areas, local spellings). Kept OUT of CITY_ALIAS_RAW because that
 // object is mirrored verbatim in index.html and test/maps-sync.test.js enforces the match.
 // RA / BIT area labels that are not cities ("All" = every area of a country).
-const NOT_A_CITY = new Set(['all','all areas','tba','tbc','tbd','n/a','na','none','unknown','various','various cities','-','--','—']);
+const NOT_A_CITY = new Set(['all','all areas','tba','tbc','tbd','n/a','na','none','unknown','various','various cities','-','--','—',
+  // RA regional areas ("North", "South East"…) group several cities: never a city of their own
+  'north','south','east','west','central','centre','center','north east','north west','south east','south west',
+  'northeast','northwest','southeast','southwest','midlands','islands','other','rest of country']);
 
 const CITY_ALIAS = {};
 for (const k in CITY_ALIAS_RAW) CITY_ALIAS[k.replace(/\s+/g,' ').trim().toLowerCase()] = CITY_ALIAS_RAW[k];
@@ -67,6 +70,30 @@ export function canonCity(c) {
   // (BOCHUM/Bochum, Rio de/De Janeiro, Cluj-napoca/Napoca).
   const tr = transliterate(t).replace(/\s+/g, ' ').trim();
   return tr ? titleCaseCity(tr) : t;
+}
+
+/**
+ * City from a venue's postal address, for RA venues whose area is a region ("East", "South").
+ * "Carrer Poima, 24, 07011 Palma, Illes Balears" → "Palma"; "Viale Jonio 150, Taranto" → "Taranto";
+ * "rue Théodore Monod 31520 RAMONVILLE SAINT AGNE" → "Ramonville Saint Agne". '' when it cannot tell.
+ */
+export function cityFromAddress(address, country = '') {
+  const parts = String(address || '').split(',').map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  if (!parts.length) return '';
+  const skip = new Set([String(country || '').toLowerCase(), canonCountry(country || '').toLowerCase()].filter(Boolean));
+  // 1) a postcode followed by words is the most reliable marker: "07011 Palma", "31520 Ramonville"
+  for (const p of parts) {
+    const m = p.match(/(?:^|\s)\d{4,6}\s+([A-Za-zÀ-ÿ][A-Za-zÀ-ÿ' .-]{1,40})$/);
+    if (m) return canonCity(m[1]);
+  }
+  // 2) otherwise the last part with no digits that is not the country or a region name
+  for (let i = parts.length - 1; i >= 1; i--) {
+    const p = parts[i];
+    if (/\d/.test(p) || skip.has(p.toLowerCase())) continue;
+    const c = canonCity(p);
+    if (c) return c;
+  }
+  return '';
 }
 
 // Country full-name variants → canonical name. The scrapers already map ISO codes

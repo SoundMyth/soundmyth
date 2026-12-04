@@ -22,11 +22,13 @@
 <meta name="twitter:description" content="Every DJ show, festival and club night in one place."/>
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=1200&h=630&fit=crop&auto=format"/>
 <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Vercel Web Analytics: no cookies, no personal data. Query strings are stripped before sending. -->
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};window.va('beforeSend',function(e){try{var u=new URL(e.url);u.search='';u.hash='';e.url=u.toString();}catch(x){}return e;});</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <style>
 @font-face{font-family:'Twemoji Country Flags';font-display:swap;src:url(/fonts/twemoji-country-flags.woff2) format('woff2');unicode-range:U+1F1E6-1F1FF,U+1F3F4,U+E0062-E0063,U+E0065,U+E0067,U+E006C,U+E006E,U+E0073-E0074,U+E0077,U+E007F;}
+@font-face{font-family:'Unbounded';font-style:normal;font-weight:600 800;font-display:swap;src:url(/fonts/unbounded-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/plus-jakarta-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/plus-jakarta-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
 
@@ -38,6 +40,7 @@
   --live:#2ee6a8;
   --r-xl:22px;--r-lg:16px;--r-md:12px;--r-sm:9px;--r-pill:999px;
   --shadow:0 10px 30px -12px rgba(0,0,0,.7);--shadow-sm:0 4px 14px -6px rgba(0,0,0,.6);
+  --display:'Twemoji Country Flags','Unbounded','Plus Jakarta Sans',sans-serif;
   --font:'Twemoji Country Flags','Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
@@ -412,6 +415,87 @@ button:focus{outline:none;}
   body.panel-open::after{content:'';position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:190;}
 }
 @keyframes slidein{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+
+/* ── A+ LOOK: Unbounded display type, radar hero, plan search ── */
+.hero-title,.home-sec-title,.det-title,.ap-title,.ap-h2,.ev-day{font-family:var(--display);}
+.home-sec-title{font-size:17px;font-weight:700;letter-spacing:-.2px;}
+.ap-hero{height:236px;max-height:none;margin:12px 16px 0;}
+.ap-hero .home-hero-img{position:absolute;inset:0;filter:brightness(.55);}
+.ap-hero-shade{position:absolute;inset:0;background:linear-gradient(0deg,#07070a 0%,rgba(7,7,10,.15) 70%);}
+.ap-radar{position:absolute;width:250px;height:250px;right:-60px;top:-60px;opacity:.6;pointer-events:none;}
+.ap-hero-body{position:absolute;left:0;right:0;bottom:0;padding:18px 18px 42px;display:flex;flex-direction:column;gap:8px;}
+.ap-eyebrow{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;}
+.ap-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);}
+.ap-title{font-size:26px;font-weight:800;line-height:1.08;letter-spacing:-.02em;}
+.ap-sub{display:none;color:#c9c9d2;font-size:16px;line-height:1.5;}
+.ap-search{position:relative;z-index:2;margin:-22px 24px 0;background:#14141a;border:1px solid rgba(199,242,60,.35);border-radius:18px;padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:8px;box-shadow:0 18px 40px rgba(0,0,0,.6);}
+.home-hero[style*="none"]+.ap-search{margin-top:14px;}
+.ap-field{display:flex;flex-direction:column;gap:2px;padding:8px 12px;border-radius:12px;background:#1c1c24;min-width:0;}
+.ap-field span{font-size:11px;font-weight:600;color:#9a9aa6;}
+.ap-field input,.ap-field select{border:0;background:transparent;color:var(--text);font:600 16px var(--font);outline:none;width:100%;min-width:0;padding:0;-webkit-appearance:none;appearance:none;}
+.ap-field select option{background:#14141a;color:var(--text);}
+.ap-field-what{grid-column:1/-1;}
+.ap-go{grid-column:1/-1;border:0;background:var(--accent);color:var(--accent-ink);font:700 15px var(--font);height:46px;border-radius:12px;cursor:pointer;}
+.ap-go:active{transform:scale(.98);}
+.ap-results-wrap{padding:18px 16px 4px;display:flex;flex-direction:column;gap:22px;}
+.ap-res-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 4px 10px;}
+.ap-h2{font-size:17px;font-weight:700;letter-spacing:-.01em;}
+.ap-res-meta{font-size:12px;color:var(--text-mute);white-space:nowrap;}
+.ap-res-list{display:flex;flex-direction:column;gap:10px;}
+.ap-card{display:flex;gap:12px;align-items:center;background:#121217;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:10px;cursor:pointer;transition:border-color .14s,transform .12s;}
+.ap-card:hover{border-color:rgba(255,255,255,.18);}
+.ap-card:active{transform:scale(.99);}
+.ap-card.is-fav{border-color:rgba(199,242,60,.55);}
+.ap-date{width:54px;height:60px;border-radius:12px;background:#1d1d25;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--display);}
+.ap-card.is-fav .ap-date{background:var(--accent);color:var(--accent-ink);}
+.ap-date b{font-size:19px;font-weight:800;line-height:1;}
+.ap-date span{font-size:10px;font-weight:700;margin-top:3px;letter-spacing:.04em;}
+.ap-info{flex:1;min-width:0;}
+.ap-name{font-size:15px;font-weight:700;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;}
+.ap-meta{font-size:12px;color:#9a9aa6;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.ap-chip{display:none;font-size:12px;font-weight:600;color:#c9c9d2;border:1px solid rgba(255,255,255,.15);padding:5px 10px;border-radius:999px;white-space:nowrap;flex-shrink:0;}
+.ap-chip.fav{display:inline-block;color:var(--accent-ink);background:var(--accent);border-color:var(--accent);font-weight:700;}
+.ap-empty{color:var(--text-mute);font-size:14px;line-height:1.5;padding:14px 4px;}
+.ap-more{margin-top:10px;width:100%;background:transparent;border:1px solid rgba(255,255,255,.15);color:var(--text);font:600 14px var(--font);border-radius:12px;height:44px;cursor:pointer;}
+.ap-big-list{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px;}
+.ap-big-card{position:relative;flex:0 0 240px;height:150px;border-radius:18px;overflow:hidden;display:flex;align-items:flex-end;cursor:pointer;background:#121217;}
+.ap-big-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55);}
+.ap-big-body{position:relative;padding:14px;}
+.ap-big-when{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;}
+.ap-big-name{font-size:16px;font-weight:700;margin-top:3px;line-height:1.25;}
+.ap-topnav{display:none;}
+@media (min-width:900px){
+  .ap-topnav{display:flex;gap:6px;margin-left:28px;}
+  .ap-topnav button{background:none;border:0;color:#b8b8c4;font:600 15px var(--font);padding:8px 12px;border-radius:999px;cursor:pointer;}
+  .ap-topnav button:hover{color:var(--text);}
+  .ap-topnav button.on{color:var(--accent);}
+  .ap-hero{height:400px;margin:16px 0 0;border-radius:24px;}
+  .ap-hero-shade{background:linear-gradient(90deg,#07070a 8%,rgba(7,7,10,.25) 60%,rgba(7,7,10,0) 100%);}
+  .ap-radar{width:520px;height:520px;right:-60px;top:-90px;opacity:.55;}
+  .ap-hero-body{padding:0 48px 96px;max-width:860px;gap:16px;}
+  .ap-eyebrow{font-size:13px;}
+  .ap-title{font-size:56px;line-height:1.03;}
+  .ap-sub{display:block;font-size:18px;white-space:nowrap;}
+  .ap-search{margin:-58px 40px 0;grid-template-columns:1.2fr 1fr 1.2fr auto;padding:10px;border-radius:22px;}
+  .ap-field{padding:12px 18px;border-radius:14px;}
+  .ap-field span{font-size:12px;}
+  .ap-field input,.ap-field select{font-size:17px;}
+  .ap-field-what{grid-column:auto;}
+  .ap-go{grid-column:auto;height:auto;padding:0 34px;font-size:16px;border-radius:14px;}
+  .ap-results-wrap{flex-direction:row;align-items:flex-start;gap:28px;padding:30px 0 8px;}
+  .ap-results{flex:2;min-width:0;}
+  .ap-big{flex:1;min-width:0;}
+  .ap-h2{font-size:22px;}
+  .ap-res-meta{font-size:14px;}
+  .ap-res-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:12px;}
+  .ap-card{padding:12px 16px;gap:16px;}
+  .ap-date{width:58px;height:64px;}
+  .ap-chip{display:inline-block;}
+  .ap-name{font-size:16px;}
+  .ap-meta{font-size:13px;}
+  .ap-big-list{flex-direction:column;overflow:visible;margin:0;padding:0;}
+  .ap-big-card{flex:none;width:100%;height:150px;}
+}
 </style>
 </head>
 <body>
@@ -426,6 +510,7 @@ button:focus{outline:none;}
   <!-- HEADER -->
   <div id="header">
     <img src="/logo-horizontal.svg" alt="BPM Radar - home" height="26" role="link" tabindex="0" onclick="goHomeTop()" onkeydown="if(event.key==='Enter')goHomeTop()" style="height:26px;width:auto;display:block;flex-shrink:0;cursor:pointer"/>
+    <nav class="ap-topnav" aria-label="Sections"><button type="button" class="on" onclick="goHomeTop()">Plans</button><button type="button" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1]);setMode('fest')">Festivals</button><button type="button" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1]);setMode('dj')">DJs</button><button type="button" onclick="switchTab('account',document.querySelectorAll('.nav-btn')[2])">Saved</button></nav>
     <div style="margin-left:auto;display:flex;align-items:center;gap:9px;">
       <div style="display:flex;align-items:center;gap:6px;">
         <div class="live-dot"></div>
@@ -444,33 +529,34 @@ button:focus{outline:none;}
     <!-- PERSONALIZED (rendered when logged in + onboarded) -->
     <div id="home-personal"></div>
 
-    <!-- HERO -->
-    <div class="home-hero">
+    <!-- HERO (A+): headline over the photo, the plan search overlapping its lower edge -->
+    <div class="home-hero ap-hero">
       <img class="home-hero-img" src="https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=900&q=80&auto=format" srcset="https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=900&q=80&auto=format 900w, https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=1800&q=80&auto=format 1800w" sizes="(min-width:900px) 95vw, 100vw" alt="DJ mixing on CDJs"/>
-      <div class="home-hero-grad"></div>
-      <div class="home-hero-body">
-        <div class="hero-eyebrow">EDM · Worldwide</div>
-        <h1 class="hero-title">The whole scene<br/><em>in one place.</em></h1>
-        <p class="hero-desc">No more searching DJ by DJ. No more jumping between sites. All EDM events worldwide, right here.</p>
-        <button class="hero-cta" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1])">Find all events →</button>
+      <div class="ap-hero-shade"></div>
+      <svg class="ap-radar" viewBox="0 0 520 520" fill="none" aria-hidden="true"><circle cx="260" cy="260" r="250" stroke="#c7f23c" stroke-opacity=".35"/><circle cx="260" cy="260" r="170" stroke="#c7f23c" stroke-opacity=".45"/><circle cx="260" cy="260" r="90" stroke="#c7f23c" stroke-opacity=".6"/><path d="M260 260 L470 120 A250 250 0 0 1 505 225 Z" fill="#c7f23c" fill-opacity=".18"/><circle cx="370" cy="170" r="7" fill="#c7f23c"/></svg>
+      <div class="ap-hero-body">
+        <div class="ap-eyebrow"><span class="ap-dot"></span><span id="ap-count">EDM events worldwide</span></div>
+        <h1 class="ap-title">Know where your DJs play next.</h1>
+        <p class="ap-sub">Tell us where and when. We'll show you where the DJs you love are playing.</p>
       </div>
     </div>
-
-    <!-- SOURCES -->
-    <div class="sources-strip">
-      <span class="sources-label">Sources</span>
-      <div class="source-pill"><div class="source-dot"></div><span class="source-name">Songkick</span></div>
-      <div class="source-pill"><div class="source-dot"></div><span class="source-name">Bandsintown</span></div>
-      <div class="source-pill"><div class="source-dot"></div><span class="source-name">Resident Advisor</span></div>
-      <div class="source-pill"><div class="source-dot"></div><span class="source-name">Official Sites</span></div>
-    </div>
-
-    <!-- STATS -->
-    <div class="home-stats">
-      <div class="stat-cell"><div class="stat-num" id="stat-events">—</div><div class="stat-lbl">Events</div></div>
-      <div class="stat-cell"><div class="stat-num" id="stat-countries">—</div><div class="stat-lbl">Countries</div></div>
-      <div class="stat-cell"><div class="stat-num" id="stat-cities">—</div><div class="stat-lbl">Cities</div></div>
-      <div class="stat-cell"><div class="stat-num" id="stat-djs">—</div><div class="stat-lbl">DJs</div></div>
+    <form class="ap-search" id="ap-search" autocomplete="off" onsubmit="event.preventDefault();runPlanSearch(true);">
+      <label class="ap-field"><span>Where</span><input id="ap-where" list="ap-cities" placeholder="Any city" oninput="runPlanSearch(false)"/></label>
+      <label class="ap-field"><span>When</span><select id="ap-when" onchange="runPlanSearch(false)"><option value="week">This week</option><option value="weekend">This weekend</option><option value="30">Next 30 days</option><option value="90">Next 3 months</option><option value="any">Any date</option></select></label>
+      <label class="ap-field ap-field-what"><span>Styles or DJs</span><input id="ap-what" placeholder="Techno, HI-LO…" oninput="runPlanSearch(false)"/></label>
+      <button type="submit" class="ap-go">Search</button>
+      <datalist id="ap-cities"></datalist>
+    </form>
+    <div class="ap-results-wrap">
+      <section class="ap-results" aria-live="polite">
+        <div class="ap-res-head"><h2 class="ap-h2" id="ap-res-title">Plans this week</h2><span class="ap-res-meta" id="ap-res-meta"></span></div>
+        <div id="ap-res-list" class="ap-res-list"></div>
+        <button class="ap-more" id="ap-more" type="button" onclick="runPlanSearch(false,true)" hidden>Show all</button>
+      </section>
+      <aside class="ap-big">
+        <h2 class="ap-h2">Big plans ahead</h2>
+        <div id="ap-big-list" class="ap-big-list"></div>
+      </aside>
     </div>
 
     <!-- PRÓXIMOS TOP -->
@@ -719,7 +805,7 @@ button:focus{outline:none;}
     <button class="nav-btn active" onclick="switchTab('home',this)">
       <span class="glow"></span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg>
-      <span class="lbl">Home</span>
+      <span class="lbl">Plans</span>
     </button>
     <button class="nav-btn" onclick="resetPlan(this)">
       <span class="glow"></span>
@@ -1641,6 +1727,71 @@ function applyDerived(){
   artistsApplied=ARTISTS_OK;
 }
 
+
+// ── PLAN SEARCH (home, A+): where · when · styles or DJs → the plans, artists you follow first ──
+let apShowAll=false, apCitiesFilled=false;
+function apRange(v){
+  const t=parseYMD(todayYMD()), add=n=>{ const d=new Date(t); d.setDate(d.getDate()+n); return ymdOf(d); };
+  if(v==='week') return {from:todayYMD(), to:add(6), label:'this week'};
+  if(v==='weekend'){   // Fri–Sun: the one we are in, else the next one
+    const wd=t.getDay(), inWeekend=wd===5||wd===6||wd===0;
+    return {from:inWeekend?todayYMD():add(5-wd), to:add(wd===0?0:7-wd), label:'this weekend'}; }
+  if(v==='30') return {from:todayYMD(), to:add(29), label:'in the next 30 days'};
+  if(v==='90') return {from:todayYMD(), to:add(89), label:'in the next 3 months'};
+  return {from:todayYMD(), to:'9999-12-31', label:''};
+}
+function apFollowed(ev){ const fav=new Set((prefs.djs||[]).map(djKey)); return (ev.djs||[]).find(d=>fav.has(djKey(d)))||''; }
+function apWhereMatch(ev,k){ return !k || djKey(ev.city).startsWith(k) || djKey(ev.country).startsWith(k) || djKey(ev.venue||'').includes(k); }
+function apWhatMatch(ev,tokens){
+  if(!tokens.length) return true;
+  const g=djKey(eventGenre(ev)), n=djKey(ev.name), ds=(ev.djs||[]).map(djKey);
+  return tokens.some(k=>g.includes(k)||n.includes(k)||ds.some(d=>d.includes(k))||(k==='festival'&&isFest(ev)));
+}
+function apCardHTML(ev){
+  const f=apFollowed(ev), d=parseYMD(ev.date), wd=['SUN','MON','TUE','WED','THU','FRI','SAT'][d.getDay()];
+  const meta=[ev.venue&&ev.venue!==ev.name?ev.venue:'', ev.city].filter(Boolean).join(' · ');
+  const chip=f?`You follow ${esc(f)}`:(isFest(ev)?'Festival':esc(eventGenre(ev)));
+  return `<div class="ap-card${f?' is-fav':''}" role="button" tabindex="0" onclick='openDetail(${JSON.stringify(ev.id)})'>
+    <div class="ap-date"><b>${pad2(d.getDate())}</b><span>${wd}</span></div>
+    <div class="ap-info"><div class="ap-name">${esc(ev.name)}</div><div class="ap-meta">${FLAGS[ev.country]||''} ${esc(meta)}${f?'':''}</div></div>
+    <span class="ap-chip${f?' fav':''}">${chip}</span>
+  </div>`;
+}
+function runPlanSearch(submitted,showAll){
+  const whereEl=document.getElementById('ap-where'); if(!whereEl) return;
+  apShowAll=!!showAll;
+  const whereRaw=whereEl.value.trim(), k=djKey(whereRaw);
+  const r=apRange(document.getElementById('ap-when').value);
+  const tokens=document.getElementById('ap-what').value.split(',').map(s=>djKey(s)).filter(s=>s.length>=2);
+  const list=UPCOMING.filter(e=>e.date>=r.from&&e.date<=r.to&&apWhereMatch(e,k)&&apWhatMatch(e,tokens));
+  const top=new Set((typeof TOP100_FB!=='undefined'?[...TOP100_FB]:[]));
+  list.sort((a,b)=>{ const fa=apFollowed(a)?0:1, fb=apFollowed(b)?0:1; if(fa!==fb) return fa-fb;
+    if(a.date!==b.date) return a.date<b.date?-1:1;
+    const ta=(a.djs||[]).some(d=>top.has(djKey(d)))?0:1, tb=(b.djs||[]).some(d=>top.has(djKey(d)))?0:1; if(ta!==tb) return ta-tb;
+    return (b.djs||[]).length-(a.djs||[]).length; });
+  const shown=apShowAll?list.slice(0,200):list.slice(0,10);
+  const place=k?(list[0]&&djKey(list[0].country).startsWith(k)?list[0].country:(list[0]&&djKey(list[0].city).startsWith(k)?list[0].city:whereRaw)):'';
+  const title=place?`Plans in ${place}${r.label?' '+r.label:''}`:(r.label?`Plans ${r.label}`:'All plans');
+  const favN=list.filter(e=>apFollowed(e)).length;
+  document.getElementById('ap-res-title').textContent=title;
+  document.getElementById('ap-res-meta').textContent=`${list.length} plan${list.length===1?'':'s'}${favN?` · ${favN} with artists you follow`:''}`;
+  document.getElementById('ap-res-list').innerHTML=shown.length?shown.map(apCardHTML).join('')
+    :`<div class="ap-empty">Nothing ${r.label||'coming up'}${place?' in '+esc(place):''} yet. Try other dates or another city.</div>`;
+  const more=document.getElementById('ap-more'); more.hidden=apShowAll||list.length<=shown.length; more.textContent=`Show all ${list.length}`;
+  if(submitted){ const sec=document.querySelector('.ap-results'); if(sec) sec.scrollIntoView({behavior:'smooth',block:'start'}); }
+}
+function renderPlanHome(){
+  const c=document.getElementById('ap-count'); if(c) c.textContent=`${UPCOMING.length.toLocaleString('en')} events · ${ALL_COUNTRIES.length} countries`;
+  const dl=document.getElementById('ap-cities');
+  if(dl&&!apCitiesFilled&&ALL_CITIES.length){ dl.innerHTML=[...ALL_COUNTRIES,...ALL_CITIES].slice(0,600).map(n=>`<option value="${esc(n)}"></option>`).join(''); apCitiesFilled=true; }
+  const w=document.getElementById('ap-where'); if(w&&!w.value&&prefs.cities&&prefs.cities[0]) w.value=prefs.cities[0];
+  runPlanSearch(false);
+  const seen=new Set(), fests=UPCOMING.filter(e=>{ if(!isFest(e)) return false; const n=djKey(e.name); if(seen.has(n)) return false; seen.add(n); return true; });
+  fests.sort((a,b)=>(b.djs||[]).length-(a.djs||[]).length);
+  const big=fests.slice(0,4).sort((a,b)=>a.date<b.date?-1:1);
+  const bl=document.getElementById('ap-big-list');
+  if(bl) bl.innerHTML=big.map(e=>`<div class="ap-big-card" role="button" tabindex="0" onclick='openDetail(${JSON.stringify(e.id)})'><img src="${bestImg(e)}" alt="" onerror="this.onerror=null;this.src='${COUNTRY_IMG_FALLBACK}'"/><div class="ap-big-body"><div class="ap-big-when">${esc(dateShort(e.date))} · ${esc(e.country||'')}</div><div class="ap-big-name">${esc(e.name)}</div></div></div>`).join('');
+}
 function renderAll(){
   const set=(id,v)=>{ const el=document.getElementById(id); if(el) el.textContent=v; };
   set('event-count-label', `${UPCOMING.length} EVENTS`);
@@ -1648,7 +1799,7 @@ function renderAll(){
   set('stat-countries', ALL_COUNTRIES.length);
   set('stat-cities', ALL_CITIES.length);
   set('stat-djs', DJ_MAG_ORDER.filter(n=>ALL_DJS.some(d=>djKey(d)===djKey(n))).length);
-  for(const fn of [renderCountries, renderFeatured, renderPersonalHome]){
+  for(const fn of [renderCountries, renderFeatured, renderPersonalHome, renderPlanHome]){
     try{ fn(); }catch(e){ console.error(fn.name+' failed:', e); }
   }
   const active=document.querySelector('.tab.active');
@@ -1690,6 +1841,8 @@ function switchTab(name, btn){
   document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
   document.getElementById('tab-'+name).classList.add('active');
   if(btn) btn.classList.add('active');
+  // desktop header links: Plans = home, Saved = account (Festivals / DJs open the Events tab in that mode)
+  document.querySelectorAll('.ap-topnav button').forEach((b,i)=>b.classList.toggle('on',(i===0&&name==='home')||(i===3&&name==='account')));
   const ns=document.getElementById('navsearch');
   if(ns) ns.classList.toggle('searching', name==='search');
   if(name==='home') renderPersonalHome();

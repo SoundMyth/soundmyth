@@ -540,6 +540,34 @@ button:focus{outline:none;}
   .ap-dj-name,.ap-dj-next{max-width:140px;}
   .ap-foot{margin:36px 0 10px;}
 }
+
+/* ── EVENTS PAGE: date pills; desktop = side menu + cards ── */
+.ev-when{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:6px 0 14px;}
+.ev-when button{flex-shrink:0;background:#14141a;color:#c9c9d2;border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:8px 14px;font:600 13px var(--font);cursor:pointer;}
+.ev-when button.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);}
+@media (min-width:900px){
+  #step-city{display:grid!important;grid-template-columns:230px minmax(0,1fr);column-gap:40px;align-items:start;padding:28px 0!important;}
+  #step-city[style*="none"]{display:none!important;}
+  #step-city>div:first-child{grid-column:1;grid-row:1/span 4;flex-direction:column;gap:6px!important;border:0!important;background:none!important;padding:0!important;margin:0!important;position:sticky;top:90px;}
+  #step-city>div:first-child button{flex:none!important;text-align:left;padding:13px 18px!important;font-size:15px!important;border-radius:14px!important;}
+  #step-city>div:first-child button:not([style*="var(--accent)"]):hover{background:#14141a!important;color:var(--text)!important;}
+  #step-city>[id^="mode-"]{grid-column:2;}
+  #step-city .section-label{font-family:var(--display);font-size:24px;font-weight:700;color:var(--text);letter-spacing:-.01em;margin-bottom:16px!important;}
+  #step-city .search-input{max-width:520px;}
+  #country-list,#city-list,#dj-list,#venue-list,#fest-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;}
+  #step-city .city-btn{background:#121217;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:16px 18px;transition:border-color .14s,transform .12s;}
+  #step-city .city-btn:hover{border-color:rgba(199,242,60,.45);transform:translateY(-1px);}
+  #step-city .city-name{font-size:16px;}
+  #step-city .city-btn>span:first-child{font-size:28px!important;}
+  #step-city .djl-av{width:52px;height:52px;}
+  /* DJ cards: the name gets the width; flags + event count already say where they play */
+  #dj-list .city-count,#dj-list .city-arrow,#venue-list .city-arrow,#fest-list .city-arrow,#country-list .city-arrow,#city-list .city-arrow{display:none;}
+  #step-events{padding:28px 0!important;}
+  #step-events .section-label{font-family:var(--display);font-size:26px;font-weight:700;color:var(--text);margin-bottom:10px!important;}
+  .ev-when{flex-wrap:wrap;overflow:visible;margin:4px 0 22px;}
+  #events-list .event-row{border-radius:16px;}
+  #breadcrumb{padding:20px 0 0!important;}
+}
 </style>
 </head>
 <body>
@@ -669,6 +697,7 @@ button:focus{outline:none;}
 
     <div id="step-events" style="padding:16px 20px;display:none;">
       <div class="section-label" id="events-label" style="margin-bottom:8px;"></div>
+      <div class="ev-when" id="ev-when" role="group" aria-label="Dates"><button type="button" data-w="any" class="on" onclick="setPlanWhen('any')">All dates</button><button type="button" data-w="week" onclick="setPlanWhen('week')">This week</button><button type="button" data-w="weekend" onclick="setPlanWhen('weekend')">This weekend</button><button type="button" data-w="30" onclick="setPlanWhen('30')">Next 30 days</button><button type="button" data-w="90" onclick="setPlanWhen('90')">Next 3 months</button></div>
       <div id="events-list"></div>
     </div>
   </div>
@@ -2115,8 +2144,11 @@ function renderEventList(el,evs){
   }
   el.innerHTML=html||'<div style="color:var(--text-mute);font-size:13px;padding:24px 0;text-align:center;">No events here yet.</div>';
 }
+let planWhen='any';
+function setPlanWhen(w){ planWhen=w; document.querySelectorAll('#ev-when button').forEach(b=>b.classList.toggle('on',b.dataset.w===w)); renderEventsView(); }
 function renderEventsView(){
-  const evs=groupEvents(planEvents()).sort(byDate);
+  let evs=groupEvents(planEvents()).sort(byDate);
+  if(planWhen!=='any'){ const r=apRange(planWhen); evs=evs.filter(e=>e.date>=r.from&&e.date<=r.to); }
   const up=evs.filter(e=>!isPastEv(e)).length;   // counts never include past events
   document.getElementById('events-label').textContent = searchMode==='dj' ? `${nEvents(up)} with ${selDJ}`
     : searchMode==='venue' ? `${nEvents(up)} · ${selVenue}`

@@ -16,16 +16,17 @@
 <meta property="og:title" content="BPM Radar — EDM events worldwide"/>
 <meta property="og:description" content="Every DJ show, festival and club night in one place. Personalize by your cities, DJs and styles."/>
 <meta property="og:url" content="https://bpmradar.com/"/>
-<meta property="og:image" content="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1200&h=630&fit=crop"/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=1200&h=630&fit=crop&auto=format"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="BPM Radar — EDM events worldwide"/>
 <meta name="twitter:description" content="Every DJ show, festival and club night in one place."/>
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1200&h=630&fit=crop"/>
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=1200&h=630&fit=crop&auto=format"/>
 <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Vercel Web Analytics: no cookies, no personal data. Query strings are stripped before sending. -->
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};window.va('beforeSend',function(e){try{var u=new URL(e.url);u.search='';u.hash='';e.url=u.toString();}catch(x){}return e;});</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <style>
+@font-face{font-family:'Twemoji Country Flags';font-display:swap;src:url(/fonts/twemoji-country-flags.woff2) format('woff2');unicode-range:U+1F1E6-1F1FF,U+1F3F4,U+E0062-E0063,U+E0065,U+E0067,U+E006C,U+E006E,U+E0073-E0074,U+E0077,U+E007F;}
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/plus-jakarta-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/plus-jakarta-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
 
@@ -37,7 +38,7 @@
   --live:#2ee6a8;
   --r-xl:22px;--r-lg:16px;--r-md:12px;--r-sm:9px;--r-pill:999px;
   --shadow:0 10px 30px -12px rgba(0,0,0,.7);--shadow-sm:0 4px 14px -6px rgba(0,0,0,.6);
-  --font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;
+  --font:'Twemoji Country Flags','Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
 html{overscroll-behavior:none;}
@@ -192,20 +193,6 @@ img{display:block;}
 .ev-month-sep{position:sticky;top:51px;z-index:5;background:var(--bg);margin:6px -20px 10px;padding:10px 20px 8px;font-size:13px;font-weight:800;letter-spacing:.2px;color:var(--text);border-bottom:1px solid var(--border);}
 
 
-/* ── DESKTOP: wider shell, two-column lists, roomier overlays (phones are unchanged) ── */
-@media (min-width:900px){
-  #app{max-width:1080px;}
-  #navwrap{max-width:560px;}
-  #detail,#dj-detail{max-width:780px;}
-  #sm-sheet{max-width:560px;}
-  #events-list,#saved-list,#dj-list,#country-list,#city-list{display:grid;grid-template-columns:1fr 1fr;column-gap:18px;align-items:start;}
-  #events-list .ev-month-sep,#events-list>*:not(.event-row){grid-column:1/-1;}
-  .home-hero{min-height:360px;}
-}
-@media (min-width:1300px){
-  #app{max-width:1240px;}
-  #events-list,#saved-list{grid-template-columns:1fr 1fr 1fr;}
-}
 /* ── DETAIL ── */
 #detail{position:fixed;inset:0;z-index:200;background:var(--bg);overflow-y:auto;overflow-x:hidden;display:none;max-width:430px;margin:0 auto;}
 #detail.open{display:block;animation:fadeup 0.22s ease;}
@@ -409,6 +396,22 @@ button:focus{outline:none;}
 /* a11y: visible keyboard focus ring (only on keyboard focus, not mouse click) */
 .ev-card-h:focus-visible,.ctx-hero:focus-visible,.dj-spotlight:focus-visible,.event-row:focus-visible,.sm-chip:focus-visible,.city-btn:focus-visible,.nav-btn:focus-visible,#navsearch:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
 .sm-back{flex:0 0 80px !important;}
+/* ── DESKTOP: wider shell, two-column lists, roomier overlays (phones are unchanged) ── */
+@media (min-width:900px){
+  /* the app uses the whole window (with side margins), not a phone-width column */
+  #app{max-width:none;width:100%;box-shadow:none;padding-left:max(16px,2.5vw);padding-right:max(16px,2.5vw);}
+  #navwrap{max-width:560px;}
+  #sm-sheet{max-width:560px;}
+  #events-list,#saved-list,#dj-list,#country-list,#city-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));column-gap:18px;align-items:start;}
+  #events-list .ev-month-sep,#events-list>*:not(.event-row){grid-column:1/-1;}
+  .home-hero{min-height:380px;}
+  /* event detail and DJ profile open as a panel on the right; the page stays visible behind a dim layer */
+  #detail,#dj-detail{left:auto;right:0;width:min(560px,46vw);max-width:none;margin:0;border-left:1px solid var(--border-strong);box-shadow:-24px 0 60px rgba(0,0,0,.55);}
+  #detail.open,#dj-detail.open{animation:slidein .22s ease;}
+  body.panel-open #navwrap{display:none;}
+  body.panel-open::after{content:'';position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:190;}
+}
+@keyframes slidein{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
 </style>
 </head>
 <body>
@@ -443,7 +446,7 @@ button:focus{outline:none;}
 
     <!-- HERO -->
     <div class="home-hero">
-      <img class="home-hero-img" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&q=80" alt=""/>
+      <img class="home-hero-img" src="https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=900&q=80&auto=format" srcset="https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=900&q=80&auto=format 900w, https://images.unsplash.com/photo-1547210841-2ceb0c5f0679?w=1800&q=80&auto=format 1800w" sizes="(min-width:900px) 95vw, 100vw" alt="DJ mixing on CDJs"/>
       <div class="home-hero-grad"></div>
       <div class="home-hero-body">
         <div class="hero-eyebrow">EDM · Worldwide</div>
@@ -860,6 +863,15 @@ const artistsReady=(async()=>{
   }catch(e){ console.warn('artists.json unavailable, using fallbacks:', e&&e.message); }
   finally{ clearTimeout(timer); }
 })();
+// Curated festivals with their official site (built by scraper step 15). Our line-up only lists the DJs we
+// track, so a festival links to its full official line-up.
+let FEST_SITES=[];
+fetch('/data/festivals.json').then(r=>r.ok?r.json():[]).then(j=>{ if(Array.isArray(j)) FEST_SITES=j.map(f=>({key:djKey(f.name),website:f.website})).filter(f=>f.key.length>=5).sort((a,b)=>b.key.length-a.key.length); }).catch(()=>{});
+function festivalSite(ev){
+  const k=djKey((ev.name||'').replace(/\b20\d{2}\b/g,''));
+  const hit=FEST_SITES.find(f=>k.startsWith(f.key)||f.key.startsWith(k)&&k.length>=8);
+  return hit?hit.website:'';
+}
 function artistFor(name){ const k=djKey(name); return (ARTISTS_OK&&k)?(ARTISTS[k]||null):null; }
 function djPhoto(name){ const a=artistFor(name); return (a&&a.img)||''; }
 function artistGenre(name){ const a=artistFor(name); const g=a?canonStyle(a.genre):null; return (g&&g!==FALLBACK_STYLE)?g:null; }
@@ -954,6 +966,8 @@ const CITY_ALIAS={}; for(const k in CITY_ALIAS_RAW){ CITY_ALIAS[k.replace(/\s+/g
 function titleCaseCity(s){ return s.toLowerCase().replace(/(^|[\s\-\/])([a-z])/g,(m,p,c)=>p+c.toUpperCase()); }
 function canonCity(c){
   let t=(c||'').replace(/\s+/g,' ').trim(); if(!t||/^all$/i.test(t)) return '';
+  // RA regional areas ("East", "South", "North East"…) are not cities (same list as NOT_A_CITY in scraper/lib/normalize.js)
+  if(/^(north|south|east|west|central|centre|center|(north|south) ?(east|west)|midlands|islands|other|rest of country)$/i.test(t)) return '';
   t=t.replace(/\s*\([A-Z]{2,4}\)$/,'').trim();        // drop nickname acronyms: "New York (NYC)"→"New York" (keeps lowercase disambiguators like "(oder)")
   if(t.includes(',')) t=t.split(',')[0].trim();        // "Theale, Berkshire" / "Guernsey, Channel Islands" → city before the region
   t=t.replace(/\s+(Municipality|District|County|Province|Region|Metropolitan Area|Prefecture)$/i,'').trim();  // "Copenhagen Municipality"→"Copenhagen"
@@ -1370,40 +1384,20 @@ function djFlag(name){
 const COUNTRY_IMG={
   'United Kingdom':  'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=200&h=130&fit=crop&auto=format',
   'Germany':         'https://images.unsplash.com/photo-1560969184-10fe8719e047?w=200&h=130&fit=crop&auto=format',
-  'France':          'https://images.unsplash.com/photo-1499856871958-5b9357c8b3f1?w=200&h=130&fit=crop&auto=format',
   'Spain':           'https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=200&h=130&fit=crop&auto=format',
-  'Netherlands':     'https://images.unsplash.com/photo-1468936813738-5cbae1db2f4c?w=200&h=130&fit=crop&auto=format',
-  'Belgium':         'https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=200&h=130&fit=crop&auto=format',
   'Italy':           'https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=200&h=130&fit=crop&auto=format',
-  'Poland':          'https://images.unsplash.com/photo-1520350581-2cc79df32fb8?w=200&h=130&fit=crop&auto=format',
-  'Portugal':        'https://images.unsplash.com/photo-1597659840991-fef1ada48509?w=200&h=130&fit=crop&auto=format',
-  'Switzerland':     'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=200&h=130&fit=crop&auto=format',
-  'Austria':         'https://images.unsplash.com/photo-1516550893885-985c836c5628?w=200&h=130&fit=crop&auto=format',
-  'Croatia':         'https://images.unsplash.com/photo-1555993539-1732b0258235?w=200&h=130&fit=crop&auto=format',
   'Denmark':         'https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=200&h=130&fit=crop&auto=format',
   'Sweden':          'https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=200&h=130&fit=crop&auto=format',
   'Czechia':         'https://images.unsplash.com/photo-1592906209472-a36b1f3782ef?w=200&h=130&fit=crop&auto=format',
   'Czech Republic':  'https://images.unsplash.com/photo-1592906209472-a36b1f3782ef?w=200&h=130&fit=crop&auto=format',
-  'Malta':           'https://images.unsplash.com/photo-1565073182887-6bcefbe225b1?w=200&h=130&fit=crop&auto=format',
-  'Finland':         'https://images.unsplash.com/photo-1559562010-db2ad38ce9bb?w=200&h=130&fit=crop&auto=format',
-  'Norway':          'https://images.unsplash.com/photo-1520769945061-0a448c463865?w=200&h=130&fit=crop&auto=format',
-  'Romania':         'https://images.unsplash.com/photo-1558642084-fd07fae5282e?w=200&h=130&fit=crop&auto=format',
-  'Ireland':         'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=200&h=130&fit=crop&auto=format',
   'Greece':          'https://images.unsplash.com/photo-1555993539-1732b0258235?w=200&h=130&fit=crop&auto=format',
-  'Latvia':          'https://images.unsplash.com/photo-1519230819017-2710f8f50edb?w=200&h=130&fit=crop&auto=format',
-  'Hungary':         'https://images.unsplash.com/photo-1609136257232-5e70ba093c14?w=200&h=130&fit=crop&auto=format',
   'Russia':          'https://images.unsplash.com/photo-1513326738677-b964603b136d?w=200&h=130&fit=crop&auto=format',
   'Turkey':          'https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=200&h=130&fit=crop&auto=format',
-  'Serbia':          'https://images.unsplash.com/photo-1554188572-9d184ca64a1f?w=200&h=130&fit=crop&auto=format',
-  'Cyprus':          'https://images.unsplash.com/photo-1561128290-2cf6a09c7f62?w=200&h=130&fit=crop&auto=format',
   'United States':   'https://images.unsplash.com/photo-1490644658840-3f2e3f8c5625?w=200&h=130&fit=crop&auto=format',
   'Canada':          'https://images.unsplash.com/photo-1517935706615-2717063c2225?w=200&h=130&fit=crop&auto=format',
-  'Australia':       'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200&h=130&fit=crop&auto=format',
   'Japan':           'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=200&h=130&fit=crop&auto=format',
   'Brazil':          'https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=200&h=130&fit=crop&auto=format',
   'Mexico':          'https://images.unsplash.com/photo-1518638150340-f706e86654de?w=200&h=130&fit=crop&auto=format',
-  'Argentina':       'https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=200&h=130&fit=crop&auto=format',
-  'Colombia':        'https://images.unsplash.com/photo-1576204735006-a45f7b7c6d8e?w=200&h=130&fit=crop&auto=format',
   'South Africa':    'https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=200&h=130&fit=crop&auto=format',
   'India':           'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=200&h=130&fit=crop&auto=format',
   'Singapore':       'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=200&h=130&fit=crop&auto=format',
@@ -1412,9 +1406,7 @@ const COUNTRY_IMG={
   'China':           'https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=200&h=130&fit=crop&auto=format',
   'Philippines':     'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=200&h=130&fit=crop&auto=format',
   'New Zealand':     'https://images.unsplash.com/photo-1507699622108-4be3abd695ad?w=200&h=130&fit=crop&auto=format',
-  'Chile':           'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=200&h=130&fit=crop&auto=format',
   'Peru':            'https://images.unsplash.com/photo-1526392060635-9d6019884377?w=200&h=130&fit=crop&auto=format',
-  'Lebanon':         'https://images.unsplash.com/photo-1523207911345-32501502db22?w=200&h=130&fit=crop&auto=format',
   'Egypt':           'https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=200&h=130&fit=crop&auto=format',
   'South Korea':     'https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=200&h=130&fit=crop&auto=format',
   'United Arab Emirates':'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=200&h=130&fit=crop&auto=format',
@@ -1429,69 +1421,37 @@ function countryImgHero(country){
 
 // ── CITY IMAGES (Unsplash) ────────────────────────────────────────────────────
 const CITY_IMG={
-  'Amsterdam':   'https://images.unsplash.com/photo-1468936813738-5cbae1db2f4c?w=200&h=130&fit=crop&auto=format',
   'Berlin':      'https://images.unsplash.com/photo-1560969184-10fe8719e047?w=200&h=130&fit=crop&auto=format',
   'London':      'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=200&h=130&fit=crop&auto=format',
-  'Paris':       'https://images.unsplash.com/photo-1499856871958-5b9357c8b3f1?w=200&h=130&fit=crop&auto=format',
   'Barcelona':   'https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=200&h=130&fit=crop&auto=format',
   'Madrid':      'https://images.unsplash.com/photo-1543785734-4b6e564642f8?w=200&h=130&fit=crop&auto=format',
   'Rome':        'https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=200&h=130&fit=crop&auto=format',
-  'Milan':       'https://images.unsplash.com/photo-1520890542014-2a7b29fb95e6?w=200&h=130&fit=crop&auto=format',
   'Istanbul':    'https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=200&h=130&fit=crop&auto=format',
   'Prague':      'https://images.unsplash.com/photo-1592906209472-a36b1f3782ef?w=200&h=130&fit=crop&auto=format',
-  'Budapest':    'https://images.unsplash.com/photo-1609136257232-5e70ba093c14?w=200&h=130&fit=crop&auto=format',
-  'Vienna':      'https://images.unsplash.com/photo-1516550893885-985c836c5628?w=200&h=130&fit=crop&auto=format',
-  'Brussels':    'https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=200&h=130&fit=crop&auto=format',
-  'Warsaw':      'https://images.unsplash.com/photo-1520350581-2cc79df32fb8?w=200&h=130&fit=crop&auto=format',
   'Stockholm':   'https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=200&h=130&fit=crop&auto=format',
   'Copenhagen':  'https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=200&h=130&fit=crop&auto=format',
-  'Lisbon':      'https://images.unsplash.com/photo-1597659840991-fef1ada48509?w=200&h=130&fit=crop&auto=format',
   'Athens':      'https://images.unsplash.com/photo-1555993539-1732b0258235?w=200&h=130&fit=crop&auto=format',
-  'Hamburg':     'https://images.unsplash.com/photo-1567529692333-de9fd6772897?w=200&h=130&fit=crop&auto=format',
   'Munich':      'https://images.unsplash.com/photo-1595867818082-083862f3d630?w=200&h=130&fit=crop&auto=format',
-  'Zurich':      'https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=200&h=130&fit=crop&auto=format',
-  'Dublin':      'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=200&h=130&fit=crop&auto=format',
-  'Oslo':        'https://images.unsplash.com/photo-1520769945061-0a448c463865?w=200&h=130&fit=crop&auto=format',
   'Tokyo':       'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=200&h=130&fit=crop&auto=format',
   'New York':    'https://images.unsplash.com/photo-1490644658840-3f2e3f8c5625?w=200&h=130&fit=crop&auto=format',
   'Miami':       'https://images.unsplash.com/photo-1533106497176-45ae19e68ba2?w=200&h=130&fit=crop&auto=format',
-  'Los Angeles': 'https://images.unsplash.com/photo-1580655653885-65763b2597d1?w=200&h=130&fit=crop&auto=format',
   'Chicago':     'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=200&h=130&fit=crop&auto=format',
   'Las Vegas':   'https://images.unsplash.com/photo-1605833556294-ea5c7a74f57d?w=200&h=130&fit=crop&auto=format',
-  'Sydney':      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200&h=130&fit=crop&auto=format',
   'Melbourne':   'https://images.unsplash.com/photo-1514395462725-fb4566210144?w=200&h=130&fit=crop&auto=format',
-  'São Paulo':   'https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?w=200&h=130&fit=crop&auto=format',
-  'Bucharest':   'https://images.unsplash.com/photo-1558642084-fd07fae5282e?w=200&h=130&fit=crop&auto=format',
-  'Riga':        'https://images.unsplash.com/photo-1519230819017-2710f8f50edb?w=200&h=130&fit=crop&auto=format',
-  'Ibiza':       'https://images.unsplash.com/photo-1504150558240-0b4fd8946624?w=200&h=130&fit=crop&auto=format',
-  'Manchester':  'https://images.unsplash.com/photo-1563295219-0ed2dc678876?w=200&h=130&fit=crop&auto=format',
-  'Detroit':     'https://images.unsplash.com/photo-1569974498991-d3c12a00c68c?w=200&h=130&fit=crop&auto=format',
   'Denver':      'https://images.unsplash.com/photo-1546156929-a4c0ac411f47?w=200&h=130&fit=crop&auto=format',
   'San Francisco':'https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=200&h=130&fit=crop&auto=format',
   'Montreal':    'https://images.unsplash.com/photo-1519178614-68673b201f36?w=200&h=130&fit=crop&auto=format',
   'Toronto':     'https://images.unsplash.com/photo-1517935706615-2717063c2225?w=200&h=130&fit=crop&auto=format',
-  'Glasgow':     'https://images.unsplash.com/photo-1580128660010-fd027e1e587a?w=200&h=130&fit=crop&auto=format',
-  'Rotterdam':   'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=200&h=130&fit=crop&auto=format',
-  'Eindhoven':   'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=200&h=130&fit=crop&auto=format',
-  'Antwerp':     'https://images.unsplash.com/photo-1552127075-f2dba42a35e4?w=200&h=130&fit=crop&auto=format',
-  'Antwerpen':   'https://images.unsplash.com/photo-1552127075-f2dba42a35e4?w=200&h=130&fit=crop&auto=format',
   'Dubai':       'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=200&h=130&fit=crop&auto=format',
   'Singapore':   'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=200&h=130&fit=crop&auto=format',
   'Bangkok':     'https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=200&h=130&fit=crop&auto=format',
   'Bali':        'https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=200&h=130&fit=crop&auto=format',
   'Seoul':       'https://images.unsplash.com/photo-1517154421773-0529f29ea451?w=200&h=130&fit=crop&auto=format',
-  'Buenos Aires':'https://images.unsplash.com/photo-1518638150340-f706e86654de?w=200&h=130&fit=crop&auto=format',
-  'Bogotá':      'https://images.unsplash.com/photo-1576204735006-a45f7b7c6d8e?w=200&h=130&fit=crop&auto=format',
-  'Bogota':      'https://images.unsplash.com/photo-1576204735006-a45f7b7c6d8e?w=200&h=130&fit=crop&auto=format',
   'Cape Town':   'https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=200&h=130&fit=crop&auto=format',
-  'Beirut':      'https://images.unsplash.com/photo-1523207911345-32501502db22?w=200&h=130&fit=crop&auto=format',
-  'Split':       'https://images.unsplash.com/photo-1555993539-1732b0258235?w=200&h=130&fit=crop&auto=format',
-  'Tulum':       'https://images.unsplash.com/photo-1503891617560-5b8c2e28cbf6?w=200&h=130&fit=crop&auto=format',
   'Cancún':      'https://images.unsplash.com/photo-1510097467424-192d713fd8b2?w=200&h=130&fit=crop&auto=format',
   'Cancun':      'https://images.unsplash.com/photo-1510097467424-192d713fd8b2?w=200&h=130&fit=crop&auto=format',
   'Washington':  'https://images.unsplash.com/photo-1501466044931-62695aada8e9?w=200&h=130&fit=crop&auto=format',
   'Seattle':     'https://images.unsplash.com/photo-1502175353174-a7a70e73b362?w=200&h=130&fit=crop&auto=format',
-  'Nashville':   'https://images.unsplash.com/photo-1587162146766-e06b1189b907?w=200&h=130&fit=crop&auto=format',
 };
 const CITY_IMG_FALLBACK='https://images.unsplash.com/photo-1755428642736-951036a304ea?w=200&h=130&fit=crop&auto=format';
 function cityImg(city){return CITY_IMG[city]||CITY_IMG_FALLBACK;}
@@ -2034,6 +1994,10 @@ function openDetail(id){
   lu.innerHTML=ev.djs.length
     ? ev.djs.map(dj=>`<div class="det-dj" role="button" tabindex="0" onclick='openDJ(${esc(JSON.stringify(dj))})'>${djAvatarHTML(dj,'det-dj-av')}<div class="det-dj-nm">${esc(dj)}</div></div>`).join('')
     : `<div style="color:var(--text-mute);font-size:13px;">Line-up TBA</div>`;
+  // Festivals: our line-up shows only the DJs we follow, so say so and link the official line-up
+  const site=isFest(ev)?festivalSite(ev):'';
+  const oldNote=document.getElementById('det-lineup-note'); if(oldNote) oldNote.remove();
+  if(isFest(ev)) lu.insertAdjacentHTML('afterend',`<div class="det-lineup-note" id="det-lineup-note">${ev.djs.length?`${ev.djs.length} artist${ev.djs.length===1?'':'s'} we follow`:'No artists we follow announced yet'}${site?` · <a href="${esc(site)}" target="_blank" rel="noopener">Full line-up ↗</a>`:''}</div>`);
   // Tags: type chip + up to 3 vibes only (genre is shown in the hero eyebrow)
   const chips=[isFest(ev)?'Festival':'Club night', ...(ev.vibes||[]).map(v=>v.charAt(0).toUpperCase()+v.slice(1))];
   document.getElementById('det-tags').innerHTML=chips.map((t,i)=>`<span class="tag${i===0?' tag-type':''}">${esc(t)}</span>`).join('');
@@ -2066,13 +2030,15 @@ function openDetail(id){
   saveBtn.textContent=isSaved?'♥':'♡';
   saveBtn.style.flex=hasTicket?'':'1';
   const detEl=document.getElementById('detail');
-  detEl.className='open'; detEl.style.zIndex=(++overlayZ);   // last-opened overlay on top
+  detEl.className='open'; detEl.style.zIndex=(++overlayZ); syncPanelDim();   // last-opened overlay on top
   document.body.style.overflow='hidden';
   // push a history entry so the browser Back / edge-swipe CLOSES the detail
   try{ history.pushState({smDetail:1},''); }catch(e){}
 }
+// Desktop: dim the page behind the right-hand panel while the event detail or a DJ profile is open
+function syncPanelDim(){ const open=document.getElementById('detail').className==='open'||document.getElementById('dj-detail').className==='open'; document.body.classList.toggle('panel-open',open); }
 function closeDetail(){
-  document.getElementById('detail').className='';
+  document.getElementById('detail').className=''; syncPanelDim();
   if(document.getElementById('dj-detail').className!=='open'){ document.body.style.overflow=''; overlayZ=210; }
   detailEv=null;
 }
@@ -2127,12 +2093,12 @@ function openDJ(name){
   if(!name) return;
   renderDJ(name);
   const djEl=document.getElementById('dj-detail');
-  djEl.className='open'; djEl.style.zIndex=(++overlayZ);   // last-opened overlay on top
+  djEl.className='open'; djEl.style.zIndex=(++overlayZ); syncPanelDim();   // last-opened overlay on top
   document.body.style.overflow='hidden';
   try{ history.pushState({smDJ:1},''); }catch(e){}
 }
 function closeDJ(){
-  document.getElementById('dj-detail').className='';
+  document.getElementById('dj-detail').className=''; syncPanelDim();
   if(document.getElementById('detail').className!=='open'){ document.body.style.overflow=''; overlayZ=210; }
   djDetailName=null;
 }
@@ -2713,6 +2679,11 @@ if(/[?&](onboard|demo)=1/.test(location.search)) setTimeout(()=>{ if(typeof ALL_
 // a11y: let keyboard users activate role="button" cards/rows/chips with Enter/Space
 // (Tab focuses them; the focus ring is the :focus-visible rule above).
 document.addEventListener('keydown', function(e){
+  // Esc closes the top overlay: sheet first, then DJ profile / event detail (through Back, which they push)
+  if(e.key==='Escape'){
+    if(document.getElementById('sm-mask').classList.contains('show')){ closeSheet(); return; }
+    if(document.getElementById('dj-detail').className==='open' || document.getElementById('detail').className==='open'){ history.back(); return; }
+  }
   if((e.key==='Enter' || e.key===' ') && e.target && e.target.getAttribute && e.target.getAttribute('role')==='button'){
     e.preventDefault();
     e.target.click();

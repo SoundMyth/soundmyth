@@ -496,6 +496,50 @@ button:focus{outline:none;}
   .ap-big-list{flex-direction:column;overflow:visible;margin:0;padding:0;}
   .ap-big-card{flex:none;width:100%;height:150px;}
 }
+
+/* ── DESKTOP: navigation lives in the header (links + search); no bottom bar ── */
+.hdr-search{display:none;}
+@media (min-width:900px){
+  #navwrap{display:none!important;}
+  #tab-search #global-search{display:none;}   /* the header search drives it on desktop */
+  #app{padding-bottom:40px;}
+  .hdr-search{display:flex;align-items:center;gap:10px;flex:1;max-width:440px;margin-left:24px;background:#14141a;border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:0 16px;height:42px;color:#8a8a96;}
+  .hdr-search:focus-within{border-color:rgba(199,242,60,.5);}
+  .hdr-search svg{width:16px;height:16px;flex-shrink:0;}
+  .hdr-search input{flex:1;min-width:0;background:transparent;border:0;outline:none;color:var(--text);font:500 15px var(--font);}
+  /* DJ Spotlight: text on the left, the photo framed on the right instead of a stretched strip */
+  .dj-spotlight{min-height:280px;}
+  .dj-spotlight img{position:absolute;right:0;top:0;width:44%;height:100%;object-position:center 22%;filter:none;}
+  .dj-spotlight-grad{background:linear-gradient(90deg,#15131a 52%,rgba(21,19,26,.55) 64%,rgba(21,19,26,0) 82%);}
+  .dj-spotlight-body{right:44%;padding:32px;}
+}
+.dj-spotlight img{object-position:center 25%;}
+
+/* ── HOME: city chips, Your DJs row, footer ── */
+.ap-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:14px 16px 0;}
+.ap-chip-btn{flex-shrink:0;background:#14141a;color:#c9c9d2;border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:8px 14px;font:600 13px var(--font);cursor:pointer;}
+.ap-chip-btn:hover{color:var(--text);border-color:rgba(255,255,255,.25);}
+.ap-chip-btn.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);}
+.ap-chip-btn.ghost{background:transparent;}
+.ap-djs{padding:8px 16px 4px;}
+.ap-djs-row{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding:4px 0 8px;}
+.ap-dj{flex:0 0 108px;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;color:var(--text);cursor:pointer;text-align:center;font-family:var(--font);}
+.ap-dj .ap-dj-av{width:96px;height:96px;border-radius:50%;font-size:22px;border:2px solid rgba(199,242,60,.35);}
+.ap-dj:hover .ap-dj-av{border-color:var(--accent);}
+.ap-dj-name{font-size:14px;font-weight:700;line-height:1.25;max-width:108px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.ap-dj-next{font-size:12px;color:#9a9aa6;max-width:108px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.ap-foot{margin:28px 16px 10px;padding:20px 4px 0;border-top:1px solid rgba(255,255,255,.08);color:var(--text-mute);font-size:13px;line-height:1.6;text-align:center;}
+.ap-foot p{max-width:720px;margin:0 auto 8px;}
+@media (min-width:900px){
+  .ap-chips{padding:16px 40px 0;flex-wrap:wrap;overflow:visible;}
+  .ap-djs{padding:14px 0 4px;}
+  /* one row only: as many DJs as fit the width; the rest stay behind "All DJs" */
+  .ap-djs-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));grid-template-rows:auto;grid-auto-rows:0;column-gap:18px;row-gap:0;overflow:hidden;padding:4px 0 0;margin-bottom:8px;}
+  .ap-dj{flex:none;}
+  .ap-dj .ap-dj-av{width:120px;height:120px;}
+  .ap-dj-name,.ap-dj-next{max-width:140px;}
+  .ap-foot{margin:36px 0 10px;}
+}
 </style>
 </head>
 <body>
@@ -511,6 +555,7 @@ button:focus{outline:none;}
   <div id="header">
     <img src="/logo-horizontal.svg" alt="BPM Radar - home" height="26" role="link" tabindex="0" onclick="goHomeTop()" onkeydown="if(event.key==='Enter')goHomeTop()" style="height:26px;width:auto;display:block;flex-shrink:0;cursor:pointer"/>
     <nav class="ap-topnav" aria-label="Sections"><button type="button" class="on" onclick="goHomeTop()">Plans</button><button type="button" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1]);setMode('fest')">Festivals</button><button type="button" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1]);setMode('dj')">DJs</button><button type="button" onclick="switchTab('account',document.querySelectorAll('.nav-btn')[2])">Saved</button></nav>
+    <label class="hdr-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input type="search" id="hdr-search" placeholder="Search events, DJs, clubs, cities" aria-label="Search" oninput="headerSearch(this.value)" onkeydown="if(event.key==='Enter')headerSearch(this.value)"/></label>
     <div style="margin-left:auto;display:flex;align-items:center;gap:9px;">
       <div style="display:flex;align-items:center;gap:6px;">
         <div class="live-dot"></div>
@@ -541,12 +586,13 @@ button:focus{outline:none;}
       </div>
     </div>
     <form class="ap-search" id="ap-search" autocomplete="off" onsubmit="event.preventDefault();runPlanSearch(true);">
-      <label class="ap-field"><span>Where</span><input id="ap-where" list="ap-cities" placeholder="Any city" oninput="runPlanSearch(false)"/></label>
+      <label class="ap-field"><span>Where</span><input id="ap-where" list="ap-cities" placeholder="Any city" oninput="runPlanSearch(false);renderCityChips()"/></label>
       <label class="ap-field"><span>When</span><select id="ap-when" onchange="runPlanSearch(false)"><option value="week">This week</option><option value="weekend">This weekend</option><option value="30">Next 30 days</option><option value="90">Next 3 months</option><option value="any">Any date</option></select></label>
       <label class="ap-field ap-field-what"><span>Styles or DJs</span><input id="ap-what" placeholder="Techno, HI-LO…" oninput="runPlanSearch(false)"/></label>
       <button type="submit" class="ap-go">Search</button>
       <datalist id="ap-cities"></datalist>
     </form>
+    <div class="ap-chips" id="ap-chips" aria-label="Popular cities"></div>
     <div class="ap-results-wrap">
       <section class="ap-results" aria-live="polite">
         <div class="ap-res-head"><h2 class="ap-h2" id="ap-res-title">Plans this week</h2><span class="ap-res-meta" id="ap-res-meta"></span></div>
@@ -559,56 +605,16 @@ button:focus{outline:none;}
       </aside>
     </div>
 
-    <!-- PRÓXIMOS TOP -->
-    <div class="home-sec">
-      <span class="home-sec-title">Upcoming highlights</span>
-      <button class="home-sec-link" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1])">See all →</button>
-    </div>
-    <div class="hscroll" id="home-featured"></div>
+    <!-- YOUR DJS, PLAYING SOON: the DJs you follow (else the Top 100) with their next date -->
+    <section class="ap-djs">
+      <div class="ap-res-head"><h2 class="ap-h2" id="ap-djs-title">Top DJs, playing soon</h2><button class="home-sec-link" type="button" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1]);setMode('dj')">All DJs →</button></div>
+      <div class="ap-djs-row" id="ap-djs-row"></div>
+    </section>
 
-    <!-- FESTIVALS -->
-    <div class="home-sec" style="padding-top:4px;">
-      <span class="home-sec-title">Festivals</span>
-      <button class="home-sec-link" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1])">See all →</button>
-    </div>
-    <div class="hscroll" id="home-festivals"></div>
-
-    <!-- CLUB NIGHTS -->
-    <div class="home-sec" style="padding-top:4px;">
-      <span class="home-sec-title">Club nights</span>
-      <button class="home-sec-link" onclick="resetPlan(document.querySelectorAll('.nav-btn')[1])">See all →</button>
-    </div>
-    <div class="hscroll" id="home-clubs"></div>
-
-    <!-- DJ SPOTLIGHT -->
-    <div class="home-sec" style="padding-top:4px;">
-      <span class="home-sec-title">DJ Spotlight</span>
-    </div>
-    <div class="dj-spotlight" id="dj-spotlight-card" role="button" tabindex="0"></div>
-
-    <!-- ABOUT -->
-    <div class="home-sec" style="padding-top:4px;">
-      <span class="home-sec-title">What is BPM Radar</span>
-    </div>
-    <div class="about-strip">
-      <p>BPM Radar aggregates electronic music events from around the world in one place. We connect EDM fans with the best nights, festivals and clubs — no more tracking each DJ separately or visiting dozens of websites.</p>
-      <div style="display:flex;gap:10px;margin-top:16px;">
-        <div style="flex:1;text-align:center;padding:14px 8px;background:var(--surface-2);border-radius:var(--r-md);">
-          <div style="font-size:19px;margin-bottom:6px;">🌍</div>
-          <div style="color:var(--text-dim);font-size:11px;font-weight:600;">Global</div>
-        </div>
-        <div style="flex:1;text-align:center;padding:14px 8px;background:var(--surface-2);border-radius:var(--r-md);">
-          <div style="font-size:19px;margin-bottom:6px;">🔄</div>
-          <div style="color:var(--text-dim);font-size:11px;font-weight:600;">Weekly</div>
-        </div>
-        <div style="flex:1;text-align:center;padding:14px 8px;background:var(--surface-2);border-radius:var(--r-md);">
-          <div style="font-size:19px;margin-bottom:6px;">🎛️</div>
-          <div style="color:var(--text-dim);font-size:11px;font-weight:600;">EDM only</div>
-        </div>
-      </div>
-    </div>
-
-    <p class="legal-note" style="margin:0 20px 18px;"><a href="/privacy" target="_blank" rel="noopener">Privacy</a> · <a href="/terms" target="_blank" rel="noopener">Terms</a></p>
+    <footer class="ap-foot">
+      <p>BPM Radar follows hundreds of electronic DJs and collects their club nights, tours and festivals from Songkick, Bandsintown, Resident Advisor and official sites, updated every week.</p>
+      <p class="legal-note"><a href="/privacy" target="_blank" rel="noopener">Privacy</a> · <a href="/terms" target="_blank" rel="noopener">Terms</a></p>
+    </footer>
     <div style="height:8px;"></div>
   </div>
 
@@ -1339,7 +1345,7 @@ function renderFeatured(){
       if(!seenCountries.has(ev.country)){ seenCountries.add(ev.country); top.push(ev); }
     }
     for(const ev of upcoming){ if(top.length>=8) break; if(!top.includes(ev)) top.push(ev); }
-    document.getElementById('home-featured').innerHTML=top.map(ev=>{
+    (document.getElementById('home-featured')||{}).innerHTML=top.map(ev=>{
       const isSaved=saved.includes(ev.id);
       return`<div class="ev-card-h" role="button" tabindex="0" onclick='openDetail(${JSON.stringify(ev.id)})'>
         <img src="${bestImg(ev)}" alt="" onerror="this.onerror=null;this.src='${COUNTRY_IMG_FALLBACK}'"/>
@@ -1718,18 +1724,23 @@ async function loadEvents(){
 }
 
 // Derive every list/count from EVENTS. Past events never enter UPCOMING or any count.
+let DJ_INDEX=new Map();
+function djEvents(name){ const x=DJ_INDEX.get(djKey(name)); return x?x.evs:[]; }
 function applyDerived(){
   EVENTS=finalizeEvents(EVENTS).sort(byDate);
   UPCOMING=EVENTS.filter(e=>e.date>=todayYMD());
   ALL_CITIES=[...new Set(UPCOMING.map(e=>e.city).filter(Boolean))].sort();
   ALL_DJS=[...new Set(UPCOMING.flatMap(e=>e.djs))].sort();
   ALL_COUNTRIES=[...new Set(UPCOMING.map(e=>e.country).filter(Boolean))].sort();
+  // DJ → upcoming events, built once: the DJ list and profiles read it instead of scanning every event per DJ
+  DJ_INDEX=new Map();
+  for(const e of UPCOMING) for(const d of e.djs){ const k=djKey(d); if(!k) continue; let x=DJ_INDEX.get(k); if(!x){ x={name:d,evs:[]}; DJ_INDEX.set(k,x); } if(x.evs[x.evs.length-1]!==e) x.evs.push(e); }
   artistsApplied=ARTISTS_OK;
 }
 
 
 // ── PLAN SEARCH (home, A+): where · when · styles or DJs → the plans, artists you follow first ──
-let apShowAll=false, apCitiesFilled=false;
+let apShowAll=false, apCitiesFilled=false, apCitiesFilled2=false;
 function apRange(v){
   const t=parseYMD(todayYMD()), add=n=>{ const d=new Date(t); d.setDate(d.getDate()+n); return ymdOf(d); };
   if(v==='week') return {from:todayYMD(), to:add(6), label:'this week'};
@@ -1780,12 +1791,55 @@ function runPlanSearch(submitted,showAll){
   const more=document.getElementById('ap-more'); more.hidden=apShowAll||list.length<=shown.length; more.textContent=`Show all ${list.length}`;
   if(submitted){ const sec=document.querySelector('.ap-results'); if(sec) sec.scrollIntoView({behavior:'smooth',block:'start'}); }
 }
+
+// ── HOME: popular-city chips, a sensible default city, and "Your DJs, playing soon" ──
+const TZ_CITY={'Europe/Madrid':'Madrid','Atlantic/Canary':'Tenerife','Europe/London':'London','Europe/Berlin':'Berlin','Europe/Paris':'Paris',
+  'Europe/Amsterdam':'Amsterdam','Europe/Brussels':'Brussels','Europe/Lisbon':'Lisbon','Europe/Rome':'Milan','Europe/Prague':'Prague',
+  'Europe/Vienna':'Vienna','Europe/Warsaw':'Warsaw','Europe/Zurich':'Zurich','Europe/Dublin':'Dublin','Europe/Stockholm':'Stockholm',
+  'America/New_York':'New York','America/Los_Angeles':'Los Angeles','America/Chicago':'Chicago','America/Mexico_City':'Mexico City',
+  'America/Sao_Paulo':'Sao Paulo','America/Argentina/Buenos_Aires':'Buenos Aires','America/Bogota':'Bogota','Australia/Sydney':'Sydney',
+  'Australia/Melbourne':'Melbourne','Asia/Tokyo':'Tokyo','Asia/Bangkok':'Bangkok','Asia/Singapore':'Singapore','Asia/Dubai':'Dubai'};
+function apCityCounts(){ const m=new Map(); for(const e of UPCOMING) if(e.city) m.set(e.city,(m.get(e.city)||0)+1); return m; }
+function apDefaultCity(counts){
+  if(prefs.cities&&prefs.cities[0]) return prefs.cities[0];
+  let tz=''; try{ tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''; }catch(e){}
+  const guess=TZ_CITY[tz]; if(!guess) return '';
+  for(const c of counts.keys()) if(djKey(c)===djKey(guess)) return c;
+  return '';
+}
+function apPickCity(c){ const w=document.getElementById('ap-where'); if(w){ w.value=c; runPlanSearch(false); renderCityChips(); } }
+function renderCityChips(counts){
+  const el=document.getElementById('ap-chips'); if(!el) return;
+  counts=counts||apCityCounts();
+  const want=['Madrid','Barcelona','Ibiza','Berlin','London','Amsterdam','Paris','New York'];
+  const have=want.map(w=>[...counts.keys()].find(c=>djKey(c)===djKey(w))).filter(Boolean);
+  const top=[...counts.entries()].sort((a,b)=>b[1]-a[1]).map(x=>x[0]).filter(c=>!have.includes(c));
+  const list=[...have,...top].slice(0,8);
+  const cur=djKey((document.getElementById('ap-where')||{}).value||'');
+  el.innerHTML=list.map(c=>`<button type="button" class="ap-chip-btn${djKey(c)===cur?' on':''}" onclick='apPickCity(${JSON.stringify(c)})'>${esc(c)}</button>`).join('')
+    +(cur?`<button type="button" class="ap-chip-btn ghost" onclick='apPickCity("")'>Anywhere</button>`:'');
+}
+function renderYourDJs(){
+  const row=document.getElementById('ap-djs-row'); if(!row) return;
+  const fav=(prefs.djs||[]).filter(Boolean);
+  let names=fav.length?fav:[...DJ_INDEX.values()].map(x=>x.name).filter(n=>isTop100(n));
+  const items=names.map(n=>{ const evs=djEvents(n); return evs.length?{name:(DJ_INDEX.get(djKey(n))||{name:n}).name, ev:evs[0], n:evs.length}:null; }).filter(Boolean);
+  items.sort((a,b)=>(!!djPhoto(b.name)-!!djPhoto(a.name))||(a.ev.date<b.ev.date?-1:a.ev.date>b.ev.date?1:0));
+  // DJs with a photo first (the row shows only what fits one line on desktop), then by date
+  const shown=items.slice(0,18).sort((a,b)=>(!!djPhoto(b.name)-!!djPhoto(a.name))||(a.ev.date<b.ev.date?-1:a.ev.date>b.ev.date?1:0));
+  document.getElementById('ap-djs-title').textContent=fav.length?'Your DJs, playing soon':'Top DJs, playing soon';
+  row.innerHTML=shown.length?shown.map(x=>`<button type="button" class="ap-dj" onclick='openDJ(${esc(JSON.stringify(x.name))})'>${djAvatarHTML(x.name,'ap-dj-av')}<span class="ap-dj-name">${esc(x.name)}</span><span class="ap-dj-next">${esc(dateShort(x.ev.date))} · ${esc(x.ev.city||x.ev.country||'')}</span></button>`).join('')
+    :`<div class="ap-empty">Follow DJs from their profile to see their next dates here.</div>`;
+}
 function renderPlanHome(){
   const c=document.getElementById('ap-count'); if(c) c.textContent=`${UPCOMING.length.toLocaleString('en')} events · ${ALL_COUNTRIES.length} countries`;
   const dl=document.getElementById('ap-cities');
   if(dl&&!apCitiesFilled&&ALL_CITIES.length){ dl.innerHTML=[...ALL_COUNTRIES,...ALL_CITIES].slice(0,600).map(n=>`<option value="${esc(n)}"></option>`).join(''); apCitiesFilled=true; }
-  const w=document.getElementById('ap-where'); if(w&&!w.value&&prefs.cities&&prefs.cities[0]) w.value=prefs.cities[0];
+  const counts=apCityCounts();
+  const w=document.getElementById('ap-where'); if(w&&!w.value&&!apCitiesFilled2){ w.value=apDefaultCity(counts); apCitiesFilled2=true; }
   runPlanSearch(false);
+  renderCityChips(counts);
+  renderYourDJs();
   const seen=new Set(), fests=UPCOMING.filter(e=>{ if(!isFest(e)) return false; const n=djKey(e.name); if(seen.has(n)) return false; seen.add(n); return true; });
   fests.sort((a,b)=>(b.djs||[]).length-(a.djs||[]).length);
   const big=fests.slice(0,4).sort((a,b)=>a.date<b.date?-1:1);
@@ -1973,12 +2027,12 @@ function renderCities(){
 function renderDJs(){
   const el=document.getElementById('dj-list'); if(!el) return;
   const q=(document.getElementById('dj-search')||{value:''}).value.toLowerCase();
-  const djs=q ? ALL_DJS.filter(d=>d.toLowerCase().includes(q))
-              : [...new Set(DJ_MAG_ORDER.map(n=>ALL_DJS.find(d=>djKey(d)===djKey(n))).filter(Boolean))];
+  const djs=q ? ALL_DJS.filter(d=>d.toLowerCase().includes(q)).slice(0,150)
+              : [...new Set(DJ_MAG_ORDER.map(n=>(DJ_INDEX.get(djKey(n))||{}).name).filter(Boolean))];
   const hint=!q?`<div style="color:var(--text-mute);font-size:12px;text-align:center;padding:12px 0;">DJ Mag ranking · type to search among ${ALL_DJS.length} DJs</div>`:'';
   el.innerHTML=djs.map(dj=>{
     const k=djKey(dj);
-    const evs=UPCOMING.filter(e=>e.djs.some(d=>djKey(d)===k));
+    const evs=djEvents(dj);
     const countries=[...new Set(evs.map(e=>e.country).filter(Boolean))];
     const tourFlags=countries.slice(0,4).map(c=>FLAGS[c]||'').join('');
     const extra=countries.length>4?` +${countries.length-4}`:' ';
@@ -2226,7 +2280,7 @@ let djDetailName=null, overlayZ=210;
 function renderDJ(name){
   djDetailName=name;
   const key=djKey(name);
-  const evs=UPCOMING.filter(e=>e.djs.some(d=>djKey(d)===key));
+  const evs=DJ_INDEX.size?(DJ_INDEX.get(key)||{evs:[]}).evs:UPCOMING.filter(e=>e.djs.some(d=>djKey(d)===key));
   const genre=artistGenre(name)||(evs[0]&&evs[0].genre!==FALLBACK_STYLE?evs[0].genre:'');
   const countries=[...new Set(evs.map(e=>e.country).filter(Boolean))];
   document.getElementById('djd-eyebrow').textContent=[djFlag(name),genre].filter(Boolean).join(' ');
@@ -2493,6 +2547,12 @@ function renderAccount(){
 }
 
 // ── NAV SEARCH (lupa → lens animation + open dedicated Search screen) ─────────
+function headerSearch(q){
+  const gs=document.getElementById('global-search'); if(!gs) return;
+  gs.value=q;
+  if(!document.getElementById('tab-search').classList.contains('active')) switchTab('search', null);
+  renderGlobalSearch();
+}
 function openSearchFromNav(){
   const s=document.getElementById('navsearch');
   if(s){ s.classList.add('zoom'); setTimeout(()=>s.classList.remove('zoom'),560); }

@@ -133,6 +133,14 @@ async function main() {
   mkdirSync(dirname(OUT), { recursive: true });
   writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');
 
+  // Festival sites: the app links a festival to its official line-up, because our line-up lists only
+  // the DJs we track (festivals_all.json is the curated festival list).
+  const fests = readJ('../data/festivals_all.json', [])
+    .filter(f => f.name && /^https?:\/\//.test(f.website || ''))
+    .map(f => ({ name: f.name, website: f.website }));
+  writeFileSync(resolve(dirname(OUT), 'festivals.json'), JSON.stringify(fests, null, 1) + '\n');
+  console.log(`festivals.json: ${fests.length} festivals with an official site`);
+
   console.log(`\nartists.json: ${Object.keys(sorted).length} DJs · ${withImgAll} with verified photo`);
   if (upcomingKeys.length) console.log(`  Upcoming-event DJs: ${upcomingKeys.length} · with photo: ${withImgUp} (${Math.round(100 * withImgUp / upcomingKeys.length)}%)`);
   console.log(`  Genres: ${JSON.stringify(genreCount)}`);

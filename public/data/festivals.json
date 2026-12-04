@@ -1,0 +1,958 @@
+[
+ {
+  "name": "Tomorrowland Belgium",
+  "website": "https://www.tomorrowland.com/en/festival/line-up"
+ },
+ {
+  "name": "Tomorrowland Winter",
+  "website": "https://winter.tomorrowland.com/en/line-up/"
+ },
+ {
+  "name": "Tomorrowland Brazil",
+  "website": "https://brasil.tomorrowland.com/es/"
+ },
+ {
+  "name": "EDC Las Vegas",
+  "website": "https://lasvegas.electricdaisycarnival.com/lineup/"
+ },
+ {
+  "name": "EDC Thailand",
+  "website": "https://thailand.electricdaisycarnival.com/en/lineup/"
+ },
+ {
+  "name": "EDC Mexico",
+  "website": "https://mexico.electricdaisycarnival.com/lineup/"
+ },
+ {
+  "name": "EDC Orlando",
+  "website": "https://orlando.electricdaisycarnival.com/lineup/"
+ },
+ {
+  "name": "EDC China",
+  "website": "https://china.electricdaisycarnival.com/lineup/"
+ },
+ {
+  "name": "EDC Korea",
+  "website": "https://korea.electricdaisycarnival.com/lineup/"
+ },
+ {
+  "name": "EDC Sea",
+  "website": "https://www.edsea.com/lineup/"
+ },
+ {
+  "name": "Untold",
+  "website": "https://untold.com/"
+ },
+ {
+  "name": "Untold",
+  "website": "https://untold.ae/"
+ },
+ {
+  "name": "Ultra Music Festival",
+  "website": "https://ultramusicfestival.com/lineup/"
+ },
+ {
+  "name": "Ultra Europe",
+  "website": "https://ultraeurope.com/lineup/"
+ },
+ {
+  "name": "Ultra Peru",
+  "website": "https://ultraperu.com/"
+ },
+ {
+  "name": "Ultra Buenos Aires",
+  "website": "https://ultrabuenosaires.com/?&_ga=2.124222154.1392036654.1731969523-1342762475.1715959055#_gl=1*17iwssi*_gcl_au*NjYxOTQxNzEuMTczMTk2OTUyMw.."
+ },
+ {
+  "name": "Ultra Australia",
+  "website": "https://ultraaustralia.com/lineup/"
+ },
+ {
+  "name": "Ultra South Africa",
+  "website": "https://ultrasouthafrica.com/?&_ga=2.266744526.1392036654.1731969523-1342762475.1715959055#_gl=1*1cydl0a*_gcl_au*NjYxOTQxNzEuMTczMTk2OTUyMw.."
+ },
+ {
+  "name": "Ultra South Africa",
+  "website": "https://ultrasouthafrica.com/?&_ga=2.266744526.1392036654.1731969523-1342762475.1715959055#_gl=1*1cydl0a*_gcl_au*NjYxOTQxNzEuMTczMTk2OTUyMw.."
+ },
+ {
+  "name": "Ultra Japan",
+  "website": "https://ultrajapan.com/previous-lineups"
+ },
+ {
+  "name": "Ultra Beach Australia",
+  "website": "https://ultraaustralia.com/lineup/ultra-beach-gold-coast-lineup/"
+ },
+ {
+  "name": "Resistance Medellin",
+  "website": "https://medellin.resistancemusic.com/es/lineup/"
+ },
+ {
+  "name": "Resistance Chile",
+  "website": "https://ultrachile.com/previous-lineups/"
+ },
+ {
+  "name": "Road To Ultra",
+  "website": "https://bolivia.roadtoultra.com/previous-lineups/"
+ },
+ {
+  "name": "Road To Ultra",
+  "website": "https://paraguay.roadtoultra.com/previous-lineups/"
+ },
+ {
+  "name": "Ultra Chile",
+  "website": "https://ultrachile.com/?&_ga=2.224378459.1392036654.1731969523-1342762475.1715959055#_gl=1*pqen2f*_gcl_au*NjYxOTQxNzEuMTczMTk2OTUyMw.."
+ },
+ {
+  "name": "Ultra Hong Kong",
+  "website": "https://ultrahongkong.com/"
+ },
+ {
+  "name": "Ultra Korea",
+  "website": "https://ultrakorea.com/lineup/"
+ },
+ {
+  "name": "Ultra Taiwan",
+  "website": "https://ultrataiwan.com/lineup/"
+ },
+ {
+  "name": "Ultra Beach Bali",
+  "website": "https://ultrabali.com/lineup/"
+ },
+ {
+  "name": "Resistance Bali",
+  "website": "https://resistancemusic.com/bali/?&_ga=2.199195119.1392036654.1731969523-1342762475.1715959055#_gl=1*r6eewu*_gcl_au*NjYxOTQxNzEuMTczMTk2OTUyMw.."
+ },
+ {
+  "name": "Resistance Hvar",
+  "website": "https://ultraeurope.com/lineup/resistance-hvar/?&_ga=2.199195119.1392036654.1731969523-1342762475.1715959055#_gl=1*r6eewu*_gcl_au*NjYxOTQxNzEuMTczMTk2OTUyMw.."
+ },
+ {
+  "name": "Creamfields UK",
+  "website": "https://creamfields.com/lineup/"
+ },
+ {
+  "name": "Creamfields Hong Kong",
+  "website": "https://www.livenation.hk/show/1520095/creamfields-hong-kong-2025/hong%20kong/2025-03-08/en"
+ },
+ {
+  "name": "Creamfields Argentina",
+  "website": "https://www.creamfields.ar/lineup"
+ },
+ {
+  "name": "Creamfields Chile",
+  "website": "https://www.creamfields.cl/?fbclid=PAZXh0bgNhZW0CMTEAAaY_wiXxjcitfc6HR0GzPPbAaln93W4nepDWnJpOvDSapufUvd0JvzHwOH4_aem_hojomTuqzAX4lj_2pU8sIw"
+ },
+ {
+  "name": "Glastonbury Festival",
+  "website": "https://glastonburyfestivals.co.uk/line-up/line-up-2025/"
+ },
+ {
+  "name": "Kappa FuturFestival",
+  "website": "https://www.kappafuturfestival.it/program"
+ },
+ {
+  "name": "EXIT Festival",
+  "website": "https://www.exitfest.org/es/cartel"
+ },
+ {
+  "name": "World Club Dome",
+  "website": "https://www.worldclubdome.com/lineup"
+ },
+ {
+  "name": "Coachella",
+  "website": "https://www.coachella.com/past-festivals"
+ },
+ {
+  "name": "Sunburn",
+  "website": "https://sunburn.in/"
+ },
+ {
+  "name": "AMF (Amsterdam Music Fest)",
+  "website": "https://amf-festival.com/line-up/"
+ },
+ {
+  "name": "Parookaville",
+  "website": "https://www.parookaville.com/"
+ },
+ {
+  "name": "Defqon.1",
+  "website": "https://www.q-dance.com/l/defqon1-2024"
+ },
+ {
+  "name": "Parklife Festival",
+  "website": "https://parklife.uk.com/"
+ },
+ {
+  "name": "Time Warp",
+  "website": "https://www.time-warp.de/germany/mannheim/"
+ },
+ {
+  "name": "Time Warp",
+  "website": "https://www.time-warp.de/brasil/"
+ },
+ {
+  "name": "Time Warp",
+  "website": "https://www.time-warp.de/spain/"
+ },
+ {
+  "name": "Time Warp",
+  "website": "https://www.time-warp.de/usa/"
+ },
+ {
+  "name": "Sónar",
+  "website": "https://sonar.es/en/programme/line-up"
+ },
+ {
+  "name": "Sónar",
+  "website": "https://sonarlisboa.pt/en/programme/line-up"
+ },
+ {
+  "name": "Sziget Festival",
+  "website": "https://szigetfestival.com/en/programs"
+ },
+ {
+  "name": "Awakenings",
+  "website": "https://www.awakenings.com/en/events/2024/07/awakenings-summer-festival-2024/279278/"
+ },
+ {
+  "name": "Primavera Sound",
+  "website": "https://www.primaverasound.com/es/barcelona/lineup"
+ },
+ {
+  "name": "Balaton Sound",
+  "website": "https://balatonsound.hu/"
+ },
+ {
+  "name": "Monegros Desert Festival",
+  "website": "https://monegrosfestival.com/es/artists"
+ },
+ {
+  "name": "Neversea Festival",
+  "website": "https://neversea.com/artists"
+ },
+ {
+  "name": "Boom Town",
+  "website": "https://www.boomtownfair.co.uk/"
+ },
+ {
+  "name": "Dekmantel",
+  "website": "https://www.dekmantelfestival.com/program"
+ },
+ {
+  "name": "Melt Festival",
+  "website": "https://www.meltfestival.de/en/lineup"
+ },
+ {
+  "name": "Lollapalooza",
+  "website": "https://www.lollapalooza.com/lineup"
+ },
+ {
+  "name": "CRSSD Fest",
+  "website": "https://www.crssdfest.com/"
+ },
+ {
+  "name": "Mysteryland",
+  "website": "https://www.mysteryland.nl/"
+ },
+ {
+  "name": "DGTL",
+  "website": "https://dgtl.nl/amsterdam/"
+ },
+ {
+  "name": "Movement Music Festival",
+  "website": "https://movementfestival.com/pages/lineup"
+ },
+ {
+  "name": "Electric Love",
+  "website": "https://www.electriclove.at/en/line-up/"
+ },
+ {
+  "name": "Neopop",
+  "website": "https://neopopfestival.com/pt/"
+ },
+ {
+  "name": "Sonus Festival",
+  "website": "https://www.sonuscroatia.com/lineup/"
+ },
+ {
+  "name": "808 Festival",
+  "website": "https://808festival.net/line-up/"
+ },
+ {
+  "name": "S2O Festival",
+  "website": "https://www.s2ofestival.com/lineup"
+ },
+ {
+  "name": "S2O Festival",
+  "website": "https://www.s2otaiwan.com/%E5%89%AF%E6%9C%AC-%E6%BC%94%E5%87%BA%E9%99%A3%E5%AE%B9"
+ },
+ {
+  "name": "S2O Festival",
+  "website": "https://s2ohongkong.com/line-up/"
+ },
+ {
+  "name": "Veld Music Festival",
+  "website": "https://veldmusicfestival.com/"
+ },
+ {
+  "name": "Bonnaroo Music And Arts Festival",
+  "website": "https://www.bonnaroo.com/lineup"
+ },
+ {
+  "name": "Hideout Festival",
+  "website": "https://hideoutfestival.com/lineup/"
+ },
+ {
+  "name": "World DJ Festival",
+  "website": "https://wdjfest.com/68"
+ },
+ {
+  "name": "Terminal V",
+  "website": "https://terminalv.co.uk/festival/lineup/"
+ },
+ {
+  "name": "Terminal V",
+  "website": "https://terminalvcroatia.com/line-up/"
+ },
+ {
+  "name": "Arc Festival",
+  "website": "https://arcmusicfestival.com/lineup/"
+ },
+ {
+  "name": "Loveland",
+  "website": "https://loveland.nl/burst/lineup/"
+ },
+ {
+  "name": "Snowbombing",
+  "website": "https://snowbombing.com/theevent/lineup-and-venues/"
+ },
+ {
+  "name": "Dimensions Festival",
+  "website": "https://dimensionsfestival.com/lineup/"
+ },
+ {
+  "name": "Panorama Festival",
+  "website": "https://www.panorama-festival.it/en/line-up/"
+ },
+ {
+  "name": "Les Plages Électroniques",
+  "website": "https://www.plages-electroniques.com/lineup-2025/"
+ },
+ {
+  "name": "NEON Countdown",
+  "website": "https://neoncountdown.asia/"
+ },
+ {
+  "name": "Airbeat One Festival",
+  "website": "https://airbeat-one.de/line-up/"
+ },
+ {
+  "name": "Ravolution Music Festival",
+  "website": "https://www.ravolution.asia/ravolution?fbclid=PAZXh0bgNhZW0CMTEAAaYOohl5QBxvgZVcGvCbuX6qddrMduZ73S-8gtNOaOZiSEOXhqxiHSBtKKg_aem_hu_Hl_ZHMTpfT-94ki2ZSw"
+ },
+ {
+  "name": "Nameless Festival",
+  "website": "https://namelessfestival.it/?fbclid=PAZXh0bgNhZW0CMTEAAaZaEuUaU9gT3SjkrF-tdR25YdlvaHkLGTbTzNgdXMkh1dSl446VqDtu6ew_aem_nHZ8HvF_wYoqm5NSNwbNrw"
+ },
+ {
+  "name": "AVA Festival",
+  "website": "https://avafestival.com/ava-2025-first-line-up-announcement/"
+ },
+ {
+  "name": "Nibirii",
+  "website": "https://nibirii.com/"
+ },
+ {
+  "name": "Lost Village",
+  "website": "https://lostvillagefestival.com/music/"
+ },
+ {
+  "name": "Siam Songkran",
+  "website": "https://siamsongkran.info/#lineup"
+ },
+ {
+  "name": "Sea Star Festival",
+  "website": "https://www.seastarfestival.com/en/lineup"
+ },
+ {
+  "name": "SAGA Festival",
+  "website": "https://es.ra.co/events/1650803"
+ },
+ {
+  "name": "Blacklist Festival",
+  "website": "https://blacklist-festival.com/lineup/"
+ },
+ {
+  "name": "Djakarta Warehouse Project",
+  "website": "https://dwpfest.com/"
+ },
+ {
+  "name": "A State Of Trance",
+  "website": "https://festival.astateoftrance.com/line-up/"
+ },
+ {
+  "name": "Hard Summer",
+  "website": "https://www.hardsummer.com/lineup/#"
+ },
+ {
+  "name": "MDLBeast",
+  "website": "https://mdlbeast.com/events/balad-beast-2025/lineup/artists"
+ },
+ {
+  "name": "Outlook Origins",
+  "website": "https://www.outlookorigins.com/"
+ },
+ {
+  "name": "Electric Castle",
+  "website": "https://electriccastle.ro/"
+ },
+ {
+  "name": "Beonix Festival",
+  "website": "https://beonix.art/lineup"
+ },
+ {
+  "name": "Sunset By Neon",
+  "website": "https://www.ticketmelon.com/sunsetbyneon/sbn2025/"
+ },
+ {
+  "name": "Together Festival",
+  "website": "https://togetherfestival.net/line-up/"
+ },
+ {
+  "name": "Groove Cruise",
+  "website": "https://www.groovecruise.com/lineup2025"
+ },
+ {
+  "name": "Beats for Love",
+  "website": "https://www.b4l.cz/en/lineup/"
+ },
+ {
+  "name": "Open Air Fly",
+  "website": "https://www.flyflyfly.co.uk/open-air"
+ },
+ {
+  "name": "Houghton Festival",
+  "website": "https://www.houghtonfestival.co.uk/stages/"
+ },
+ {
+  "name": "Glitch Festival",
+  "website": "https://www.glitchfestival.com/lineup/?utm_medium=social&utm_source=linktree&utm_campaign=2025+lineup"
+ },
+ {
+  "name": "VH1 Supersonic",
+  "website": "https://www.jambase.com/festival/vh1-supersonic-2024"
+ },
+ {
+  "name": "Beyond The Valley",
+  "website": "https://www.beyondthevalley.com.au/"
+ },
+ {
+  "name": "Love International",
+  "website": "https://www.loveinternationalfestival.com/"
+ },
+ {
+  "name": "Medusa Festival",
+  "website": "https://www.medusasunbeach.com/line-up"
+ },
+ {
+  "name": "Baum Festival",
+  "website": "https://www.baumfestival.com/"
+ },
+ {
+  "name": "Defected Croatia",
+  "website": "https://croatia.defected.com/programme"
+ },
+ {
+  "name": "Defected Malta",
+  "website": "https://malta.defected.com/programme"
+ },
+ {
+  "name": "Oasis",
+  "website": "https://www.oasis.ma/lineup"
+ },
+ {
+  "name": "Shambhala",
+  "website": "https://www.shambhalamusicfestival.com/lineup"
+ },
+ {
+  "name": "Electric Forest",
+  "website": "https://electricforestfestival.com/"
+ },
+ {
+  "name": "Nocturnal Wonderland",
+  "website": "https://www.nocturnalwonderland.com/lineup/"
+ },
+ {
+  "name": "Beyond Wonderland",
+  "website": "https://socal.beyondwonderland.com/lineup/"
+ },
+ {
+  "name": "Beyond Wonderland",
+  "website": "https://chicago.beyondwonderland.com/lineup/"
+ },
+ {
+  "name": "Beyond Wonderland",
+  "website": "https://pnw.beyondwonderland.com/lineup/"
+ },
+ {
+  "name": "Dreamstate US",
+  "website": "https://socal.dreamstateusa.com/lineup/"
+ },
+ {
+  "name": "Dreamstate",
+  "website": "https://events.ticketbooth.com.au/tickets/dreamstate-syd25?fbclid=PAZXh0bgNhZW0CMTEAAaZO6CjFCME483xSQ9NFaEXLwtmnMRJE-mC5SoAM3XMyWkZrFUFcLgHKnSs_aem_gsVnRVijWjAHJ0fNHCpR6g"
+ },
+ {
+  "name": "Dreamstate",
+  "website": "https://events.ticketbooth.com.au/tickets/dreamstate-melb25?fbclid=PAZXh0bgNhZW0CMTEAAabZN5-HXcH4DtLF9EfNlw9SgqC0WsvcYiOjvUoc6WNSBFMg30c90YY3z-8_aem_ulcYi82tQi5Y_RNFn9wauA"
+ },
+ {
+  "name": "Sunwaves",
+  "website": "https://sunwaves-fest.ro/romania/"
+ },
+ {
+  "name": "Sunwaves",
+  "website": "https://sunwaves-fest.ro/romania/"
+ },
+ {
+  "name": "BPM Festival",
+  "website": "https://thebpmfestival.com/"
+ },
+ {
+  "name": "Decibel Outdoor Festival",
+  "website": "https://www.b2s.nl/en/events/decibel/decibel-outdoor-2025/"
+ },
+ {
+  "name": "ADE (Amsterdam Dance Event)",
+  "website": "https://www.amsterdam-dance-event.nl/"
+ },
+ {
+  "name": "We Are FSTVL",
+  "website": "https://www.wearefstvl.com/"
+ },
+ {
+  "name": "Rampage",
+  "website": "https://www.rampageopenair.eu/line-up"
+ },
+ {
+  "name": "Forbidden Kingdom",
+  "website": "https://www.forbiddenkingdomfestival.com/lineup/?_gl=1*1hn5cxk*_gcl_au*MjQ5NjkyMTgwLjE3MzQ1NDc0NjA."
+ },
+ {
+  "name": "Dreambeach",
+  "website": "https://www.dreambeach.es/cartel/"
+ },
+ {
+  "name": "Lost Lands",
+  "website": "https://www.lostlandsfestival.com/lineup/"
+ },
+ {
+  "name": "Envision Festival",
+  "website": "https://www.envisionfestival.com/"
+ },
+ {
+  "name": "Igloofest",
+  "website": "https://igloofest.ca/fr/artistes?_gl=1*g3lhm4*_up*MQ..*_ga*MTM0MjIxNjQ3Mi4xNzM0NTUwODY1*_ga_H0PLLFKG60*MTczNDU1MDg2NS4xLjAuMTczNDU1MDg2NS4wLjAuMA.."
+ },
+ {
+  "name": "Transmission Festival",
+  "website": "https://transmissionfestival.com/"
+ },
+ {
+  "name": "Ozora",
+  "website": "https://2025.ozorafestival.eu/music-and-dance/ozora-stage/"
+ },
+ {
+  "name": "Dour Festival",
+  "website": "https://www.dourfestival.eu/line-up-2025-all/"
+ },
+ {
+  "name": "Caprices Festival",
+  "website": "https://capricesfestival.com/"
+ },
+ {
+  "name": "Field Day",
+  "website": "https://www.fielddayfestivals.com/lineup"
+ },
+ {
+  "name": "Dream Village",
+  "website": "https://dreamvillage.nl/tickets/"
+ },
+ {
+  "name": "Ostend Beach",
+  "website": "https://www.ostendbeach.be/?fbclid=PAZXh0bgNhZW0CMTEAAaZ43KRLN6-JW-KjcxBVRW8i-tUQTT09RIXGKHwdz_4-9KnkpgR5l9lzreg_aem_OggBvgdskD-f4o0VBR7kQg"
+ },
+ {
+  "name": "WiSH Outdoor",
+  "website": "https://www.wishoutdoor.com/nl/line-up/lijst"
+ },
+ {
+  "name": "Anjunadeep Explorations",
+  "website": "https://anjunadeep.com/eu/artists"
+ },
+ {
+  "name": "909 Festival",
+  "website": "https://909.nl/lineup/"
+ },
+ {
+  "name": "Decadence Arizona",
+  "website": "https://decadencearizona.com/"
+ },
+ {
+  "name": "Hospitality On The Beach",
+  "website": "https://www.hospitalityonthebeach.com/"
+ },
+ {
+  "name": "Electric Island",
+  "website": "https://www.electricisland.to/?fbclid=PAZXh0bgNhZW0CMTEAAabL74Ru-OmKFQWU6XOn-L3XHfdYWfolDbFb6EyYnDq26G229T1A4kPJZeA_aem_2K_APfeeuBWqhmAPBX9LlA"
+ },
+ {
+  "name": "Elements Music & Arts",
+  "website": "https://www.elementsfest.us/artists/"
+ },
+ {
+  "name": "Hide & Seek Festival",
+  "website": "https://www.hideandseekfestival.co.uk/"
+ },
+ {
+  "name": "Day Zero",
+  "website": "https://register.dayzerofestival.com/?fbclid=PAZXh0bgNhZW0CMTEAAaarBar_c7h4AEIQyAlT0geRp30-FogyY-vcxz-UwXtYODdcWoThPV4SQcw_aem_QMlaHmbeaEu4zU-RNYwzEw"
+ },
+ {
+  "name": "Lightning in a Bottle",
+  "website": "https://www.libfestival.org/lineup"
+ },
+ {
+  "name": "Dreamfields Festival",
+  "website": "https://www.dreamfields.nl/line-up/"
+ },
+ {
+  "name": "Mutek",
+  "website": "https://montreal.mutek.org/"
+ },
+ {
+  "name": "Vernikpt Festival",
+  "website": "https://www.verknipt.org/germany-oberhausen-2025/"
+ },
+ {
+  "name": "Vernikpt Belgium",
+  "website": "https://www.verknipt.org/belgium/"
+ },
+ {
+  "name": "Vernikpt Germany",
+  "website": "https://www.verknipt.org/augsburg/"
+ },
+ {
+  "name": "Vernikpt Switzerland",
+  "website": "https://www.verknipt.org/switzerland/"
+ },
+ {
+  "name": "Vernikpt Hungary",
+  "website": "https://www.verknipt.org/hungary/"
+ },
+ {
+  "name": "Vernikpt Australia",
+  "website": "https://www.verknipt.org/australia-sydney/"
+ },
+ {
+  "name": "Vernikpt Australia",
+  "website": "https://www.verknipt.org/australia-melbourne/"
+ },
+ {
+  "name": "Vernikpt Croatia",
+  "website": "https://verkniptcroatia.org/"
+ },
+ {
+  "name": "Dance Valley",
+  "website": "https://www.dancevalley.com/"
+ },
+ {
+  "name": "Bass Coast",
+  "website": "https://basscoast.ca/pages/past-lineups"
+ },
+ {
+  "name": "Delta Festival",
+  "website": "https://www.delta-festival.com/"
+ },
+ {
+  "name": "Insane Festival",
+  "website": "https://insanefestival.com/accueil/#dica_divi_carouselitem_4"
+ },
+ {
+  "name": "FCKNYE Festival",
+  "website": "https://www.fcknyefestival.com/lineup"
+ },
+ {
+  "name": "Madame Loyal Festival",
+  "website": "https://dice.fm/partner/sasu-episode/event/oe3qm5-madame-loyal-paris-xxl-14-15-mars-2025-14th-mar-paris-nord-villepinte-villepinte-tickets?dice_id=4551688&dice_channel=web&dice_tags=organic&dice_campaign=SASU+EPISODE+&dice_feature=mio_marketing&_branch_match_id=1306001859892740643&utm_source=web&utm_campaign=SASU+EPISODE&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1a80S01NMTaztEwzT7GvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQATYu60OwAAAA%3D%3D"
+ },
+ {
+  "name": "Brunch Electronik Festival",
+  "website": "https://brunchelectronikfestival.com/?l=es"
+ },
+ {
+  "name": "Brunch Electronik Madrid",
+  "website": "https://madrid.brunchelectronik.com/line-up"
+ },
+ {
+  "name": "Brunch Electronik France",
+  "website": "https://france.brunchelectronik.com/en/line-up"
+ },
+ {
+  "name": "Brunch Electronik Malaga",
+  "website": "https://malaga.brunchelectronik.com/line-up"
+ },
+ {
+  "name": "Brunch Electronik Lisbon",
+  "website": "https://lisboa.brunchelectronik.com/en/line-up"
+ },
+ {
+  "name": "Brunch Electronik Ibiza",
+  "website": "https://ibiza.brunchelectronik.com/line-up"
+ },
+ {
+  "name": "Voodoo Village",
+  "website": "https://www.voodoovillage.be/full-lineup"
+ },
+ {
+  "name": "SMX Festival",
+  "website": "https://www.sxmfestival.com/line-up"
+ },
+ {
+  "name": "Lovefest",
+  "website": "https://en.lovefest.rs/"
+ },
+ {
+  "name": "Echelon Festival",
+  "website": "https://www.echelon-festival.de/line-up/"
+ },
+ {
+  "name": "Electric Mountain",
+  "website": "https://www.soelden.com/en/events-leisure-tips/events/electric-mountain-festival/line-up"
+ },
+ {
+  "name": "Kingsland Festival",
+  "website": "https://www.kingslandfestival.nl/?fbclid=PAZXh0bgNhZW0CMTEAAaailMjpkfP1-JnxGtkL4fQWkMKgHnWWm3PlVWOA4rVcjiWvYnW9J_wu4MU_aem_IfexJLNdMI9zZVPksHxF9g"
+ },
+ {
+  "name": "Mayday",
+  "website": "https://www.mayday.de/lineup"
+ },
+ {
+  "name": "Mint Festival",
+  "website": "https://www.mintfestival.co.uk/line-up"
+ },
+ {
+  "name": "Music On",
+  "website": "https://www.musiconfestival.nl/lineup/"
+ },
+ {
+  "name": "Sunice Festival",
+  "website": "https://www.sunicefestival.ch/winter/lineup"
+ },
+ {
+  "name": "Sunice Festival",
+  "website": "https://www.sunicefestival.ch/summer/lineup"
+ },
+ {
+  "name": "Forbidden Forest",
+  "website": "https://www.forbidden-forest.co.uk/line-up/"
+ },
+ {
+  "name": "Intents Festival",
+  "website": "https://www.intentsfestival.nl/linktree/?fbclid=PAZXh0bgNhZW0CMTEAAaYf3EK8B-xxv9zfs1Ne4aefeQDosu0wyGfH72Sgy29XVOJRwcW_SdrFcP8_aem_f60g3nJXhXmYGt2WhhA_rg#"
+ },
+ {
+  "name": "Triip Festival",
+  "website": "https://www.enjoythetriip.com/lineup"
+ },
+ {
+  "name": "Unum Festival",
+  "website": "https://unumfestival.com/program/"
+ },
+ {
+  "name": "Ikarus Festival",
+  "website": "https://www.ikarus-festival.de/line-up/"
+ },
+ {
+  "name": "Extrema Outdoor",
+  "website": "https://www.extrema.be/en/line-up/overview"
+ },
+ {
+  "name": "Marvellous Island",
+  "website": "https://marvellous-island.fr/"
+ },
+ {
+  "name": "The Crave Festival",
+  "website": "https://thecrave.nl/#lineup"
+ },
+ {
+  "name": "Luminosity Beach Festival",
+  "website": "https://luminosity-events.nl/cevent/luminosity-beach-festival-2025/"
+ },
+ {
+  "name": "Day & Night Festival",
+  "website": "https://dayandnightfestival.com/line-up/"
+ },
+ {
+  "name": "Sea You Festival",
+  "website": "https://www.seayou-festival.de/line-up/index_ger.html"
+ },
+ {
+  "name": "Junction",
+  "website": "https://www.junction2.london/?fbclid=PAZXh0bgNhZW0CMTEAAaYjEG-il5X9KK91TIUzu6NhzFynsYrLzpyPbNVKhHCVZ0NIUS1p-XG_lB8_aem_u1ExqgsgzNlKToKjIBvY3A"
+ },
+ {
+  "name": "Weekend Festival",
+  "website": "https://www.wknd.fi/en/program/"
+ },
+ {
+  "name": "Electrisize Festival",
+  "website": "https://electrisize.de/line-up/"
+ },
+ {
+  "name": "Greenfields Open Air Festival",
+  "website": "https://www.greenfields-openair.de/line-up/"
+ },
+ {
+  "name": "Zurich Open Air",
+  "website": "https://zurichopenair.ch/en/mainstage/#:~:text=International%20artists%20such%20as%20Sam,the%20night%20away%20with%20us."
+ },
+ {
+  "name": "Tanzinsel",
+  "website": "https://tanzinsel.de/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Breakaway Festival",
+  "website": "https://www.breakawayfestival.com/"
+ },
+ {
+  "name": "Don't let Daddy Know",
+  "website": "https://dldk.com/events/dont-let-daddy-know-spain-3/#2"
+ },
+ {
+  "name": "Don't let Daddy Know",
+  "website": "https://dldk.com/events/dont-let-daddy-know-poland-2/#2"
+ },
+ {
+  "name": "Don't let Daddy Know",
+  "website": "https://dldk.com/events/dldk-amsterdam-2025/"
+ },
+ {
+  "name": "Don't let Daddy Know",
+  "website": "https://dldk.com/events/dont-let-daddy-know-romania-2/"
+ },
+ {
+  "name": "Don't let Daddy Know",
+  "website": "https://dldk.com/events/dont-let-daddy-know-chile-2025/"
+ },
+ {
+  "name": "Don't let Daddy Know",
+  "website": "https://dldk.com/events/dont-let-daddy-know-mexico-2025/"
+ },
+ {
+  "name": "A Summer Story",
+  "website": "https://asummerstory.com/artistas/?utm_source=google&utm_medium=sc&utm_campaign=250716_mad&utm_content=716151595918&utm_term=festival%20musica%20en%20madrid_b&gad_source=1&gclid=cjwkcaiazpy8bhboeiwabnm9ozr8gka0fbi-el8db3q7bjprm9uwq5p-sp8awraobjqlp9yggq-iqrocipeqavd_bwe"
+ },
+ {
+  "name": "Global Dance Festival",
+  "website": "https://globaldancefestival.com/?fbclid=PAZXh0bgNhZW0CMTEAAaZTT4yKWJ1KzdTqjjRhGDw8v-Ps28TOUsxj4jnxo-eOvavVIQBReqndBMY_aem_MEA925dfrY2WAR88RA8s9Q"
+ },
+ {
+  "name": "Contact Festival",
+  "website": "https://www.contact-festival.com/?fbclid=PAZXh0bgNhZW0CMTEAAaZ2eTjgNLL2gNbgXRFbZz4v62teq_N8Hb1W3rphLoCcWK3ROQ35j_D1oVI_aem_GJ5zJfNWrEVrhG21Oyk43g"
+ },
+ {
+  "name": "Boo Seattle",
+  "website": "https://seattle.boo-halloween.com/lineup/"
+ },
+ {
+  "name": "Day Trip Festival",
+  "website": "https://www.daytripfest.com/lineup/"
+ },
+ {
+  "name": "Elements Festival",
+  "website": "https://www.elementsfest.us/artists/"
+ },
+ {
+  "name": "Free Your Mind Festival",
+  "website": "https://freeyourmindfestival.nl/artists/"
+ },
+ {
+  "name": "Shambhala Music Festival",
+  "website": "https://www.shambhalamusicfestival.com/lineup"
+ },
+ {
+  "name": "Family Piknik",
+  "website": "https://www.familypiknikfestival.com/programmation"
+ },
+ {
+  "name": "Nature One",
+  "website": "https://www.nature-one.de/en/2024/lineup/headfloors"
+ },
+ {
+  "name": "Austria Goes",
+  "website": "https://www.austriagoeszrce.at/line-up"
+ },
+ {
+  "name": "Adriatic Sound Festival",
+  "website": "https://adriaticsoundfestival.com/line-up/"
+ },
+ {
+  "name": "Jackies",
+  "website": "https://jackiesmusic.com/artists/"
+ },
+ {
+  "name": "EDC Colombia",
+  "website": "https://edccolombia.com"
+ },
+ {
+  "name": "Tomorrowland Thailand",
+  "website": "https://thailand.tomorrowland.com/"
+ }
+]

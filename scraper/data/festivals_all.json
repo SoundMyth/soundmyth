@@ -2356,5 +2356,14 @@
     "date_raw": "2026-12-09",
     "style": "Multi-genre",
     "discovered": "2026-12-02"
+  },
+  {
+    "ranking": 275,
+    "name": "Tomorrowland Thailand",
+    "city": "Pattaya",
+    "country": "Thailand",
+    "website": "https://thailand.tomorrowland.com/",
+    "date_raw": "December 11-13, 2026",
+    "style": "Big Room"
   }
 ]

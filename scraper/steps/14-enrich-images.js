@@ -252,6 +252,16 @@ export async function sourceOfficialSite(name, siteUrl) {
   return img ? { img, artistName: name } : null;
 }
 
+// ── Photo health ──────────────────────────────────────────────────────────────
+export const PHOTO_CHECKS_PER_RUN = 300;
+/** True only when the host says the file is gone (404/410). Network trouble is not proof: false. */
+export async function photoIsGone(url) {
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA, Range: 'bytes=0-0' }, signal: AbortSignal.timeout(8000), redirect: 'follow' });
+    return res.status === 404 || res.status === 410;
+  } catch { return false; }
+}
+
 // ── Photo freshness ───────────────────────────────────────────────────────
 // RA keeps the upload time in the image URL (?dateUpdated=<ms>). Half of the RA photos date
 // from 2022 or earlier, so a stale RA photo is replaced by Deezer's artist picture when Deezer
@@ -298,7 +308,9 @@ export async function resolveDJ(name, { raUrl = '', skUrl = '', skEventImg = '',
   // on a music article; Deezer is an exact name match among many namesakes (most-fans
   // heuristic); TheAudioDB is the weakest (free key, sparse electronic metadata) and goes last.
   let raWebsite = '';
-  const raHit = await attempt('ra', async () => { const r = await sourceRA(name, raUrl); if (r && r.website) raWebsite = r.website; return r; });
+  let raHit = await attempt('ra', async () => { const r = await sourceRA(name, raUrl); if (r && r.website) raWebsite = r.website; return r; });
+  // RA's API sometimes still lists a photo it has deleted (the URL 404s): then RA has no photo for us
+  if (raHit && await photoIsGone(raHit.img)) raHit = null;
   if (raHit && isStalePhoto(raHit.img)) {
     const fresh = await attempt('deezer', async () => { const d = await sourceDeezer(name); return deezerQualifies(d) ? d : null; });
     return fresh || raHit;
@@ -492,6 +504,21 @@ async function main() {
   const t0 = Date.now();
   let looked = 0, hits = 0, errors = 0, skipped = 0, refreshed = 0;
   const bySource = {};
+
+  // Photo health: a cached URL can die (RA renames a profile photo when the artist changes it, other
+  // hosts delete files). Check the least recently verified ones each run; a 404/410 drops the entry
+  // so the loop below resolves that DJ again. A dead override is only reported: a person set it.
+  const healthToday = new Date().toISOString().slice(0, 10);
+  const toCheck = Object.entries(cache).filter(([k, c]) => c && c.img && !(k in overrides))
+    .sort((a, b) => String(a[1].verified || '').localeCompare(String(b[1].verified || ''))).slice(0, PHOTO_CHECKS_PER_RUN);
+  let dead = 0;
+  for (const [k, c] of toCheck) {
+    if (Date.now() - t0 > budgetMs / 4) break;
+    if (await photoIsGone(c.img)) { delete cache[k]; dead++; } else c.verified = healthToday;
+  }
+  for (const [k, url] of Object.entries(overrides)) if (url && await photoIsGone(url)) console.log(`  ⚠ override photo for ${k} is gone: ${url}`);
+  console.log(`── Photo health: ${toCheck.length} checked, ${dead} dead (re-resolved below) ──`);
+
   console.log(`── Pass 2: DJ photos (${queue.length} distinct names, ${Object.keys(cache).length} cached) ──`);
   for (const name of queue) {
     const k = djKey(name);

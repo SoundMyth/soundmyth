@@ -140,9 +140,10 @@
  },
  "909schneider": {
   "name": "909 Schneider",
-  "img": "https://static.ra.co/images/profiles/square/909schneider.jpg?dateUpdated=1774605597000",
-  "source": "ra",
-  "checked": "2026-12-02"
+  "img": "https://dortmunddancedivision.com/assets/ddd_Logo_3d-Text_black_300dpi.png",
+  "source": "website",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "96back": {
   "name": "96 Back",
@@ -267,10 +268,10 @@
  },
  "acidheaven": {
   "name": "acidheaven",
-  "img": "https://static.ra.co/images/profiles/acidheaven.jpg?dateUpdated=1649087678000",
-  "source": "ra",
-  "checked": "2026-11-16",
-  "freshChecked": "2026-12-02"
+  "img": "https://cdn-images.dzcdn.net/images/artist//1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "acidhero": {
   "name": "Acid Hero",
@@ -543,9 +544,10 @@
  },
  "agustingiri": {
   "name": "Agustin Giri",
-  "img": "https://static.ra.co/images/profiles/square/agustingiri.jpg?dateUpdated=1774605082000",
-  "source": "ra",
-  "checked": "2026-10-18"
+  "img": "https://images.sk-static.com/images/media/profile_images/artists/10255677/huge_avatar",
+  "source": "songkick",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "agy3na": {
   "name": "AGY3NA",
@@ -678,10 +680,10 @@
  },
  "akari": {
   "name": "AKARI",
-  "img": "https://static.ra.co/images/profiles/akari.jpg?dateUpdated=1491045409240",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "freshChecked": "2026-12-04"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "akeylah": {
   "name": "AKEYLAH",
@@ -1271,10 +1273,10 @@
  },
  "amrtum": {
   "name": "AMRTUM",
-  "img": "https://static.ra.co/images/profiles/square/AMRTUM.jpg?dateUpdated=1659349165000",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "freshChecked": "2026-12-04"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "amulador": {
   "name": "Amulador",
@@ -1769,10 +1771,10 @@
  },
  "antoniozuza": {
   "name": "Antonio Zuza",
-  "img": "https://static.ra.co/images/profiles/square/antoniozuza.jpg?dateUpdated=1732184736000",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "freshChecked": "2026-12-04"
+  "img": "https://cdn-images.dzcdn.net/images/artist//1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "antonym": {
   "name": "Antonym",
@@ -5067,10 +5069,10 @@
  },
  "cyclops": {
   "name": "Cyclops",
-  "img": "https://static.ra.co/images/profiles/cyclops.jpg?dateUpdated=1378156787000",
-  "source": "ra",
-  "checked": "2026-11-22",
-  "freshChecked": "2026-11-29"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "cyvira": {
   "name": "cyvira",
@@ -5288,11 +5290,10 @@
  },
  "dante": {
   "name": "Danté",
-  "img": "https://static.ra.co/images/profiles/dante.jpg?dateUpdated=1486302622500",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "matched": "Dante",
-  "freshChecked": "2026-12-04"
+  "img": "https://cdn-images.dzcdn.net/images/artist/b7bbf663052b00f72571917fbd43f0d0/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "dantiez": {
   "name": "Dantiez",
@@ -5590,10 +5591,10 @@
  },
  "deamagna": {
   "name": "DEA MAGNA",
-  "img": "https://static.ra.co/images/profiles/deamagna.jpg?dateUpdated=1703075613000",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "freshChecked": "2026-12-04"
+  "img": "https://cdn-images.dzcdn.net/images/artist/fc1b58404f9044d78c0a16516124b5e8/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "deano": {
   "name": "Deano",
@@ -6040,10 +6041,10 @@
  },
  "din": {
   "name": "DIØN",
-  "img": "https://static.ra.co/images/profiles/din.jpg?dateUpdated=1660668924000",
+  "img": "https://static.ra.co/images/profiles/square/dion.jpg?dateUpdated=1774369772397",
   "source": "ra",
-  "checked": "2026-11-16",
-  "freshChecked": "2026-12-02"
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "dina": {
   "name": "DINA",
@@ -6515,11 +6516,10 @@
  },
  "djpepo": {
   "name": "DJ Pepo",
-  "img": "https://static.ra.co/images/profiles/djpepo.jpg?dateUpdated=1702288724000",
-  "source": "ra",
-  "checked": "2026-10-18",
-  "matched": "Dj Pepo",
-  "freshChecked": "2026-11-15"
+  "img": "https://images.sk-static.com/images/media/profile_images/artists/167689/huge_avatar",
+  "source": "songkick",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "djpete": {
   "name": "DJ Pete",
@@ -6877,10 +6877,10 @@
  },
  "dora": {
   "name": "DORA",
-  "img": "https://static.ra.co/images/profiles/dora.jpg?dateUpdated=1575988026000",
-  "source": "ra",
+  "img": "https://cdn-images.dzcdn.net/images/artist/776e409246c5b3b39eb636337fbe951e/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
   "checked": "2026-12-04",
-  "freshChecked": "2026-12-04"
+  "verified": "2026-12-04"
  },
  "dorianpaic": {
   "name": "Dorian Paic",
@@ -7494,9 +7494,10 @@
  },
  "ellam": {
   "name": "Ellam",
-  "img": "https://static.ra.co/images/profiles/square/ellam.jpg?dateUpdated=1780651582000",
-  "source": "ra",
-  "checked": "2026-12-02"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "ellenallien": {
   "name": "Ellen Allien",
@@ -7975,9 +7976,10 @@
  },
  "faisal": {
   "name": "Faisal",
-  "img": "https://static.ra.co/images/profiles/faisal.jpg?dateUpdated=1321393409000",
-  "source": "ra",
-  "checked": "2026-11-16"
+  "img": "https://cdn-images.dzcdn.net/images/artist/3eda9ab5879c033eeb1434f44cf4e7a1/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "faislebeau": {
   "name": "Fais Le Beau",
@@ -8251,7 +8253,7 @@
  },
  "fisher": {
   "name": "FISHER",
-  "img": "https://www.theaudiodb.com/images/media/artist/thumb/fisher-6191256ae5f21.jpg",
+  "img": "https://cdn-images.dzcdn.net/images/artist/86e22d6af3b1dbef69c9134a701a1e28/1000x1000-000000-80-0-0.jpg",
   "source": "override",
   "checked": "2026-12-04"
  },
@@ -10472,10 +10474,10 @@
  },
  "jamesruskin": {
   "name": "James Ruskin",
-  "img": "https://static.ra.co/images/profiles/square/jamesruskin.jpg?dateUpdated=1429566319740",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "freshChecked": "2026-12-04"
+  "img": "https://cdn-images.dzcdn.net/images/artist/4fa1d77f066cbf5a120a68981a2d5ccb/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "jameszabiela": {
   "name": "James Zabiela",
@@ -11204,10 +11206,10 @@
  },
  "joshdlm": {
   "name": "Josh.DLM",
-  "img": "https://static.ra.co/images/profiles/square/joshdlm.jpg?dateUpdated=1684947102000",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "freshChecked": "2026-12-04"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "joshheywood": {
   "name": "Josh Heywood",
@@ -11285,9 +11287,10 @@
  },
  "jubei": {
   "name": "Jubei",
-  "img": "https://static.ra.co/images/profiles/square/jubei.jpg?dateUpdated=1744821353000",
-  "source": "ra",
-  "checked": "2026-12-02"
+  "img": "https://cdn-images.dzcdn.net/images/artist/a288da2ef4467586aabc5f02e2bf40cc/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "judelenihan": {
   "name": "Jude Lenihan",
@@ -11501,9 +11504,10 @@
  },
  "kaitlynaureliasmith": {
   "name": "Kaitlyn Aurelia Smith",
-  "img": "https://static.ra.co/images/profiles/square/kaitlynaureliasmith.jpg?dateUpdated=1791296338000",
-  "source": "ra",
-  "checked": "2026-10-18"
+  "img": "https://cdn-images.dzcdn.net/images/artist/8fcfc341a01b4266e8e09e3438acb9eb/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "kaka": {
   "name": "KAKA",
@@ -12603,10 +12607,10 @@
  },
  "lauravandam": {
   "name": "Laura Van Dam",
-  "img": "https://static.ra.co/images/profiles/square/lauravandam.jpg?dateUpdated=1791539975000",
-  "source": "ra",
-  "checked": "2026-10-18",
-  "matched": "Laura van Dam"
+  "img": "https://images.sk-static.com/images/media/profile_images/artists/10158858/huge_avatar",
+  "source": "songkick",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "lauravanhal": {
   "name": "Laura van Hal",
@@ -13572,10 +13576,10 @@
  },
  "madrey": {
   "name": "Mad Rey",
-  "img": "https://static.ra.co/images/profiles/madrey.jpg?dateUpdated=1417104204393",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "freshChecked": "2026-12-04"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "madsoncarpenter": {
   "name": "Madson Carpenter",
@@ -14954,9 +14958,10 @@
  },
  "mikeservito": {
   "name": "Mike Servito",
-  "img": "https://static.ra.co/images/profiles/square/mikeservito.jpg?dateUpdated=1782128248000",
-  "source": "ra",
-  "checked": "2026-11-16"
+  "img": "https://cdn-images.dzcdn.net/images/artist/b4490bfd35a87bee26f4f3d36b7ff229/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "mikewilliams": {
   "name": "Mike Williams",
@@ -15000,10 +15005,10 @@
  },
  "miloziro": {
   "name": "Milo Ziro",
-  "img": "https://static.ra.co/images/profiles/MiloZiro.jpg?dateUpdated=1658857870000",
-  "source": "ra",
-  "checked": "2026-12-02",
-  "freshChecked": "2026-12-04"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "miluhska": {
   "name": "Miluhska",
@@ -16096,9 +16101,10 @@
  },
  "noname": {
   "name": "NoName",
-  "img": "https://static.ra.co/images/profiles/noname.jpg?dateUpdated=1492179388630",
-  "source": "ra",
-  "checked": "2026-11-16"
+  "img": "https://cdn-images.dzcdn.net/images/artist/b597b9be662b3fbaa7f09927fa8fe152/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "nonogigsta": {
   "name": "Nono Gigsta",
@@ -16422,9 +16428,10 @@
  },
  "oliverheldens": {
   "name": "Oliver Heldens",
-  "img": "https://static.ra.co/images/profiles/square/oliverheldens.jpg?dateUpdated=1776969840000",
-  "source": "ra",
-  "checked": "2026-10-18"
+  "img": "https://images.sk-static.com/images/media/profile_images/artists/7776184/huge_avatar",
+  "source": "songkick",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "oliverr": {
   "name": "Oliver.r",
@@ -19113,9 +19120,10 @@
  },
  "silvabumpa": {
   "name": "Silva Bumpa",
-  "img": "https://static.ra.co/images/profiles/square/silvabumpa.jpg?dateUpdated=1791380333000",
-  "source": "ra",
-  "checked": "2026-10-18"
+  "img": "https://images.sk-static.com/images/media/profile_images/artists/10284998/huge_avatar",
+  "source": "songkick",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "silverlining": {
   "name": "Silverlining",
@@ -19461,11 +19469,10 @@
  },
  "sosa": {
   "name": "SOSA",
-  "img": "https://static.ra.co/images/profiles/sosa.jpg?dateUpdated=1578330669000",
-  "source": "ra",
-  "checked": "2026-10-18",
-  "matched": "Sosa",
-  "freshChecked": "2026-11-15"
+  "img": "https://cdn-images.dzcdn.net/images/artist/4be5d4e56c0ba29f6e5bbde391014eff/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "sosoklein": {
   "name": "Soso Klein",
@@ -20921,10 +20928,10 @@
  },
  "truncate": {
   "name": "Truncate",
-  "img": "https://static.ra.co/images/profiles/square/truncate.jpg?dateUpdated=1559779200000",
-  "source": "ra",
-  "checked": "2026-10-18",
-  "freshChecked": "2026-11-15"
+  "img": "https://images.sk-static.com/images/media/profile_images/artists/6062529/huge_avatar",
+  "source": "songkick",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "truthxlies": {
   "name": "Truth x Lies",
@@ -21469,9 +21476,10 @@
  },
  "vorick": {
   "name": "Vorick",
-  "img": "https://static.ra.co/images/profiles/square/vorick.jpg?dateUpdated=1740651656000",
-  "source": "ra",
-  "checked": "2026-12-02"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "vorteks": {
   "name": "Vortek's",
@@ -21496,9 +21504,10 @@
  },
  "vtoronto": {
   "name": "V (Toronto)",
-  "img": "https://static.ra.co/images/profiles/vtoronto.jpg?dateUpdated=1768230296000",
-  "source": "ra",
-  "checked": "2026-12-02"
+  "img": null,
+  "source": "none",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "vtss": {
   "name": "VTSS",
@@ -21508,9 +21517,10 @@
  },
  "vuur": {
   "name": "Vuur",
-  "img": "https://static.ra.co/images/profiles/square/vuur.jpg?dateUpdated=1641915466000",
-  "source": "ra",
-  "checked": "2026-11-16"
+  "img": "https://cdn-images.dzcdn.net/images/artist/4fae0c216e101fe78bc324f94c8c1d2c/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "vynes": {
   "name": "Vynes",
@@ -22012,10 +22022,10 @@
  },
  "zero": {
   "name": "Zero",
-  "img": "https://static.ra.co/images/profiles/zero.jpg?dateUpdated=1584548686000",
-  "source": "ra",
-  "checked": "2026-11-22",
-  "freshChecked": "2026-11-29"
+  "img": "https://cdn-images.dzcdn.net/images/artist/59e7ede6939cf1c817a2804c7a40d6b0/1000x1000-000000-80-0-0.jpg",
+  "source": "deezer",
+  "checked": "2026-12-04",
+  "verified": "2026-12-04"
  },
  "zeuz": {
   "name": "ZEUZ",

@@ -131,13 +131,13 @@ jobs:
       - name: Scrape RA events by DJ (our curated list)
         id: ra_by_dj
         continue-on-error: true
-        timeout-minutes: 35
+        timeout-minutes: 45
         # One RA request per DJ in artists_all.json: finds a known DJ playing a club we do not track.
         # Same source_id (ra_<id>) as step 08, so an event found by both is one row. Time-budgeted.
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-          RA_DJ_TIME_BUDGET_MIN: 25
+          RA_DJ_TIME_BUDGET_MIN: 35
         run: node steps/08b-scrape-ra-by-dj.js
 
       - name: Deduplicate events

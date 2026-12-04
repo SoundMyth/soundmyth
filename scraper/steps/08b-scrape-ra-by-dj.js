@@ -14,15 +14,15 @@
  *   --dry            never write, even with keys
  *   --limit=N        first N DJs only (by ranking)
  *   --djs="A,B"      only these DJ names
- * Env: RA_DJ_TIME_BUDGET_MIN (default 25).
+ * Env: RA_DJ_TIME_BUDGET_MIN (default 35). Slugs found by search are cached in data/ra_slugs.json.
  *
  * Usage: node steps/08b-scrape-ra-by-dj.js [--dry] [--limit=50] [--djs="Adam Beyer,Dasha Rush"]
  */
 
-import { readFileSync } from 'fs';
+import { readFileSync, writeFileSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, resolve } from 'path';
-import { cleanEvent, canonCity, canonCountry, localDate, todayISO } from '../lib/normalize.js';
+import { cleanEvent, canonCity, canonCountry, cityFromAddress, localDate, todayISO } from '../lib/normalize.js';
 import { loadEnv, makeClient } from '../lib/db.js';
 import { raPost } from '../lib/ra.js';
 import { djKey } from '../lib/genres.js';
@@ -50,7 +50,7 @@ query ArtistEvents($s: String!, $n: Int!) {
     events(limit: $n, type: LATEST) {
       id title startTime
       artists { name }
-      venue { name area { name country { name } } }
+      venue { name address area { name country { name } } }
       flyerFront contentUrl
     }
   }
@@ -86,7 +86,7 @@ export function toEventRow(e, today = todayISO()) {
   return {
     name: e.title || venue,
     venue,
-    city: canonCity(area) || '',
+    city: canonCity(area) || cityFromAddress(e.venue?.address, e.venue?.area?.country?.name) || '',
     country: canonCountry(e.venue?.area?.country?.name || '') || e.venue?.area?.country?.name || '',
     date,
     djs: (e.artists || []).map(a => a.name).filter(Boolean),
@@ -105,13 +105,30 @@ export function toEventRow(e, today = todayISO()) {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const arg = name => (process.argv.find(a => a.startsWith(`--${name}=`)) || '').split('=').slice(1).join('=');
 
-async function fetchArtist(slug, limit) {
-  const res = await raPost(ARTIST_QUERY, { s: slug, n: limit }, { timeoutMs: 15000, headers: RA_BY_DJ_HEADERS });
+async function gql(query, variables) {
+  const res = await raPost(query, variables, { timeoutMs: 15000, headers: RA_BY_DJ_HEADERS });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const j = await res.json();
   if (j.errors && !j.data) throw new Error(j.errors[0]?.message || 'RA error');
-  return j.data?.artist || null;
+  return j.data;
 }
+async function fetchArtist(slug, limit) {
+  return (await gql(ARTIST_QUERY, { s: slug, n: limit }))?.artist || null;
+}
+
+const SEARCH_QUERY = 'query S($t: String!) { search(searchTerm: $t, indices: [ARTIST], limit: 5) { value contentUrl } }';
+/** RA slug of the search hit whose name is exactly ours ("HI-LO" → "hi-lo"), or '' when none matches. */
+export function slugFromSearch(ourName, hits) {
+  const k = nameKey(ourName);
+  const hit = (hits || []).find(h => nameKey(h.value) === k && /^\/dj\/[^/]+$/.test(h.contentUrl || ''));
+  return hit ? hit.contentUrl.slice(4) : '';
+}
+
+// Slugs found by search are kept in data/ra_slugs.json (cache): { djKey: { slug, checked } }, slug '' = not on RA.
+// A miss is searched again after SLUG_RETRY_DAYS, so a DJ who joins RA is picked up.
+const SLUGS_PATH = resolve(__dirname, '../data/ra_slugs.json');
+const SLUG_RETRY_DAYS = 30;
+const daysSince = iso => (Date.now() - Date.parse(iso || 0)) / 86400000;
 
 async function main() {
   const readJ = p => JSON.parse(readFileSync(resolve(__dirname, p), 'utf8'));
@@ -124,21 +141,33 @@ async function main() {
   const SB_URL = process.env.SUPABASE_URL, SB_KEY = process.env.SUPABASE_SERVICE_KEY;
   const dry = process.argv.includes('--dry') || !SB_URL || !SB_KEY;
   const sb = dry ? null : makeClient(SB_URL, SB_KEY);
-  const budgetMs = Number(process.env.RA_DJ_TIME_BUDGET_MIN || 25) * 60000;
+  const budgetMs = Number(process.env.RA_DJ_TIME_BUDGET_MIN || 35) * 60000;
   const t0 = Date.now();
   const today = todayISO();
 
   console.log(`BPM Radar – RA events by DJ · ${artists.length} DJs · ${dry ? 'DRY RUN (no writes)' : 'writing to Supabase'}`);
 
   const seen = new Map();      // source_id -> row (one RA event can list several of our DJs)
-  const stats = { looked: 0, noRA: 0, wrongArtist: 0, noEvents: 0, withEvents: 0, errors: 0 };
+  const stats = { looked: 0, noRA: 0, wrongArtist: 0, noEvents: 0, withEvents: 0, errors: 0, searched: 0 };
   let consecutiveErrors = 0;
+  let slugs = {}, slugsChanged = false;
+  try { slugs = JSON.parse(readFileSync(SLUGS_PATH, 'utf8')); } catch { slugs = {}; }
+  const saveSlugs = () => { if (slugsChanged) writeFileSync(SLUGS_PATH, JSON.stringify(Object.fromEntries(Object.entries(slugs).sort()), null, 1) + '\n'); };
 
   for (const a of artists) {
     if (Date.now() - t0 > budgetMs) { console.log('Time budget reached; remaining DJs wait for the next run.'); break; }
     stats.looked++;
     try {
-      const ra = await fetchArtist(raSlug(a), MAX_EVENTS_PER_DJ);
+      const k = nameKey(a.name), cached = slugs[k];
+      let slug = cached?.slug || raSlug(a);
+      let ra = (cached && cached.slug === '' && daysSince(cached.checked) < SLUG_RETRY_DAYS) ? null : await fetchArtist(slug, MAX_EVENTS_PER_DJ);
+      // The guessed slug is not the artist ("hilo" for HI-LO): ask RA's search once, remember the answer
+      if ((!ra || !isSameArtist(a.name, ra)) && !(cached && daysSince(cached.checked) < SLUG_RETRY_DAYS)) {
+        await sleep(DELAY);
+        const found = slugFromSearch(a.name, (await gql(SEARCH_QUERY, { t: a.name }))?.search);
+        slugs[k] = { slug: found, checked: today }; slugsChanged = true; stats.searched++;
+        if (found && found !== slug) { await sleep(DELAY); slug = found; ra = await fetchArtist(slug, MAX_EVENTS_PER_DJ); }
+      }
       consecutiveErrors = 0;
       if (!ra) { stats.noRA++; if (process.argv.includes('--verbose')) console.log(`  not on RA: ${a.name} (slug ${raSlug(a)})`); }
       else if (!isSameArtist(a.name, ra)) { stats.wrongArtist++; if (process.argv.includes('--verbose')) console.log(`  other artist: ${a.name} -> ${ra.name}`); }
@@ -155,9 +184,10 @@ async function main() {
     await sleep(DELAY);
   }
 
+  saveSlugs();
   const rows = [...seen.values()];
   rows.forEach(cleanEvent);   // canonical city, drop garbage venue
-  console.log(`\nDJs looked up ${stats.looked} · with upcoming events ${stats.withEvents} · none ${stats.noEvents} · not on RA ${stats.noRA} · other artist ${stats.wrongArtist} · errors ${stats.errors}`);
+  console.log(`\nDJs looked up ${stats.looked} · with upcoming events ${stats.withEvents} · none ${stats.noEvents} · not on RA ${stats.noRA} · other artist ${stats.wrongArtist} · errors ${stats.errors} · searched ${stats.searched}`);
   console.log(`Distinct upcoming RA events: ${rows.length}`);
 
   if (dry) {

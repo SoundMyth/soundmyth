@@ -44,3 +44,12 @@ test('toEventRow drops past events, events without id, and events without a venu
   assert.equal(toEventRow(ev({ id: '' }), '2026-12-02'), null);
   assert.equal(toEventRow(ev({ venue: null }), '2026-12-02'), null);
 });
+
+import { slugFromSearch } from '../steps/08b-scrape-ra-by-dj.js';
+test('slugFromSearch takes the exact-name artist hit ("HI-LO" → hi-lo), never a lookalike', () => {
+  const hits = [{ value: 'HI-LO', contentUrl: '/dj/hi-lo' }, { value: 'Loki-Hi', contentUrl: '/dj/loki-hi' }];
+  assert.equal(slugFromSearch('HI-LO', hits), 'hi-lo');
+  assert.equal(slugFromSearch('Hilo Kid', hits), '');
+  assert.equal(slugFromSearch('HI-LO', [{ value: 'HI-LO', contentUrl: '/promoters/1' }]), '');
+  assert.equal(slugFromSearch('X', null), '');
+});

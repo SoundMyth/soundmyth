@@ -173,6 +173,28 @@ export function cleanEvent(e) {
 export function djNorm(s) {
   return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
 }
+
+/**
+ * Two club events at the same venue on consecutive days are the SAME event only when two sources
+ * disagree on the date (an 23:00 start that one feed files under the next day). One source listing
+ * two nights is two events, and so are two nights that merely share a resident ("EXTENDED - HI-LO /
+ * Gerardo Niva" on Sunday and "EXTENDED - DJ Heartstring / Gerardo Niva" on Saturday at Mondo).
+ * Same event = different sources AND (half the smaller line-up in common, or the same title).
+ */
+export function sameClubEventAcrossDays(a, b) {
+  if (!a || !b || (a.source || '') === (b.source || '')) return false;
+  const la = new Set((a.djs || []).map(djNorm).filter(Boolean));
+  const lb = new Set((b.djs || []).map(djNorm).filter(Boolean));
+  const small = Math.min(la.size, lb.size);
+  if (small) {
+    let common = 0;
+    for (const d of la) if (lb.has(d)) common++;
+    if (common / small >= 0.5) return true;
+  }
+  const title = s => djNorm(s).replace(/\b20\d{2}\b/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const ta = title(a.name), tb = title(b.name);
+  return ta.length >= 6 && ta === tb;
+}
 /** From {display:count}, prefer Title-case (not ALL-CAPS), then diacritics, then frequency. */
 export function pickCanon(variants) {
   let best = null, bestScore = -Infinity;

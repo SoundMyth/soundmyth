@@ -132,3 +132,22 @@ test('cityFromAddress reads the city after a postcode, else the last plain part'
   assert.equal(cityFromAddress('Gremi Fusters 44', 'Spain'), '');
   assert.equal(cityFromAddress('', 'Spain'), '');
 });
+
+// Consecutive-day club events: one source's two nights stay apart; a cross-source date drift merges
+import { sameClubEventAcrossDays } from '../lib/normalize.js';
+test('two nights at Mondo that share a resident are two events (same source)', () => {
+  const sat = { name: 'EXTENDED - DJ Heartstring / Gerardo Niva / SAIDAH', source: 'ra', djs: ['DJ Heartstring', 'Gerardo Niva', 'SAIDAH'] };
+  const sun = { name: 'EXTENDED - HI-LO / Gerardo Niva / S3PPA', source: 'ra', djs: ['HI-LO', 'Gerardo Niva', 'S3PPA'] };
+  assert.equal(sameClubEventAcrossDays(sat, sun), false);
+});
+test('different sources: low line-up overlap and different titles stay apart', () => {
+  const a = { name: 'EXTENDED - HI-LO / Gerardo Niva / S3PPA', source: 'ra', djs: ['HI-LO', 'Gerardo Niva', 'S3PPA'] };
+  const b = { name: 'DJ Heartstring @ Mondo', source: 'songkick', djs: ['DJ Heartstring'] };
+  assert.equal(sameClubEventAcrossDays(a, b), false);
+});
+test('different sources with the same night (date drift) merge: shared line-up or same title', () => {
+  const ra = { name: 'Adam Beyer at ROXY', source: 'ra', djs: ['Adam Beyer', 'Joyhauser'] };
+  const sk = { name: 'Adam Beyer @ ROXY Prague', source: 'songkick', djs: ['Adam Beyer'] };
+  assert.equal(sameClubEventAcrossDays(ra, sk), true);
+  assert.equal(sameClubEventAcrossDays({ name: 'Circoloco 2026', source: 'ra', djs: [] }, { name: 'Circoloco', source: 'songkick', djs: [] }), true);
+});

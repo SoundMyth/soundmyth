@@ -21,7 +21,7 @@ import { fileURLToPath } from 'url';
 import { dirname, resolve } from 'path';
 import { withRetry } from '../lib/http.js';
 import { makeClient, loadEnv, fetchAllRows, uniqueById } from '../lib/db.js';
-import { canonCity, todayISO, planFestivalFragments, makeFestivalTest, splitKeeper, mergedDate, venueMatch, festivalEditionName } from '../lib/normalize.js';
+import { canonCity, todayISO, planFestivalFragments, makeFestivalTest, splitKeeper, mergedDate, venueMatch, festivalEditionName, sameClubEventAcrossDays } from '../lib/normalize.js';
 import { makeBrandMatcher } from '../lib/genres.js';
 import { detectConflicts, CATEGORY } from '../lib/conflicts.js';
 import { writeRunStat } from '../lib/run-stats.js';
@@ -401,7 +401,9 @@ async function main() {
         const diffDays = (d2 - d1) / (1000 * 60 * 60 * 24);
 
         const maxGap = isFest ? 3 : 1;
-        if (diffDays >= 1 && diffDays <= maxGap) {
+        // Clubs: only a cross-source date drift of the same night merges (sameClubEventAcrossDays);
+        // two nights of one venue that share a resident DJ stay two events.
+        if (diffDays >= 1 && diffDays <= maxGap && (isFest || sameClubEventAcrossDays(curr.ev, next.ev))) {
           // Merge next into curr's group
           if (groups.has(curr.key) && groups.has(next.key) && curr.key !== next.key) {
             groups.get(curr.key).push(...groups.get(next.key));

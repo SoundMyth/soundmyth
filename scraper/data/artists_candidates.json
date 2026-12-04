@@ -30,6 +30,16 @@
     "sample": "FCKNYE Festival 2026 · Brussels"
   },
   {
+    "name": "Craig Richards",
+    "key": "craigrichards",
+    "events": 10,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Craig Richards (All Night Long) · London"
+  },
+  {
     "name": "dj sweet6teen",
     "key": "djsweet6teen",
     "events": 10,
@@ -100,16 +110,6 @@
     "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
   },
   {
-    "name": "Craig Richards",
-    "key": "craigrichards",
-    "events": 9,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "fabric: Craig Richards (All Night Long) · London"
-  },
-  {
     "name": "Dean Turnley",
     "key": "deanturnley",
     "events": 9,
@@ -118,6 +118,16 @@
     ],
     "onRA": true,
     "sample": "Lost Paradise 2026 · Sydney"
+  },
+  {
+    "name": "Gene On Earth",
+    "key": "geneonearth",
+    "events": 9,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "GOP TUN FESTIVAL 2027 · Sao Paulo"
   },
   {
     "name": "Ignez",
@@ -130,6 +140,16 @@
     "sample": "Habitat Festival 2027 · Hamburg"
   },
   {
+    "name": "Rhadoo",
+    "key": "rhadoo",
+    "events": 9,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · London"
+  },
+  {
     "name": "BØĘRY",
     "key": "bery",
     "events": 8,
@@ -138,6 +158,16 @@
     ],
     "onRA": true,
     "sample": "VERKNIPT Festival 2027 · Eindhoven"
+  },
+  {
+    "name": "CHRIS STASSY",
+    "key": "chrisstassy",
+    "events": 8,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "ALLMusicParties ENERO 2027 · Tulum"
   },
   {
     "name": "Fafi Abdel Nour",
@@ -160,16 +190,6 @@
     "sample": "BCCO: Chris Liebing, DJ Hyperdrive B2B Yasmin Regisford, FENIM0RE, HAR"
   },
   {
-    "name": "Gene On Earth",
-    "key": "geneonearth",
-    "events": 8,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "GOP TUN FESTIVAL 2027 · Sao Paulo"
-  },
-  {
     "name": "Job Jobse",
     "key": "jobjobse",
     "events": 8,
@@ -190,14 +210,14 @@
     "sample": "Output pres NYD 2027 with Richie Hawtin  · Barcelona"
   },
   {
-    "name": "Rhadoo",
-    "key": "rhadoo",
+    "name": "PLO Man",
+    "key": "ploman",
     "events": 8,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Dimensions Festival 2027 · London"
+    "sample": "Mostra 2027 · Barcelona"
   },
   {
     "name": "SANTØS",
@@ -230,16 +250,6 @@
     "sample": "fabric x 20yrs of Klockworks: Ben Klock B2B Ryan Elliott, Cassy, STERA"
   },
   {
-    "name": "CHRIS STASSY",
-    "key": "chrisstassy",
-    "events": 7,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "ALLMusicParties ENERO 2027 · Tulum"
-  },
-  {
     "name": "Cinthie",
     "key": "cinthie",
     "events": 7,
@@ -258,6 +268,16 @@
     ],
     "onRA": true,
     "sample": "CODE 23 Anniversary: La Trilogía [Part III] · Madrid"
+  },
+  {
+    "name": "DJ DRECKISCH",
+    "key": "djdreckisch",
+    "events": 7,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "VERKNIPT Festival 2027 · Eindhoven"
   },
   {
     "name": "DJ Masda",
@@ -330,6 +350,16 @@
     "sample": "Wildlands Festival - Brisbane · Brisbane"
   },
   {
+    "name": "Luke Alessi",
+    "key": "lukealessi",
+    "events": 7,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: DJ Seinfeld, Luke Alessi, Gerd Janson + more TBA · London"
+  },
+  {
     "name": "mad miran",
     "key": "madmiran",
     "events": 7,
@@ -338,6 +368,16 @@
     ],
     "onRA": true,
     "sample": "Outlook Origins 2027 · London"
+  },
+  {
+    "name": "Make A Dance",
+    "key": "makeadance",
+    "events": 7,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Igloofest MTL #1: Kaytranada · Montreal"
   },
   {
     "name": "Marie Montexier",
@@ -400,16 +440,6 @@
     "sample": "Dimensions Festival 2027 · London"
   },
   {
-    "name": "PLO Man",
-    "key": "ploman",
-    "events": 7,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Mostra 2027 · Barcelona"
-  },
-  {
     "name": "Richard Akingbehin",
     "key": "richardakingbehin",
     "events": 7,
@@ -447,7 +477,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Adriana Lopez",
@@ -510,6 +540,16 @@
     "sample": "Dangerous Goods XXL Festival - Perth 2027 · Perth"
   },
   {
+    "name": "Aurora Halal",
+    "key": "aurorahalal",
+    "events": 6,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Sónar 2027 · Barcelona"
+  },
+  {
     "name": "Cecilia Tosh",
     "key": "ceciliatosh",
     "events": 6,
@@ -517,7 +557,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Cici Daze",
@@ -540,16 +580,6 @@
     "sample": "Dangerous Goods XXL Festival - Perth 2027 · Perth"
   },
   {
-    "name": "DJ DRECKISCH",
-    "key": "djdreckisch",
-    "events": 6,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "VERKNIPT Festival 2027 · Eindhoven"
-  },
-  {
     "name": "DJ Seinfeld",
     "key": "djseinfeld",
     "events": 6,
@@ -568,6 +598,16 @@
     ],
     "onRA": true,
     "sample": "Ministry of Sound Testament 2027 · Melbourne · Melbourne"
+  },
+  {
+    "name": "Gerardo Niva",
+    "key": "gerardoniva",
+    "events": 6,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "NYE EXTENDED – LAMMER / KIM SWIM / B2B Gerardo Niva / LOVEFOXY · Madri"
   },
   {
     "name": "Grace Sands",
@@ -610,6 +650,16 @@
     "sample": "Ministry of Sound Testament 2027 · Melbourne · Melbourne"
   },
   {
+    "name": "Konstantin",
+    "key": "konstantin",
+    "events": 6,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Electric Friday / Dorian Paic / Konstantin / Mimi / Quest / Ricardo Vi"
+  },
+  {
     "name": "L.zwo",
     "key": "lzwo",
     "events": 6,
@@ -620,24 +670,14 @@
     "sample": "FCKNYE Festival 2026 · Brussels"
   },
   {
-    "name": "Luke Alessi",
-    "key": "lukealessi",
+    "name": "Nadia Struiwigh",
+    "key": "nadiastruiwigh",
     "events": 6,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "fabric: DJ Seinfeld, Luke Alessi, Gerd Janson + more TBA · London"
-  },
-  {
-    "name": "Make A Dance",
-    "key": "makeadance",
-    "events": 6,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Igloofest MTL #1: Kaytranada · Montreal"
+    "sample": "CTM 2027: Spatial Radiants · Berlin"
   },
   {
     "name": "Ned Bennett",
@@ -678,6 +718,16 @@
     ],
     "onRA": true,
     "sample": "FCKNYE Festival 2026 · Brussels"
+  },
+  {
+    "name": "Pancratio",
+    "key": "pancratio",
+    "events": 6,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · London"
   },
   {
     "name": "Phil Berg",
@@ -821,16 +871,6 @@
     "sample": "Pitch Music & Arts 2027 (SOLD OUT) · Melbourne"
   },
   {
-    "name": "Aurora Halal",
-    "key": "aurorahalal",
-    "events": 5,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Sónar 2027 · Barcelona"
-  },
-  {
     "name": "BLANKA",
     "key": "blanka",
     "events": 5,
@@ -931,6 +971,16 @@
     "sample": "FCKNYE Festival 2026 · Brussels"
   },
   {
+    "name": "DJ Senc",
+    "key": "djsenc",
+    "events": 5,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "SLPFNK x TOKONOMA · Frankfurt"
+  },
+  {
     "name": "DjRUM",
     "key": "djrum",
     "events": 5,
@@ -961,16 +1011,6 @@
     "sample": "KOKO Electronic: 2027 Launch Party - House & Disco All Night (PART 2) "
   },
   {
-    "name": "Gerardo Niva",
-    "key": "gerardoniva",
-    "events": 5,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "NYE EXTENDED – LAMMER / KIM SWIM / B2B Gerardo Niva / LOVEFOXY · Madri"
-  },
-  {
     "name": "Hadone",
     "key": "hadone",
     "events": 5,
@@ -978,7 +1018,17 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
+  },
+  {
+    "name": "HATSUYUKI",
+    "key": "hatsuyuki",
+    "events": 5,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "SOLID - Mau P - HOUSE / TECH HOUSE - · Tokyo"
   },
   {
     "name": "Hunee",
@@ -1039,16 +1089,6 @@
     ],
     "onRA": true,
     "sample": "VERKNIPT Festival 2027 · Eindhoven"
-  },
-  {
-    "name": "Konstantin",
-    "key": "konstantin",
-    "events": 5,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Electric Friday / Dorian Paic / Konstantin / Mimi / Quest / Ricardo Vi"
   },
   {
     "name": "Lakuti",
@@ -1171,6 +1211,16 @@
     "sample": "Otherways Festival · Mallorca"
   },
   {
+    "name": "Natte Visstick",
+    "key": "nattevisstick",
+    "events": 5,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "VERKNIPT Festival 2027 · Eindhoven"
+  },
+  {
     "name": "Nicolas Lutz",
     "key": "nicolaslutz",
     "events": 5,
@@ -1209,16 +1259,6 @@
     ],
     "onRA": true,
     "sample": "Contact Festival · Munich"
-  },
-  {
-    "name": "Pancratio",
-    "key": "pancratio",
-    "events": 5,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Dimensions Festival 2027 · London"
   },
   {
     "name": "Papa Nugs",
@@ -1291,6 +1331,16 @@
     "sample": "fabric: Demi Riquísimo, Roi Perez, Lulah Francs, Ady Toledano, NIKS, H"
   },
   {
+    "name": "SAIKA",
+    "key": "saika",
+    "events": 5,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Contact Festival · Munich"
+  },
+  {
     "name": "Sandrien",
     "key": "sandrien",
     "events": 5,
@@ -1298,7 +1348,17 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "VETA III / Veta Festival 2027"
+    "sample": "Breakfast Club: The (Final) First Dance · Amsterdam"
+  },
+  {
+    "name": "Shaleen",
+    "key": "shaleen",
+    "events": 5,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Skin On Skin",
@@ -1431,6 +1491,16 @@
     "sample": "KOKO Electronic: 2027 Launch Party - House & Disco All Night (PART 2) "
   },
   {
+    "name": "William Kiss",
+    "key": "williamkiss",
+    "events": 5,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Lost Paradise 2026 · Sydney"
+  },
+  {
     "name": "Yamour",
     "key": "yamour",
     "events": 5,
@@ -1468,7 +1538,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Abstract Division",
@@ -1489,6 +1559,16 @@
     ],
     "onRA": true,
     "sample": "Printhouse Edition 0005 · Munich"
+  },
+  {
+    "name": "Alci",
+    "key": "alci",
+    "events": 4,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Factory Basel (Friday) · Miami"
   },
   {
     "name": "Altinbas",
@@ -1611,6 +1691,16 @@
     "sample": "Dimensions Festival 2027 · London"
   },
   {
+    "name": "cccre",
+    "key": "cccre",
+    "events": 4,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Ma"
+  },
+  {
     "name": "Cesco",
     "key": "cesco",
     "events": 4,
@@ -1671,6 +1761,16 @@
     "sample": "CTM 2027: Initialising · Berlin"
   },
   {
+    "name": "Decoder",
+    "key": "decoder",
+    "events": 4,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Geburtstags Klubnacht · Berlin"
+  },
+  {
     "name": "Delano Legito",
     "key": "delanolegito",
     "events": 4,
@@ -1711,6 +1811,16 @@
     "sample": "December SPIELRAUM Weekender · Amsterdam"
   },
   {
+    "name": "DJ Holographic",
+    "key": "djholographic",
+    "events": 4,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Fatboy Slim, DJ Holographic, Ammo Avenue · New York"
+  },
+  {
     "name": "DJ MARIA.",
     "key": "djmaria",
     "events": 4,
@@ -1729,16 +1839,6 @@
     ],
     "onRA": true,
     "sample": "Forever London NYE · London"
-  },
-  {
-    "name": "DJ Senc",
-    "key": "djsenc",
-    "events": 4,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "SLPFNK x TOKONOMA · Frankfurt"
   },
   {
     "name": "DJ SS",
@@ -1911,16 +2011,6 @@
     "sample": "Dimensions Festival 2027 · London"
   },
   {
-    "name": "HATSUYUKI",
-    "key": "hatsuyuki",
-    "events": 4,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "SOLID - Mau P - HOUSE / TECH HOUSE - · Tokyo"
-  },
-  {
     "name": "Hiroko Yamamura",
     "key": "hirokoyamamura",
     "events": 4,
@@ -1989,6 +2079,16 @@
     ],
     "onRA": true,
     "sample": "fabric: Traumer, ISAbella + more TBA · London"
+  },
+  {
+    "name": "Jennifer Loveless",
+    "key": "jenniferloveless",
+    "events": 4,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · London"
   },
   {
     "name": "JKS",
@@ -2108,7 +2208,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Kyra Khaldi",
@@ -2211,6 +2311,16 @@
     "sample": "fabric: Francesco Del Garda, Marco Shuttle + more TBA · London"
   },
   {
+    "name": "Marthial",
+    "key": "marthial",
+    "events": 4,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Ma"
+  },
+  {
     "name": "Maruwa",
     "key": "maruwa",
     "events": 4,
@@ -2263,26 +2373,6 @@
   {
     "name": "myu:sa",
     "key": "myusa",
-    "events": 4,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "VERKNIPT Festival 2027 · Eindhoven"
-  },
-  {
-    "name": "Nadia Struiwigh",
-    "key": "nadiastruiwigh",
-    "events": 4,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "CTM 2027: Spatial Radiants · Berlin"
-  },
-  {
-    "name": "Natte Visstick",
-    "key": "nattevisstick",
     "events": 4,
     "sources": [
       "ra"
@@ -2349,6 +2439,16 @@
     ],
     "onRA": true,
     "sample": "Ratherlost - New Year's Day · Amsterdam"
+  },
+  {
+    "name": "Paco Osuna",
+    "key": "pacoosuna",
+    "events": 4,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Pariah",
@@ -2421,6 +2521,16 @@
     "sample": "Pitch Music & Arts 2027 (SOLD OUT) · Melbourne"
   },
   {
+    "name": "Rooléh",
+    "key": "rooleh",
+    "events": 4,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Factory Basel (Sunday) · Miami"
+  },
+  {
     "name": "Roza Terenzi",
     "key": "rozaterenzi",
     "events": 4,
@@ -2441,16 +2551,6 @@
     "sample": "Overbruggen · Amsterdam"
   },
   {
-    "name": "SAIKA",
-    "key": "saika",
-    "events": 4,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Contact Festival · Munich"
-  },
-  {
     "name": "Samurai Breaks",
     "key": "samuraibreaks",
     "events": 4,
@@ -2461,14 +2561,14 @@
     "sample": "Otherways Festival · Mallorca"
   },
   {
-    "name": "Shaleen",
-    "key": "shaleen",
+    "name": "Schrotthagen",
+    "key": "schrotthagen",
     "events": 4,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Ikarus Festival · Bavaria"
   },
   {
     "name": "Shaun J. Wright",
@@ -2588,7 +2688,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Lost Village 2027"
+    "sample": "SQUISH → Eris Drew + Darwin + Surusinghe · San Francisco/Oakland"
   },
   {
     "name": "t e s t p r e s s",
@@ -2721,16 +2821,6 @@
     "sample": "Beeyou Xmas Gathering - Afterparty · London"
   },
   {
-    "name": "William Kiss",
-    "key": "williamkiss",
-    "events": 4,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Lost Paradise 2026 · Sydney"
-  },
-  {
     "name": "William Luck",
     "key": "williamluck",
     "events": 4,
@@ -2778,7 +2868,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Ahadadream",
@@ -2801,16 +2891,6 @@
     "sample": "61 ANIVERSARIO Barraca · Valencia"
   },
   {
-    "name": "Alci",
-    "key": "alci",
-    "events": 3,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Factory Basel (Friday) · Miami"
-  },
-  {
     "name": "Alexander Skancke",
     "key": "alexanderskancke",
     "events": 3,
@@ -2819,6 +2899,16 @@
     ],
     "onRA": true,
     "sample": "Dimensions Festival 2027 · London"
+  },
+  {
+    "name": "Alexia Glensy",
+    "key": "alexiaglensy",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "RADION Invites: Labyrinth x Vault Sessions x AURA · Amsterdam"
   },
   {
     "name": "Alien Communications",
@@ -2901,6 +2991,16 @@
     "sample": "25 Years of Valve Sound System x Drum & Bass Classics - Bristol · Bris"
   },
   {
+    "name": "Bambounou",
+    "key": "bambounou",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "DGTL Amsterdam 2027 - Sunday · Amsterdam"
+  },
+  {
     "name": "Batu",
     "key": "batu",
     "events": 3,
@@ -2919,6 +3019,16 @@
     ],
     "onRA": true,
     "sample": "Lentekabinet 2027 · Amsterdam"
+  },
+  {
+    "name": "Beatrice M.",
+    "key": "beatricem",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Outlook Origins 2027 · London"
   },
   {
     "name": "Beau Didier",
@@ -3021,6 +3131,16 @@
     "sample": "Silvester Klubnacht · Berlin"
   },
   {
+    "name": "Cabanne",
+    "key": "cabanne",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · London"
+  },
+  {
     "name": "CAIVA",
     "key": "caiva",
     "events": 3,
@@ -3079,16 +3199,6 @@
     ],
     "onRA": true,
     "sample": "New Year's At The Bowl · Melbourne"
-  },
-  {
-    "name": "cccre",
-    "key": "cccre",
-    "events": 3,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Ma"
   },
   {
     "name": "CEM",
@@ -3211,6 +3321,16 @@
     "sample": "D Stone invites DJ Tennis · Amsterdam"
   },
   {
+    "name": "D.Dan",
+    "key": "ddan",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "IPH [NYE26:NYD27] + TEMPORAL DISTORTION · Minneapolis/St Paul"
+  },
+  {
     "name": "Dan Andrei",
     "key": "danandrei",
     "events": 3,
@@ -3229,6 +3349,16 @@
     ],
     "onRA": true,
     "sample": "fabric: Joseph Capriati, Richy Ahmed (All Night Long), Cristina Lazic,"
+  },
+  {
+    "name": "Dan Ghenacia",
+    "key": "danghenacia",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Fuse · Leeds"
   },
   {
     "name": "Danilo Filipe",
@@ -3259,16 +3389,6 @@
     ],
     "onRA": true,
     "sample": "Wild Wood Festival · South + East"
-  },
-  {
-    "name": "Decoder",
-    "key": "decoder",
-    "events": 3,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Geburtstags Klubnacht · Berlin"
   },
   {
     "name": "Desiree'",
@@ -3339,16 +3459,6 @@
     ],
     "onRA": true,
     "sample": "KOKO Electronic: DISKOKO (House & Disco in The Theatre) · London"
-  },
-  {
-    "name": "DJ Holographic",
-    "key": "djholographic",
-    "events": 3,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Fatboy Slim, DJ Holographic, Ammo Avenue · New York"
   },
   {
     "name": "DJ Hype",
@@ -3738,7 +3848,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Factory Basel (Friday) · Miami"
+    "sample": "Refuge Saturday: Ranger Trucco, HALFPINT, Bakke, Dimatteo · New York"
   },
   {
     "name": "Halo Varga",
@@ -3798,7 +3908,17 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Andy C · Leeds"
+    "sample": "Andy C [Final Tickets] · Leeds"
+  },
+  {
+    "name": "Holden Federico",
+    "key": "holdenfederico",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "FORMAT: Rødhåd / Holden Federico / AADJA  · Toronto"
   },
   {
     "name": "IAMBP",
@@ -3828,7 +3948,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "In Furcht",
@@ -3931,14 +4051,14 @@
     "sample": "MENT Ljubljana 2027 · Ljubljana"
   },
   {
-    "name": "Jennifer Loveless",
-    "key": "jenniferloveless",
+    "name": "Jean Pierre",
+    "key": "jeanpierre",
     "events": 3,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Dimensions Festival 2027 · London"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Jeremy Sylvester",
@@ -3949,6 +4069,16 @@
     ],
     "onRA": true,
     "sample": "Psyked x Gully: Jeremy Sylvester b2b ELOQ + more · London"
+  },
+  {
+    "name": "John Talabot",
+    "key": "johntalabot",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Subculture w/ Telford + John Talabot [£5 B4 12] · Glasgow"
   },
   {
     "name": "JOKESONYOU",
@@ -4028,7 +4158,17 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
+  },
+  {
+    "name": "Kayzo",
+    "key": "kayzo",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Kayzo x hhunter at Cermak Hall · Chicago"
   },
   {
     "name": "Kenny Dope",
@@ -4101,6 +4241,16 @@
     "sample": "OXI NYE - 60 Hours w/ tINI, Kevin Saunderson, Demuja, Session Victim &"
   },
   {
+    "name": "Kristin Velvet",
+    "key": "kristinvelvet",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
+  },
+  {
     "name": "Krol",
     "key": "krol",
     "events": 3,
@@ -4108,7 +4258,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Factory Basel (Friday) · Miami"
+    "sample": "Circoloco Melbourne · Melbourne"
   },
   {
     "name": "Kulage",
@@ -4201,6 +4351,16 @@
     "sample": "Sidebyside Festival 2027 · Adelaide"
   },
   {
+    "name": "lizaliza",
+    "key": "lizaliza",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "ØTTA HOTTIES Album Tour · Amsterdam"
+  },
+  {
     "name": "lizz.e",
     "key": "lizze",
     "events": 3,
@@ -4219,6 +4379,16 @@
     ],
     "onRA": true,
     "sample": "Vault Sessions X BASSIANI WKNDR · Amsterdam"
+  },
+  {
+    "name": "Lola Cerise",
+    "key": "lolacerise",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "KLOFAMA pres. by ARENA RAVE · Hamburg"
   },
   {
     "name": "Loulou Ferrari",
@@ -4311,6 +4481,16 @@
     "sample": "Giegling In Cape Town · Cape Town"
   },
   {
+    "name": "Marc Houle",
+    "key": "marchoule",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
+  },
+  {
     "name": "Marc van Linden",
     "key": "marcvanlinden",
     "events": 3,
@@ -4339,16 +4519,6 @@
     ],
     "onRA": true,
     "sample": "Ministry of Sound Testament 2027 · Sydney · Sydney"
-  },
-  {
-    "name": "Marthial",
-    "key": "marthial",
-    "events": 3,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Ma"
   },
   {
     "name": "Matthew Neequaye",
@@ -4453,6 +4623,16 @@
   {
     "name": "Morgan",
     "key": "morgan",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · London"
+  },
+  {
+    "name": "Mountain People",
+    "key": "mountainpeople",
     "events": 3,
     "sources": [
       "ra"
@@ -4581,16 +4761,6 @@
     "sample": "Breakin Science London - End of Year Finale · London"
   },
   {
-    "name": "Paco Osuna",
-    "key": "pacoosuna",
-    "events": 3,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
-  },
-  {
     "name": "Panteros666",
     "key": "panteros666",
     "events": 3,
@@ -4651,6 +4821,16 @@
     "sample": "beats for love winter 2026 · Brno"
   },
   {
+    "name": "Rafael",
+    "key": "rafael",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Factory Basel (Friday) · Miami"
+  },
+  {
     "name": "re:ni",
     "key": "reni",
     "events": 3,
@@ -4678,7 +4858,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Riana Holley",
@@ -4741,16 +4921,6 @@
     "sample": "METZ Celebrates 2026 - Tweede Kerstdag · Rotterdam"
   },
   {
-    "name": "Rooléh",
-    "key": "rooleh",
-    "events": 3,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Factory Basel (Sunday) · Miami"
-  },
-  {
     "name": "RUIZ OSC1",
     "key": "ruizosc1",
     "events": 3,
@@ -4801,6 +4971,16 @@
     "sample": "Hippie New Year · Berlin"
   },
   {
+    "name": "Salbany",
+    "key": "salbany",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
+  },
+  {
     "name": "Sansibar",
     "key": "sansibar",
     "events": 3,
@@ -4819,16 +4999,6 @@
     ],
     "onRA": true,
     "sample": "WIXAPOL x SCHISSMA PRES.: Angerfist – 15.01.2027, Tama · Poznan"
-  },
-  {
-    "name": "Schrotthagen",
-    "key": "schrotthagen",
-    "events": 3,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Ikarus Festival · Bavaria"
   },
   {
     "name": "Sean Johnston",
@@ -5098,7 +5268,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "tamanaramen",
@@ -5218,7 +5388,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Vlada",
@@ -5381,6 +5551,16 @@
     "sample": "Carl Cox: DRUMSHEDS Season Closing with Jyoty, DJ Stingray 313 b2b Hel"
   },
   {
+    "name": "Zack Fox",
+    "key": "zackfox",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
+  },
+  {
     "name": "Zero",
     "key": "zero",
     "events": 3,
@@ -5391,6 +5571,16 @@
     "sample": "Zero · London"
   },
   {
+    "name": "Zip",
+    "key": "zip",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · London"
+  },
+  {
     "name": "¥ØU$UK€ ¥UK1MAT$U",
     "key": "uukuk1matu",
     "events": 2,
@@ -5398,7 +5588,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "2 Bad Mice",
@@ -5479,6 +5669,26 @@
     ],
     "onRA": true,
     "sample": "Silvester Klubnacht · Berlin"
+  },
+  {
+    "name": "Acidalia",
+    "key": "acidalia",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
+  },
+  {
+    "name": "Ackermann",
+    "key": "ackermann",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "ADAM MUNNINGS",
@@ -5591,14 +5801,14 @@
     "sample": "De Nieuwjaarsborrel 2027 - Acid, rave, trance, techno & house classics"
   },
   {
-    "name": "Alexia Glensy",
-    "key": "alexiaglensy",
+    "name": "Alexandria",
+    "key": "alexandria",
     "events": 2,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "RADION Invites: Labyrinth x Vault Sessions x AURA · Amsterdam"
+    "sample": "fabric x 20yrs of Klockworks: Ben Klock B2B Ryan Elliott, Cassy, STERA"
   },
   {
     "name": "ali rq",
@@ -5609,6 +5819,16 @@
     ],
     "onRA": true,
     "sample": "horsegiirL NYE · San Francisco/Oakland"
+  },
+  {
+    "name": "Alimac",
+    "key": "alimac",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Aline Brooklyn",
@@ -5628,7 +5848,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Factory Basel (Friday) · Miami"
+    "sample": "THE 5TH ELEMENT FESTIVAL"
   },
   {
     "name": "ALLY",
@@ -5688,7 +5908,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "THE ONE presents Steve Angello - PROGRESSIVE HOUSE / HOUSE - · Tokyo"
+    "sample": "ESSENCE - TECHNO / HOUSE - · Tokyo"
   },
   {
     "name": "Amotik",
@@ -6038,17 +6258,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Dekmantel Selectors 2027"
-  },
-  {
-    "name": "Bambounou",
-    "key": "bambounou",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "DGTL Amsterdam 2027 - Sunday · Amsterdam"
+    "sample": "NYE 2026 - Eat The Beat · Melbourne"
   },
   {
     "name": "Bardo (1)",
@@ -6109,16 +6319,6 @@
     ],
     "onRA": true,
     "sample": "Beyond The Valley · Victoria"
-  },
-  {
-    "name": "Beatrice M.",
-    "key": "beatricem",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Outlook Origins 2027 · London"
   },
   {
     "name": "bebe bad",
@@ -6191,6 +6391,16 @@
     "sample": "Otherways Festival · Mallorca"
   },
   {
+    "name": "Berlin Bunny",
+    "key": "berlinbunny",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
+  },
+  {
     "name": "BIG REG",
     "key": "bigreg",
     "events": 2,
@@ -6219,6 +6429,16 @@
     ],
     "onRA": true,
     "sample": "Distrikt presents x Funky Beats Only: New Years Day · Leeds"
+  },
+  {
+    "name": "Birds of Mind",
+    "key": "birdsofmind",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "RECAP FESTIVAL · El-Ghardaqa"
   },
   {
     "name": "BIXBITA",
@@ -6281,6 +6501,16 @@
     "sample": "Tresor: Still Awake · Berlin"
   },
   {
+    "name": "BLZS",
+    "key": "blzs",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
+  },
+  {
     "name": "BMG",
     "key": "bmg",
     "events": 2,
@@ -6333,6 +6563,16 @@
   {
     "name": "Boris",
     "key": "boris",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Silvester Klubnacht · Berlin"
+  },
+  {
+    "name": "Boys' Shorts",
+    "key": "boysshorts",
     "events": 2,
     "sources": [
       "ra"
@@ -6398,7 +6638,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "BLAZING ABYSS"
+    "sample": "Blazing Abyss · Galle Road"
   },
   {
     "name": "Bushbaby",
@@ -6441,16 +6681,6 @@
     "sample": "Loud-Contact NYE  NYD at Andami Secret Vila w/ Onur Ozer,Francesco Del"
   },
   {
-    "name": "Cabanne",
-    "key": "cabanne",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Dimensions Festival 2027 · London"
-  },
-  {
     "name": "Camion Bazar",
     "key": "camionbazar",
     "events": 2,
@@ -6458,7 +6688,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Caniche",
@@ -6558,7 +6788,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Carré",
@@ -6978,17 +7208,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "VETA III / Veta Festival 2027"
-  },
-  {
-    "name": "D.Dan",
-    "key": "ddan",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "IPH [NYE26:NYD27] + TEMPORAL DISTORTION · Minneapolis/St Paul"
+    "sample": "Origins: Call Super (All Day Long) [SOLD OUT] · London"
   },
   {
     "name": "D'Julz",
@@ -7079,6 +7299,16 @@
     ],
     "onRA": true,
     "sample": "Pulse: NYD. Dax J, Perc, Frazi.er, Darrell Pulse, Sean Laird · Edinbur"
+  },
+  {
+    "name": "Daughter In Law",
+    "key": "daughterinlaw",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Wavy Eindhoven · Eindhoven"
   },
   {
     "name": "Dave Huismans",
@@ -7268,7 +7498,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "DHÆÜR",
@@ -7288,7 +7518,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Diamin",
@@ -7348,7 +7578,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Disguised",
@@ -7608,7 +7838,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "DJ ZAC",
@@ -7638,7 +7868,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Dokta Ooz",
@@ -7971,6 +8201,16 @@
     "sample": "Love Saves The Day 2027 · Bristol"
   },
   {
+    "name": "Evian Christ",
+    "key": "evianchrist",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "TranceParty:Rezolucja · London"
+  },
+  {
     "name": "Evvolita",
     "key": "evvolita",
     "events": 2,
@@ -7989,6 +8229,16 @@
     ],
     "onRA": true,
     "sample": "CODE 23 Anniversary: La Trilogía [Part III] · Madrid"
+  },
+  {
+    "name": "Eyesdice",
+    "key": "eyesdice",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Fabe",
@@ -8511,6 +8761,16 @@
     "sample": "Ferias x Turbo: DNA · Montreal"
   },
   {
+    "name": "Guy Gerber",
+    "key": "guygerber",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "SXM Festival 10TH YEAR ANNIVERSARY - MARCH 17-21, 2027 · St Martin"
+  },
+  {
     "name": "Guy Mantzur",
     "key": "guymantzur",
     "events": 2,
@@ -8558,7 +8818,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Hannecart",
@@ -8701,16 +8961,6 @@
     "sample": "Luxxxmas: Sama' Abdulhadi, HNRQ, Kaitlyn b2b Shcuro, Inês Duarte · Lis"
   },
   {
-    "name": "Holden Federico",
-    "key": "holdenfederico",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "FORMAT: Rødhåd / Holden Federico / AADJA  · Toronto"
-  },
-  {
     "name": "Honey Bun",
     "key": "honeybun",
     "events": 2,
@@ -8839,6 +9089,16 @@
     ],
     "onRA": true,
     "sample": "OXI NYE - 60 Hours w/ tINI, Kevin Saunderson, Demuja, Session Victim &"
+  },
+  {
+    "name": "Industrial Romantico",
+    "key": "industrialromantico",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Inês Duarte",
@@ -9071,6 +9331,16 @@
     "sample": "De Nieuwjaarsborrel 2027 - Acid, rave, trance, techno & house classics"
   },
   {
+    "name": "Jay Tripwire",
+    "key": "jaytripwire",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
+  },
+  {
     "name": "Jayy Vibes",
     "key": "jayyvibes",
     "events": 2,
@@ -9078,7 +9348,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "BLAZING ABYSS"
+    "sample": "Blazing Abyss · Galle Road"
   },
   {
     "name": "Jean Mauj",
@@ -9089,16 +9359,6 @@
     ],
     "onRA": true,
     "sample": "Hungry4 New Years Eve with Upper90, Aldonna, Maruwa & many more Mojo C"
-  },
-  {
-    "name": "Jean Pierre",
-    "key": "jeanpierre",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
   },
   {
     "name": "Jef Nice",
@@ -9171,6 +9431,16 @@
     "sample": "BACK TO SCHOOL - NYE/NYD · Naples"
   },
   {
+    "name": "Jhobei",
+    "key": "jhobei",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric: Daria Kolosova, BLANKA, Grant Dell, B.Love, Jhobei, Oliver.r, "
+  },
+  {
     "name": "Jil Tanner",
     "key": "jiltanner",
     "events": 2,
@@ -9219,16 +9489,6 @@
     ],
     "onRA": true,
     "sample": "Kiesgrube Pres. Off Season Special NYD2 · Dusseldorf"
-  },
-  {
-    "name": "John Talabot",
-    "key": "johntalabot",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Subculture w/ Telford + John Talabot [£5 B4 12] · Glasgow"
   },
   {
     "name": "Joker",
@@ -9288,7 +9548,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Lost Village 2027"
+    "sample": "LTECNYD 2027 · Melbourne"
   },
   {
     "name": "JP (4)",
@@ -9431,6 +9691,16 @@
     "sample": "WORK presents 999999999 Invites: 999999999, Annika Wolfe, Boston 168 ["
   },
   {
+    "name": "Kalabrese",
+    "key": "kalabrese",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Never Ever Ending Kauz · Zurich"
+  },
+  {
     "name": "KALTBLUME",
     "key": "kaltblume",
     "events": 2,
@@ -9508,7 +9778,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Kaufmann",
@@ -9529,16 +9799,6 @@
     ],
     "onRA": true,
     "sample": "Dangerous Goods XXL Festival - Sydney 2027 · Sydney"
-  },
-  {
-    "name": "Kayzo",
-    "key": "kayzo",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Kayzo x hhunter at Cermak Hall · Chicago"
   },
   {
     "name": "KAZBONGO",
@@ -9579,6 +9839,16 @@
     ],
     "onRA": true,
     "sample": "Rainbow Disco Club 2027 · Chubu"
+  },
+  {
+    "name": "Kenny Larkin",
+    "key": "kennylarkin",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "DETROIT LOVE - Carl Craig B2B Seth Troxler (EXTENDED SET) · Paris"
   },
   {
     "name": "KENZA",
@@ -9708,7 +9978,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Electronest"
+    "sample": "✦encore.une.fois✦ / TUESDAY TECHNO RAVE / NYE EDITION / 2 FLOORS · Ber"
   },
   {
     "name": "Kontronatura",
@@ -9761,16 +10031,6 @@
     "sample": "S festival 2026 · Lyon"
   },
   {
-    "name": "Kristin Velvet",
-    "key": "kristinvelvet",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
-  },
-  {
     "name": "Krl Mx",
     "key": "krlmx",
     "events": 2,
@@ -9809,6 +10069,16 @@
     ],
     "onRA": true,
     "sample": "Bassiani x Non Series Quince · Tbilisi"
+  },
+  {
+    "name": "KVGE",
+    "key": "kvge",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "404: franck · Toronto"
   },
   {
     "name": "Kyle Toole",
@@ -9961,6 +10231,16 @@
     "sample": "Otherways Festival · Mallorca"
   },
   {
+    "name": "LILI",
+    "key": "lili",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Fuse · Leeds"
+  },
+  {
     "name": "limbic sis",
     "key": "limbicsis",
     "events": 2,
@@ -10001,16 +10281,6 @@
     "sample": "fabric: Joseph Capriati, Richy Ahmed (All Night Long), Cristina Lazic,"
   },
   {
-    "name": "lizaliza",
-    "key": "lizaliza",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "ØTTA HOTTIES Album Tour · Amsterdam"
-  },
-  {
     "name": "Loidis",
     "key": "loidis",
     "events": 2,
@@ -10019,16 +10289,6 @@
     ],
     "onRA": true,
     "sample": "RALLY 2027 · London"
-  },
-  {
-    "name": "Lola Cerise",
-    "key": "lolacerise",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "KLOFAMA pres. by ARENA RAVE · Hamburg"
   },
   {
     "name": "Loradeniz",
@@ -10401,16 +10661,6 @@
     "sample": "Hardshift · Munich"
   },
   {
-    "name": "Marc Houle",
-    "key": "marchoule",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
-  },
-  {
     "name": "Marc Schneider",
     "key": "marcschneider",
     "events": 2,
@@ -10418,7 +10668,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Marcal",
@@ -10571,6 +10821,16 @@
     "sample": "Tresor: Still Awake · Berlin"
   },
   {
+    "name": "Massaï",
+    "key": "massai",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Dimensions Festival 2027 · London"
+  },
+  {
     "name": "Massimiliano Pagliara",
     "key": "massimilianopagliara",
     "events": 2,
@@ -10648,7 +10908,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Mattia Trani",
@@ -10658,7 +10918,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Galactica Ferrara with Holy Priest, Luca Agnelli, elMefti, KAAI, Matti"
+    "sample": "GALACTICA NYE DAY 2 with 999999999, Fatima Hajji, Onlynumbers, Vieze A"
   },
   {
     "name": "Matty Ralph",
@@ -10689,6 +10949,16 @@
     ],
     "onRA": true,
     "sample": "Deborah De Luca · Berlin"
+  },
+  {
+    "name": "Maurizio Schmitz",
+    "key": "maurizioschmitz",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "World League with Sven Väth · Munich"
   },
   {
     "name": "MCMLXXXV",
@@ -10738,7 +11008,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Memphis LK",
@@ -10799,6 +11069,16 @@
     ],
     "onRA": true,
     "sample": "PIV: Dam Swindle, Prunk, Jansons, Jaden Thompson, Fabe, Jordan Peak + "
+  },
+  {
+    "name": "Miguelle",
+    "key": "miguelle",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Mihai Popoviciu",
@@ -10908,7 +11188,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "BLAZING ABYSS"
+    "sample": "Blazing Abyss · Galle Road"
   },
   {
     "name": "Mister Willis",
@@ -10961,6 +11241,16 @@
     "sample": "Factory Basel (Sunday) · Miami"
   },
   {
+    "name": "Morva",
+    "key": "morva",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
+  },
+  {
     "name": "moUnique",
     "key": "mounique",
     "events": 2,
@@ -10969,16 +11259,6 @@
     ],
     "onRA": true,
     "sample": "PRISM Hard pres. Alignment · Barcelona"
-  },
-  {
-    "name": "Mountain People",
-    "key": "mountainpeople",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Dimensions Festival 2027 · London"
   },
   {
     "name": "Mr Scruff",
@@ -11069,6 +11349,16 @@
     ],
     "onRA": true,
     "sample": "ReSolute presents: Priku + more · New York"
+  },
+  {
+    "name": "Nachtigaller",
+    "key": "nachtigaller",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "destroyed · Freiburg"
   },
   {
     "name": "Nakadia",
@@ -11228,7 +11518,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Nightmares on Wax",
@@ -11259,6 +11549,16 @@
     ],
     "onRA": true,
     "sample": "Igloofest MTL #3: Chris Lorenzo · Montreal"
+  },
+  {
+    "name": "No/ah",
+    "key": "noah",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "UNDERCITY presents ANNĒ & Sera J · Seoul"
   },
   {
     "name": "Noemi Black",
@@ -11309,6 +11609,16 @@
     ],
     "onRA": true,
     "sample": "VERKNIPT Germany Oberhausen - 13 March · North Rhine-Westphalia"
+  },
+  {
+    "name": "Notre Dame",
+    "key": "notredame",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "RECAP FESTIVAL · El-Ghardaqa"
   },
   {
     "name": "Nova Blue",
@@ -11468,7 +11778,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Signal NYE Weekender w Roman Flugel, Shonky, Binh, Or:la, Stella Zekri"
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Oriana",
@@ -11519,6 +11829,16 @@
     ],
     "onRA": true,
     "sample": "Otherways Festival · Mallorca"
+  },
+  {
+    "name": "Pabels",
+    "key": "pabels",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "RAVE3000 FESTIVAL · Buenos Aires"
   },
   {
     "name": "Pablo Bozzi",
@@ -11628,7 +11948,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "WINTER MUSIC FESTIVAL"
+    "sample": "CYØN Festival · Paphos"
   },
   {
     "name": "Per Pleks",
@@ -11738,7 +12058,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "THE ONE presents Steve Angello - PROGRESSIVE HOUSE / HOUSE - · Tokyo"
+    "sample": "ESSENCE - TECHNO / HOUSE - · Tokyo"
   },
   {
     "name": "Pretty Girl",
@@ -11781,6 +12101,16 @@
     "sample": "KOKO Electronic: 2027 Launch Party - House & Disco All Night (PART 2) "
   },
   {
+    "name": "PSYKEDELIA",
+    "key": "psykedelia",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
+  },
+  {
     "name": "Pureblast",
     "key": "pureblast",
     "events": 2,
@@ -11808,7 +12138,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "r1ku",
@@ -11819,16 +12149,6 @@
     ],
     "onRA": true,
     "sample": "WOMB PRESENTS Dubfire 20 (TECHNO) · Tokyo"
-  },
-  {
-    "name": "Rafael",
-    "key": "rafael",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Factory Basel (Friday) · Miami"
   },
   {
     "name": "RAGE (3)",
@@ -11868,7 +12188,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "RaverPik",
@@ -11889,6 +12209,16 @@
     ],
     "onRA": true,
     "sample": "S festival 2026 · Lyon"
+  },
+  {
+    "name": "Reece Pritchard",
+    "key": "reecepritchard",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "relajadita",
@@ -12028,7 +12358,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "RODS",
@@ -12038,7 +12368,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Roka",
@@ -12138,7 +12468,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Lost Village 2027"
+    "sample": "Snowbombing 2027"
   },
   {
     "name": "Roulita",
@@ -12198,7 +12528,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Saku Sahara",
@@ -12209,16 +12539,6 @@
     ],
     "onRA": true,
     "sample": "S festival 2026 · Lyon"
-  },
-  {
-    "name": "Salbany",
-    "key": "salbany",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
   },
   {
     "name": "Salma Rosa",
@@ -12278,7 +12598,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Sard",
@@ -12299,6 +12619,16 @@
     ],
     "onRA": true,
     "sample": "Caleb Laurenson, Emma B, Mat Eclair   · Amsterdam"
+  },
+  {
+    "name": "SATYS FYRE",
+    "key": "satysfyre",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Unreal x Face 2 Face: KUKO All Day Long (SOLD OUT) · Cologne"
   },
   {
     "name": "Scruz",
@@ -12409,6 +12739,16 @@
     ],
     "onRA": true,
     "sample": "NYE MARATHON 24H · Brussels"
+  },
+  {
+    "name": "SHŪ (1)",
+    "key": "shu1",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Sibil (1)",
@@ -12708,7 +13048,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Sterling Juan Diaz",
@@ -12849,6 +13189,26 @@
     ],
     "onRA": true,
     "sample": "Power Dance Club NYD 2027 · Berlin"
+  },
+  {
+    "name": "Tania Kim",
+    "key": "taniakim",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
+  },
+  {
+    "name": "Tania Vulcano",
+    "key": "taniavulcano",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Loud-Contact x Trip - Xmas Edition with Ricardo Villalobos  · Barcelon"
   },
   {
     "name": "Tatyana Jane",
@@ -13091,6 +13451,16 @@
     "sample": "BiBi: Ryan Elliott b2b Special Guest · Amsterdam"
   },
   {
+    "name": "TONS",
+    "key": "tons",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "Toobris",
     "key": "toobris",
     "events": 2,
@@ -13198,7 +13568,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Viktoria Spielmann",
@@ -13309,6 +13679,16 @@
     ],
     "onRA": true,
     "sample": "PRE-OPENING PARTY · Tokyo"
+  },
+  {
+    "name": "Waldo",
+    "key": "waldo",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Warum",
@@ -13492,6 +13872,16 @@
     "sample": "Gateway Festival 2026 · Melbourne"
   },
   {
+    "name": "Younger Than Me",
+    "key": "youngerthanme",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
+  },
+  {
     "name": "Yuada",
     "key": "yuada",
     "events": 2,
@@ -13529,7 +13919,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Zaatar",
@@ -13542,14 +13932,24 @@
     "sample": "BEL AMOUR · Lyon"
   },
   {
-    "name": "Zip",
-    "key": "zip",
+    "name": "Zenyee",
+    "key": "zenyee",
     "events": 2,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Dimensions Festival 2027 · London"
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
+  },
+  {
+    "name": "ZHAZHA WANG",
+    "key": "zhazhawang",
+    "events": 2,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "ZUKE",
@@ -14082,16 +14482,6 @@
     "sample": "Horse Meat Disco + Onelia · Madrid"
   },
   {
-    "name": "Acidalia",
-    "key": "acidalia",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
     "name": "acidheaven",
     "key": "acidheaven",
     "events": 1,
@@ -14100,16 +14490,6 @@
     ],
     "onRA": true,
     "sample": "Rave 'n' Cruise 2027 · Berlin"
-  },
-  {
-    "name": "Ackermann",
-    "key": "ackermann",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
   },
   {
     "name": "Act One",
@@ -14230,6 +14610,16 @@
     ],
     "onRA": true,
     "sample": "Réveillon D-edge SP pres.: P1: Indira Paganotto. Adnan Sharif. Anderso"
+  },
+  {
+    "name": "Adolpho & Franky",
+    "key": "adolphoandfranky",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Adrian Sherwood",
@@ -14889,7 +15279,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Alex Culross",
@@ -14952,6 +15342,16 @@
     "sample": "ALLMusicParties ENERO 2027 · Tulum"
   },
   {
+    "name": "Alex Pastor",
+    "key": "alexpastor",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
+  },
+  {
     "name": "Alex Stein",
     "key": "alexstein",
     "events": 1,
@@ -14960,16 +15360,6 @@
     ],
     "onRA": true,
     "sample": "Time and Space Festival · Morelos"
-  },
-  {
-    "name": "Alexandria",
-    "key": "alexandria",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "L.P. Rhythm · Sheffield"
   },
   {
     "name": "Alexia",
@@ -15050,16 +15440,6 @@
     ],
     "onRA": true,
     "sample": "KÖLSCH, Einmusik, Alicia Hahn · Lausanne"
-  },
-  {
-    "name": "Alimac",
-    "key": "alimac",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Alina",
@@ -15432,6 +15812,16 @@
     "sample": "FESTIVAL LE BON AIR 2027 · Marseille"
   },
   {
+    "name": "André Baum",
+    "key": "andrebaum",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
+  },
+  {
     "name": "andré wiese",
     "key": "andrewiese",
     "events": 1,
@@ -15622,6 +16012,16 @@
     "sample": "VETA III / Veta Festival 2027"
   },
   {
+    "name": "Angel Money",
+    "key": "angelmoney",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Only Fire, Reysha Rami (Live), Angel Money (DJ Set), flirty800, LIFE A"
+  },
+  {
     "name": "Angel X",
     "key": "angelx",
     "events": 1,
@@ -15809,7 +16209,17 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
+  },
+  {
+    "name": "Anthony Linell",
+    "key": "anthonylinell",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Solstice Festival 2027 · Helsinki"
   },
   {
     "name": "Anthony Mansfield",
@@ -15982,6 +16392,16 @@
     "sample": "NAME Festival: Raxon, APM001, Blac · Lille"
   },
   {
+    "name": "Apoteoz",
+    "key": "apoteoz",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "ARANEA",
     "key": "aranea",
     "events": 1,
@@ -16029,7 +16449,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "THE ONE presents Steve Angello - PROGRESSIVE HOUSE / HOUSE - · Tokyo"
+    "sample": "ESSENCE - Anfisa Letyago - TECHNO - · Tokyo"
   },
   {
     "name": "Arda Yazkan",
@@ -16040,6 +16460,16 @@
     ],
     "onRA": true,
     "sample": "Basswell - ISTANBUL · Istanbul"
+  },
+  {
+    "name": "Argenis Brito",
+    "key": "argenisbrito",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Arianna Ferrara",
@@ -16229,7 +16659,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Artphorm",
@@ -16290,6 +16720,16 @@
     ],
     "onRA": true,
     "sample": "Dimensions Festival 2027 · London"
+  },
+  {
+    "name": "Asha Jasz",
+    "key": "ashajasz",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "ASHOJU",
@@ -16479,7 +16919,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "AUHAM",
@@ -16499,7 +16939,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
+    "sample": "Zack Fox, BRIDGE, Aumnï · New York"
   },
   {
     "name": "Aunty El",
@@ -17042,6 +17482,16 @@
     "sample": "Dekmantel Festival 2027 · Amsterdam"
   },
   {
+    "name": "Baron",
+    "key": "baron",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "Baronhawk Poitier",
     "key": "baronhawkpoitier",
     "events": 1,
@@ -17392,16 +17842,6 @@
     "sample": "WIR Schwestern- Tanz die Einheit, Baby with Cecilia Tosh (Tresor Berli"
   },
   {
-    "name": "Berlin Bunny",
-    "key": "berlinbunny",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
     "name": "berlioz",
     "key": "berlioz",
     "events": 1,
@@ -17702,16 +18142,6 @@
     "sample": "Bus zur Army of Hardcore 2026 (Gabber, Hardcore, Uptempo) · Frankfurt"
   },
   {
-    "name": "Birds of Mind",
-    "key": "birdsofmind",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "RECAP FESTIVAL · El-Ghardaqa"
-  },
-  {
     "name": "Bisk",
     "key": "bisk",
     "events": 1,
@@ -17920,16 +18350,6 @@
     ],
     "onRA": true,
     "sample": "Outlook Origins 2027 · London"
-  },
-  {
-    "name": "BLZS",
-    "key": "blzs",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
   },
   {
     "name": "BNZN",
@@ -18160,16 +18580,6 @@
     ],
     "onRA": true,
     "sample": "KHIDI 中 NEW YEAR'S EVE · Tbilisi"
-  },
-  {
-    "name": "Boys' Shorts",
-    "key": "boysshorts",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Silvester Klubnacht · Berlin"
   },
   {
     "name": "bradeazy",
@@ -18449,7 +18859,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "DVS1 Wall of Sound - Saturday · New York"
+    "sample": "DVS1 Wall of Sound - Friday · New York"
   },
   {
     "name": "Bryn Avery",
@@ -18470,6 +18880,16 @@
     ],
     "onRA": true,
     "sample": "Beyond The Valley · Victoria"
+  },
+  {
+    "name": "BUBUCORE69",
+    "key": "bubucore69",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Only Fire, Reysha Rami (Live), Angel Money (DJ Set), flirty800, LIFE A"
   },
   {
     "name": "Bucalo",
@@ -18792,6 +19212,16 @@
     "sample": "Extended Clubnight · North Rhine-Westphalia"
   },
   {
+    "name": "Callosum",
+    "key": "callosum",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Only Fire, Reysha Rami (Live), Angel Money (DJ Set), flirty800, LIFE A"
+  },
+  {
     "name": "Callyy",
     "key": "callyy",
     "events": 1,
@@ -18859,7 +19289,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "Candy Cox",
@@ -19242,6 +19672,16 @@
     "sample": "Funky Express with Dennis Ferrer at Balagan · Rome"
   },
   {
+    "name": "Cesar Merveille",
+    "key": "cesarmerveille",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "ch1y0",
     "key": "ch1y0",
     "events": 1,
@@ -19249,7 +19689,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "THE ONE presents Steve Angello - PROGRESSIVE HOUSE / HOUSE - · Tokyo"
+    "sample": "ESSENCE - Anfisa Letyago - TECHNO - · Tokyo"
   },
   {
     "name": "Chanel Carmichael",
@@ -19400,6 +19840,16 @@
     ],
     "onRA": true,
     "sample": "Breakfast Club: The (Final) First Dance · Amsterdam"
+  },
+  {
+    "name": "Charmeine",
+    "key": "charmeine",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Chassol",
@@ -20309,7 +20759,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Signal NYE Weekender w Roman Flugel, Shonky, Binh, Or:la, Stella Zekri"
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Connor Tomoana",
@@ -20320,6 +20770,16 @@
     ],
     "onRA": true,
     "sample": "Sets & Sails 2026 · Auckland"
+  },
+  {
+    "name": "Connor Wrong",
+    "key": "connorwrong",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Conntex",
@@ -20892,16 +21352,6 @@
     "sample": "Merel Helderman b2b Tommy Chikara b2b Kyra Khaldi (all night) · Amster"
   },
   {
-    "name": "Dan Ghenacia",
-    "key": "danghenacia",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Fuse · Leeds"
-  },
-  {
     "name": "Dan Miyagishi",
     "key": "danmiyagishi",
     "events": 1,
@@ -21242,16 +21692,6 @@
     "sample": "Eminent with tINI · Bristol"
   },
   {
-    "name": "Daughter In Law",
-    "key": "daughterinlaw",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Wavy Eindhoven · Eindhoven"
-  },
-  {
     "name": "Dav",
     "key": "dav",
     "events": 1,
@@ -21310,6 +21750,16 @@
     ],
     "onRA": true,
     "sample": "S festival 2026 · Lyon"
+  },
+  {
+    "name": "David Berrie",
+    "key": "davidberrie",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "David Carretta",
@@ -21440,6 +21890,16 @@
     ],
     "onRA": true,
     "sample": "Soundscapes Zanzi VI · Zanzibar"
+  },
+  {
+    "name": "Dayna C",
+    "key": "daynac",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Dazee",
@@ -22539,7 +22999,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
+    "sample": "Zack Fox, DJ Delish, Venom Rei · New York"
   },
   {
     "name": "DJ Exit",
@@ -22859,7 +23319,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "dj peanut",
@@ -23259,7 +23719,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "DJ WIFI",
@@ -24179,7 +24639,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Eat Static",
@@ -24949,7 +25409,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "THE ONE presents Steve Angello - PROGRESSIVE HOUSE / HOUSE - · Tokyo"
+    "sample": "ESSENCE - Anfisa Letyago - TECHNO - · Tokyo"
   },
   {
     "name": "Erykah",
@@ -25192,14 +25652,14 @@
     "sample": "Outlook Origins 2027 · London"
   },
   {
-    "name": "Evian Christ",
-    "key": "evianchrist",
+    "name": "EVGHENIIA",
+    "key": "evgheniia",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "TranceParty:Rezolucja · London"
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Evie",
@@ -25270,16 +25730,6 @@
     ],
     "onRA": true,
     "sample": "Extrawelt (live) + Mathew Jonson (live) · Lisbon"
-  },
-  {
-    "name": "Eyesdice",
-    "key": "eyesdice",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Ezrela",
@@ -25669,7 +26119,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Feral",
@@ -25929,7 +26379,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "UNDERCITY presents ANNĒ & Sera J · Seoul"
+    "sample": "CORE #012 by UNDERCITY · Seoul"
   },
   {
     "name": "FLACCO",
@@ -26000,6 +26450,16 @@
     ],
     "onRA": true,
     "sample": "RECAP FESTIVAL · El-Ghardaqa"
+  },
+  {
+    "name": "flirty800",
+    "key": "flirty800",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Only Fire, Reysha Rami (Live), Angel Money (DJ Set), flirty800, LIFE A"
   },
   {
     "name": "FLKN",
@@ -26889,7 +27349,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Georgie Barr",
@@ -26960,6 +27420,16 @@
     ],
     "onRA": true,
     "sample": "AUDIODISE New Year's Day - 14:00-02:00 - 4 stages - 36 artists · Barce"
+  },
+  {
+    "name": "Gian-Paul",
+    "key": "gianpaul",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Gianmarco Gazzillo",
@@ -27070,6 +27540,16 @@
     ],
     "onRA": true,
     "sample": "A techno Christmas with Philippa Pacho · Rome"
+  },
+  {
+    "name": "Giorgio Maulini",
+    "key": "giorgiomaulini",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Giu Nunez",
@@ -27479,7 +27959,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Gumm",
@@ -27542,6 +28022,16 @@
     "sample": "MINT pres. PRADA2000, ZWILLING. x FRONSI (live) a.m · Munster"
   },
   {
+    "name": "Guti",
+    "key": "guti",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "Gutkind",
     "key": "gutkind",
     "events": 1,
@@ -27560,16 +28050,6 @@
     ],
     "onRA": true,
     "sample": "Sonder Festival 2027 · Melbourne"
-  },
-  {
-    "name": "Guy Gerber",
-    "key": "guygerber",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "SXM Festival 10TH YEAR ANNIVERSARY - MARCH 17-21, 2027 · St Martin"
   },
   {
     "name": "Guy Williams",
@@ -27849,7 +28329,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "UNDERCITY presents ANNĒ & Sera J · Seoul"
+    "sample": "CORE #012 by UNDERCITY · Seoul"
   },
   {
     "name": "Harley Ferris",
@@ -28030,6 +28510,16 @@
     ],
     "onRA": true,
     "sample": "Extended Clubnight · North Rhine-Westphalia"
+  },
+  {
+    "name": "Heimlich Knüller",
+    "key": "heimlichknuller",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Kater x Feel Festival · Berlin"
   },
   {
     "name": "Helen Sun",
@@ -28512,6 +29002,16 @@
     "sample": "Hospital30: Nijmegen · Nijmegen"
   },
   {
+    "name": "Hugo Esmeraldo",
+    "key": "hugoesmeraldo",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "HUJUS",
     "key": "hujus",
     "events": 1,
@@ -28932,16 +29432,6 @@
     "sample": "Les Enfants pres. Isaac Carter · Barcelona"
   },
   {
-    "name": "Industrial Romantico",
-    "key": "industrialromantico",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
     "name": "ines isla",
     "key": "inesisla",
     "events": 1,
@@ -29139,7 +29629,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "Irah",
@@ -29309,7 +29799,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Signal NYE Weekender w Roman Flugel, Shonky, Binh, Or:la, Stella Zekri"
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "JAAX",
@@ -29842,14 +30332,14 @@
     "sample": "Snowbombing 2027"
   },
   {
-    "name": "Jay Tripwire",
-    "key": "jaytripwire",
+    "name": "Jay Prouty",
+    "key": "jayprouty",
     "events": 1,
     "sources": [
       "ra"
     ],
     "onRA": true,
-    "sample": "Standard & Busted present: Jay Tripwire · Leeds"
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "JAYC",
@@ -30029,7 +30519,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "404: franck · Toronto"
+    "sample": "Morning Mass pres. 30 Years Of Music: The Experience Continues with Cr"
   },
   {
     "name": "Jerome Six",
@@ -30162,16 +30652,6 @@
     "sample": "Lanna Club presenta Warm up Showcase"
   },
   {
-    "name": "Jhobei",
-    "key": "jhobei",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "fabric: Daria Kolosova, BLANKA, Grant Dell, B.Love, Jhobei, Oliver.r, "
-  },
-  {
     "name": "JIA",
     "key": "jia",
     "events": 1,
@@ -30179,7 +30659,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "WORK presents 999999999 Invites: 999999999, Annika Wolfe, Boston 168 ["
+    "sample": "WORK presents: 999999999 [4 HR Set]. JIA, & Trovarsi [LIVE] · Los Ange"
   },
   {
     "name": "Jiggy Crack",
@@ -30679,7 +31159,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Cierre De Año + Under Club (Gascón 1040) · Buenos Aires"
+    "sample": "Jorge Ciccioli - Len Faki · Buenos Aires"
   },
   {
     "name": "Joris Delacroix",
@@ -31112,6 +31592,16 @@
     "sample": "Gottwood 2027 · West + Wales"
   },
   {
+    "name": "Junkie Kid",
+    "key": "junkiekid",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Unreal in Los Angeles · Los Angeles"
+  },
+  {
     "name": "JURI HOSHINO",
     "key": "jurihoshino",
     "events": 1,
@@ -31362,16 +31852,6 @@
     "sample": "The Library with MiNNA · Tokyo"
   },
   {
-    "name": "Kalabrese",
-    "key": "kalabrese",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Never Ever Ending Kauz · Zurich"
-  },
-  {
     "name": "Kali Malone",
     "key": "kalimalone",
     "events": 1,
@@ -31419,7 +31899,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "Kampire",
@@ -31910,16 +32390,6 @@
     ],
     "onRA": true,
     "sample": "Dekmantel Selectors 2027"
-  },
-  {
-    "name": "Kenny Larkin",
-    "key": "kennylarkin",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "DETROIT LOVE - Carl Craig B2B Seth Troxler (EXTENDED SET) · Paris"
   },
   {
     "name": "Kenya Arakama",
@@ -32872,16 +33342,6 @@
     "sample": "Pitch Music & Arts 2027 (SOLD OUT) · Melbourne"
   },
   {
-    "name": "KVGE",
-    "key": "kvge",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "404: franck · Toronto"
-  },
-  {
     "name": "KVLR",
     "key": "kvlr",
     "events": 1,
@@ -33322,6 +33782,16 @@
     "sample": "New Years Eve w/ Horse Meat Disco · Liverpool"
   },
   {
+    "name": "Laurel Halo",
+    "key": "laurelhalo",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
+  },
+  {
     "name": "laurele2n",
     "key": "laurele2n",
     "events": 1,
@@ -33380,6 +33850,16 @@
     ],
     "onRA": true,
     "sample": "RSO: NULL RESET — NYE 82HR WEEKENDER · Berlin"
+  },
+  {
+    "name": "Lazare",
+    "key": "lazare",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Lazarusman",
@@ -33652,6 +34132,16 @@
     "sample": "glubnacht pres. Sam Alfred & The Trip · Hamburg"
   },
   {
+    "name": "Lene Ma Rue",
+    "key": "lenemarue",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "New Years Eve @Carlswerk · Cologne"
+  },
+  {
     "name": "Leo Gretener",
     "key": "leogretener",
     "events": 1,
@@ -33850,16 +34340,6 @@
     ],
     "onRA": true,
     "sample": "Ồn Ào presents Oppidan (UK) - Sài Gòn · Ho Chi Minh City"
-  },
-  {
-    "name": "LILI",
-    "key": "lili",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Fuse · Leeds"
   },
   {
     "name": "Lilly Wolff",
@@ -34622,6 +35102,16 @@
     "sample": "Cadence: Technimatic, LSB & Slee-p · Washington Dc"
   },
   {
+    "name": "LSG (3)",
+    "key": "lsg3",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Unreal x Face 2 Face: KUKO All Day Long (SOLD OUT) · Cologne"
+  },
+  {
     "name": "Luana Schwengber",
     "key": "luanaschwengber",
     "events": 1,
@@ -35102,6 +35592,16 @@
     "sample": "BCCO x Disrupt · Bergen"
   },
   {
+    "name": "m.O.N.R.O.E.",
+    "key": "monroe",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
+  },
+  {
     "name": "M4RY",
     "key": "m4ry",
     "events": 1,
@@ -35242,6 +35742,16 @@
     "sample": "coconut concepts: X-MAS '26 · Bochum"
   },
   {
+    "name": "Madame Roche",
+    "key": "madameroche",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "Madman",
     "key": "madman",
     "events": 1,
@@ -35260,6 +35770,16 @@
     ],
     "onRA": true,
     "sample": "ReSolute presents: Priku + more · New York"
+  },
+  {
+    "name": "Madnax",
+    "key": "madnax",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Madson Carpenter",
@@ -36592,16 +37112,6 @@
     "sample": "CATEGORY Vol. 004: Decadence NYE · Los Angeles"
   },
   {
-    "name": "Massaï",
-    "key": "massai",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Dimensions Festival 2027 · London"
-  },
-  {
     "name": "Massane",
     "key": "massane",
     "events": 1,
@@ -36609,7 +37119,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "Masstive",
@@ -36832,16 +37342,6 @@
     "sample": "Golden Plains Nineteen · Melbourne"
   },
   {
-    "name": "Maurizio Schmitz",
-    "key": "maurizioschmitz",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "World League with Sven Väth · Munich"
-  },
-  {
     "name": "Mauzius",
     "key": "mauzius",
     "events": 1,
@@ -36939,7 +37439,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Signal NYE Weekender w Roman Flugel, Shonky, Binh, Or:la, Stella Zekri"
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Max Stern",
@@ -37519,7 +38019,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Micky Finn",
@@ -37590,16 +38090,6 @@
     ],
     "onRA": true,
     "sample": "STUDIO X METRICA 13th Anniversary · Malaga"
-  },
-  {
-    "name": "Miguelle",
-    "key": "miguelle",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Factory Basel (Friday) · Miami"
   },
   {
     "name": "Mihak",
@@ -38419,7 +38909,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
+    "sample": "Tresor invites Floorplan x FJAAK · Berlin"
   },
   {
     "name": "Moritz III",
@@ -38450,16 +38940,6 @@
     ],
     "onRA": true,
     "sample": "David Löhlein · Strasbourg"
-  },
-  {
-    "name": "Morva",
-    "key": "morva",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Mosai",
@@ -38620,6 +39100,16 @@
     ],
     "onRA": true,
     "sample": "Love International 2027"
+  },
+  {
+    "name": "Mr. Murray",
+    "key": "mrmurray",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Mr.Ciao",
@@ -38809,7 +39299,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "MYSS KETA",
@@ -38860,16 +39350,6 @@
     ],
     "onRA": true,
     "sample": "RECKLESS with DYEN / D-Fence / Stan Christ  · Aj Maastricht"
-  },
-  {
-    "name": "Nachtigaller",
-    "key": "nachtigaller",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "destroyed · Freiburg"
   },
   {
     "name": "Naďa",
@@ -39502,6 +39982,16 @@
     "sample": "Rio Hostel presents: Bonanza Festival 2027 · Magdalena"
   },
   {
+    "name": "Nicolas Duvoisin",
+    "key": "nicolasduvoisin",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "Nicolas Masseyeff",
     "key": "nicolasmasseyeff",
     "events": 1,
@@ -39782,16 +40272,6 @@
     "sample": "Notion in Tokyo · Tokyo"
   },
   {
-    "name": "No/ah",
-    "key": "noah",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "UNDERCITY presents ANNĒ & Sera J · Seoul"
-  },
-  {
     "name": "Noach",
     "key": "noach",
     "events": 1,
@@ -40050,16 +40530,6 @@
     ],
     "onRA": true,
     "sample": "Klank: Sam Paganini, JUWLZ, Notoir, Bermio · Antwerp"
-  },
-  {
-    "name": "Notre Dame",
-    "key": "notredame",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "RECAP FESTIVAL · El-Ghardaqa"
   },
   {
     "name": "Nótt",
@@ -40502,6 +40972,16 @@
     "sample": "Time and Space Festival · Morelos"
   },
   {
+    "name": "Olivia",
+    "key": "olivia",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "Olivia Mendez",
     "key": "oliviamendez",
     "events": 1,
@@ -40640,6 +41120,16 @@
     ],
     "onRA": true,
     "sample": "Horse Meat Disco + Onelia · Madrid"
+  },
+  {
+    "name": "Only Fire",
+    "key": "onlyfire",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Only Fire, Reysha Rami (Live), Angel Money (DJ Set), flirty800, LIFE A"
   },
   {
     "name": "Onokai",
@@ -40890,16 +41380,6 @@
     ],
     "onRA": true,
     "sample": "Clubnight - Agnes Stark, Markus Suckut, FJAAK, Ballett · North Rhine-W"
-  },
-  {
-    "name": "Pabels",
-    "key": "pabels",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "RAVE3000 FESTIVAL · Buenos Aires"
   },
   {
     "name": "Pablo Flor",
@@ -41782,6 +42262,16 @@
     "sample": "NEW YEARS EVE Ampere CLOSING with Dave Clarke, David Vunk, DTM Funk, P"
   },
   {
+    "name": "Pisano",
+    "key": "pisano",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
+  },
+  {
     "name": "Pitaya Soundsystem",
     "key": "pitayasoundsystem",
     "events": 1,
@@ -41859,7 +42349,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "playground tactics",
@@ -42252,16 +42742,6 @@
     "sample": "GALA '27 · London"
   },
   {
-    "name": "PSYKEDELIA",
-    "key": "psykedelia",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
     "name": "PucciKat",
     "key": "puccikat",
     "events": 1,
@@ -42569,7 +43049,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Rafa Siles",
@@ -42902,16 +43382,6 @@
     "sample": "Âme DJ '5 hours set', Patrice Bäumel all night long · London"
   },
   {
-    "name": "Reece Pritchard",
-    "key": "reecepritchard",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Tresor invites Richie Hawtin: MinusPlus · Berlin"
-  },
-  {
     "name": "Regal",
     "key": "regal",
     "events": 1,
@@ -42930,6 +43400,16 @@
     ],
     "onRA": true,
     "sample": "XTRUDE x SEXYRECS X OPUS · Berlin"
+  },
+  {
+    "name": "Regularfantasy",
+    "key": "regularfantasy",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Reiss",
@@ -42959,7 +43439,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "DVS1 Wall of Sound - Saturday · New York"
+    "sample": "DVS1 Wall of Sound - Friday · New York"
   },
   {
     "name": "Remove Me",
@@ -43082,6 +43562,16 @@
     "sample": "Gateway Festival 2026 · Melbourne"
   },
   {
+    "name": "Reysha Rami",
+    "key": "reysharami",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Only Fire, Reysha Rami (Live), Angel Money (DJ Set), flirty800, LIFE A"
+  },
+  {
     "name": "Rhadewa",
     "key": "rhadewa",
     "events": 1,
@@ -43190,6 +43680,16 @@
     ],
     "onRA": true,
     "sample": "Love International 2027"
+  },
+  {
+    "name": "Richey V",
+    "key": "richeyv",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "VISION with Fantasm, Richey V · Milan"
   },
   {
     "name": "Rick Wade",
@@ -43579,7 +44079,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Factory Basel (Friday) · Miami"
+    "sample": "Circoloco · Miami"
   },
   {
     "name": "Ronze",
@@ -44102,6 +44602,16 @@
     "sample": "NEW YEAR'S EVE - Techno Yard × Plan B Malmö · Malmo"
   },
   {
+    "name": "S.A.M.",
+    "key": "sam",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "fabric x 20yrs of Klockworks: Ben Klock B2B Ryan Elliott, Cassy, STERA"
+  },
+  {
     "name": "S.D.S",
     "key": "sds",
     "events": 1,
@@ -44582,16 +45092,6 @@
     "sample": "New Years Eve Extravaganza: Crazy P, Horse Meat Disco · London"
   },
   {
-    "name": "SATYS FYRE",
-    "key": "satysfyre",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Polyamor x SESH · Berlin"
-  },
-  {
     "name": "SAUD",
     "key": "saud",
     "events": 1,
@@ -44860,6 +45360,16 @@
     ],
     "onRA": true,
     "sample": "Clubnight - LOVEDANCIN', I'm in Love · North Rhine-Westphalia"
+  },
+  {
+    "name": "Sebastian Konrad",
+    "key": "sebastiankonrad",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Sebastian Mullaert",
@@ -45479,7 +45989,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "THE ONE presents Steve Angello - PROGRESSIVE HOUSE / HOUSE - · Tokyo"
+    "sample": "ESSENCE - Anfisa Letyago - TECHNO - · Tokyo"
   },
   {
     "name": "shimosoma",
@@ -45632,16 +46142,6 @@
     "sample": "Time and Space Festival · Morelos"
   },
   {
-    "name": "SHŪ (1)",
-    "key": "shu1",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
     "name": "Shubostar",
     "key": "shubostar",
     "events": 1,
@@ -45699,7 +46199,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Signal NYE Weekender w Roman Flugel, Shonky, Binh, Or:la, Stella Zekri"
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "SHXCXCHCXSH",
@@ -46010,6 +46510,16 @@
     ],
     "onRA": true,
     "sample": "RENAISSANCE Tulum NYE · Tulum"
+  },
+  {
+    "name": "Sirus Hood",
+    "key": "sirushood",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "SIS:DEM",
@@ -48052,26 +48562,6 @@
     "sample": "Pitch Music & Arts 2027 (SOLD OUT) · Melbourne"
   },
   {
-    "name": "Tania Kim",
-    "key": "taniakim",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
-    "name": "Tania Vulcano",
-    "key": "taniavulcano",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Loud-Contact x Trip - Xmas Edition with Ricardo Villalobos  · Barcelon"
-  },
-  {
     "name": "Tanison",
     "key": "tanison",
     "events": 1,
@@ -48342,6 +48832,16 @@
     "sample": "HARD SOLUTION with SUMMIT • MISS PEPPER • PHIESI&ABZOCKA • GENETekk • "
   },
   {
+    "name": "teletimmy",
+    "key": "teletimmy",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Unreal Monumental tour at World Club Dome · Frankfurt"
+  },
+  {
     "name": "Tenju",
     "key": "tenju",
     "events": 1,
@@ -48400,6 +48900,16 @@
     ],
     "onRA": true,
     "sample": "RED FOX x ROUND ABOUT w/ Terry Francis, Trixie & Dig This · London"
+  },
+  {
+    "name": "Thabo",
+    "key": "thabo",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Caprices Festival 2027 - 25th Edition · Gstaad"
   },
   {
     "name": "Thalo Santana",
@@ -49362,16 +49872,6 @@
     "sample": "Rave On Snow 2026 · Saalbach"
   },
   {
-    "name": "TONS",
-    "key": "tons",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Factory Basel (Friday) · Miami"
-  },
-  {
     "name": "Tony H",
     "key": "tonyh",
     "events": 1,
@@ -49490,6 +49990,16 @@
     ],
     "onRA": true,
     "sample": "Closer #120 Amelia /// Setaoc Mass - Phil Berg - Toru Ikemoto - Taucet"
+  },
+  {
+    "name": "Torus",
+    "key": "torus",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Solstice Festival 2027 · Helsinki"
   },
   {
     "name": "TOSHI",
@@ -49639,7 +50149,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "WORK presents 999999999 Invites: 999999999, Annika Wolfe, Boston 168 ["
+    "sample": "WORK presents: 999999999 [4 HR Set]. JIA, & Trovarsi [LIVE] · Los Ange"
   },
   {
     "name": "TROXY",
@@ -49859,7 +50369,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "UNAI",
@@ -50159,7 +50669,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "VANNA",
@@ -50682,6 +51192,16 @@
     "sample": "Polyamor x SESH · Berlin"
   },
   {
+    "name": "Vivian Wang",
+    "key": "vivianwang",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": true,
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
+  },
+  {
     "name": "Viviana Casanova",
     "key": "vivianacasanova",
     "events": 1,
@@ -50902,16 +51422,6 @@
     "sample": "Digital X Kepler Presents: Contact · Newcastle"
   },
   {
-    "name": "Waldo",
-    "key": "waldo",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
     "name": "Wally Lopez",
     "key": "wallylopez",
     "events": 1,
@@ -50919,7 +51429,7 @@
       "ra"
     ],
     "onRA": true,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "WAN.1",
@@ -51692,16 +52202,6 @@
     "sample": "Igloofest MTL #5: [COMPLET / SOLD OUT] KETTAMA · Montreal"
   },
   {
-    "name": "Younger Than Me",
-    "key": "youngerthanme",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
     "name": "Youngsta",
     "key": "youngsta",
     "events": 1,
@@ -51942,16 +52442,6 @@
     "sample": "Igloofest MTL #2: James Hype · Montreal"
   },
   {
-    "name": "Zack Fox",
-    "key": "zackfox",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
-  },
-  {
     "name": "zacky",
     "key": "zacky",
     "events": 1,
@@ -52032,16 +52522,6 @@
     "sample": "GOP TUN FESTIVAL 2027 · Sao Paulo"
   },
   {
-    "name": "Zenyee",
-    "key": "zenyee",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
-  },
-  {
     "name": "Zephyr (2)",
     "key": "zephyr2",
     "events": 1,
@@ -52080,16 +52560,6 @@
     ],
     "onRA": true,
     "sample": "David Löhlein · Strasbourg"
-  },
-  {
-    "name": "ZHAZHA WANG",
-    "key": "zhazhawang",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": true,
-    "sample": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦) · Mi"
   },
   {
     "name": "Ziggy",
@@ -52360,7 +52830,7 @@
       "ra"
     ],
     "onRA": false,
-    "sample": "VETA III / Veta Festival 2027"
+    "sample": "Closer #120 Amelia /// Setaoc Mass - Phil Berg - Toru Ikemoto - Taucet"
   },
   {
     "name": "Aiden",
@@ -52390,7 +52860,17 @@
       "ra"
     ],
     "onRA": false,
-    "sample": "Zack Fox, NIGELTHREETIMES, Cosmo · New York"
+    "sample": "Brixton Disco Festival 2027 · London"
+  },
+  {
+    "name": "O.B.I.",
+    "key": "obi",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": false,
+    "sample": "VERKNIPT Festival 2027 · Eindhoven"
   },
   {
     "name": "Victor",
@@ -52401,6 +52881,16 @@
     ],
     "onRA": false,
     "sample": "Geburtstags Klubnacht · Berlin"
+  },
+  {
+    "name": "VIL",
+    "key": "vil",
+    "events": 3,
+    "sources": [
+      "ra"
+    ],
+    "onRA": false,
+    "sample": "Extended Clubnight · North Rhine-Westphalia"
   },
   {
     "name": "Aline",
@@ -52533,16 +53023,6 @@
     "sample": "VERKNIPT Festival 2027 · Eindhoven"
   },
   {
-    "name": "O.B.I.",
-    "key": "obi",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": false,
-    "sample": "VERKNIPT Festival 2027 · Eindhoven"
-  },
-  {
     "name": "Olita",
     "key": "olita",
     "events": 2,
@@ -52581,16 +53061,6 @@
     ],
     "onRA": false,
     "sample": "Geburtstags Klubnacht · Berlin"
-  },
-  {
-    "name": "VIL",
-    "key": "vil",
-    "events": 2,
-    "sources": [
-      "ra"
-    ],
-    "onRA": false,
-    "sample": "Extended Clubnight · North Rhine-Westphalia"
   },
   {
     "name": "A K",
@@ -52733,6 +53203,16 @@
     "sample": "Sachsentrance Abriss Ski Tour 2027"
   },
   {
+    "name": "BILLY",
+    "key": "billy",
+    "events": 1,
+    "sources": [
+      "ra"
+    ],
+    "onRA": false,
+    "sample": "Unreal in Belgium · Antwerp"
+  },
+  {
     "name": "BINA",
     "key": "bina",
     "events": 1,
@@ -52850,7 +53330,7 @@
       "ra"
     ],
     "onRA": false,
-    "sample": "Signal NYE Weekender w Roman Flugel, Shonky, Binh, Or:la, Stella Zekri"
+    "sample": "Signal NYE w Roman Flügel, Laurel Halo, Shonky, Binh, Or:la, Stella Ze"
   },
   {
     "name": "Eli",
@@ -52970,7 +53450,7 @@
       "ra"
     ],
     "onRA": false,
-    "sample": "MATINAL - LOOP NYD Festival · Madrid"
+    "sample": "LOOP NYD FESTIVAL 2027 · Madrid"
   },
   {
     "name": "Goody",
@@ -53310,17 +53790,7 @@
       "ra"
     ],
     "onRA": false,
-    "sample": "Temper Festival 2026 - Coupon Code 'RAVEFAM' · San Diego"
-  },
-  {
-    "name": "Páula",
-    "key": "paula",
-    "events": 1,
-    "sources": [
-      "ra"
-    ],
-    "onRA": false,
-    "sample": "New Perspective: Jean Tonique, Anish Kumar, Páula (PPJ) · Paris"
+    "sample": "Proper NYE 26/27 · San Diego"
   },
   {
     "name": "Phobia",

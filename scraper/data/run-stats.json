@@ -1,32 +1,32 @@
 {
   "festivals": {
     "added": [],
-    "candidates": 135
+    "candidates": 144
   },
   "dedupe": {
-    "generated": "2026-12-04T14:15:13.136Z",
+    "generated": "2026-12-04T16:27:50.436Z",
     "likelyErrors": 16,
     "possibleDoubleHeaders": 146,
-    "ignoredFestival": 540,
+    "ignoredFestival": 547,
     "fragmentsMerged": 7,
     "keepersMerged": 737,
-    "rowsDeleted": 1823
+    "rowsDeleted": 1673
   },
   "validate": {
-    "generated": "2026-12-04T14:16:23.176Z",
-    "future": 4527,
+    "generated": "2026-12-04T16:28:44.586Z",
+    "future": 4705,
     "cityCanonicalized": 0,
     "cityFromVenue": 0,
     "countryFilled": 0,
     "hubCountryFixed": 0,
     "djListsCleaned": 0,
-    "droppedNoGeo": 78,
+    "droppedNoGeo": 79,
     "droppedDate": 2,
     "droppedLegacyWebsite": 0,
     "blocked": 1,
     "namesakeDropped": 0,
-    "namesakeReview": 239,
-    "dropped": 81,
+    "namesakeReview": 259,
+    "dropped": 82,
     "geoFlags": {
       "hubMismatch": [],
       "hubMismatchCount": 0,
@@ -34,7 +34,7 @@
         {
           "city": "Birmingham",
           "countries": [
-            "United Kingdom (18)",
+            "United Kingdom (19)",
             "United States (1)"
           ]
         },
@@ -92,102 +92,6 @@
     },
     "droppedSamples": [
       {
-        "name": "Tignes Unlimited - Charlotte de Witte",
-        "date": "2027-04-02",
-        "source": "ra",
-        "source_id": "ra_2599460"
-      },
-      {
-        "name": "Galactica Ferrara with Holy Priest, Luca Agnelli, elMefti, KAAI, Mattia Trani, Noyse",
-        "date": "2026-12-19",
-        "source": "ra",
-        "source_id": "ra_2577444"
-      },
-      {
-        "name": "Lost Village 2027",
-        "date": "2027-08-26",
-        "source": "ra",
-        "source_id": "ra_2586281"
-      },
-      {
-        "name": "Electronest",
-        "date": "2026-12-05",
-        "source": "ra",
-        "source_id": "ra_2549805"
-      },
-      {
-        "name": "CRŪ x La Mirona - Act 3: DVS1",
-        "date": "2026-12-04",
-        "source": "ra",
-        "source_id": "ra_2579916"
-      },
-      {
-        "name": "VETA III / Veta Festival 2027",
-        "date": "2027-07-02",
-        "source": "ra",
-        "source_id": "ra_2476077"
-      },
-      {
-        "name": "Lanna Club presenta Warm up Showcase",
-        "date": "2026-12-18",
-        "source": "ra",
-        "source_id": "ra_2576926"
-      },
-      {
-        "name": "ElektrAV 27",
-        "date": "2027-02-19",
-        "source": "ra",
-        "source_id": "ra_2589077"
-      },
-      {
-        "name": "DYSTOPIA SAINT ÉTIENNE",
-        "date": "2026-12-04",
-        "source": "ra",
-        "source_id": "ra_2505910"
-      },
-      {
-        "name": "Apetak - Quelza, Kastil",
-        "date": "2026-12-07",
-        "source": "ra",
-        "source_id": "ra_2580534"
-      },
-      {
-        "name": "DARK ROOM ",
-        "date": "2026-12-07",
-        "source": "ra",
-        "source_id": "ra_2573466"
-      },
-      {
-        "name": "Technoseven Festival",
-        "date": "2027-06-18",
-        "source": "ra",
-        "source_id": "ra_2577171"
-      },
-      {
-        "name": "DARK ROOM W/ In Verruf",
-        "date": "2026-12-11",
-        "source": "ra",
-        "source_id": "ra_2573483"
-      },
-      {
-        "name": "Wololo Sound pres. Regal & Nuke",
-        "date": "2026-12-19",
-        "source": "ra",
-        "source_id": "ra_2573940"
-      },
-      {
-        "name": "DISCOEXTRAVAGANZA",
-        "date": "2026-12-25",
-        "source": "ra",
-        "source_id": "ra_2565402"
-      },
-      {
-        "name": "Full Send presents Emily Nash",
-        "date": "2026-12-23",
-        "source": "ra",
-        "source_id": "ra_2570438"
-      },
-      {
         "name": "EDC Thailand 2026",
         "date": "2026-12-18",
         "source": "ra",
@@ -200,6 +104,12 @@
         "source_id": "ra_2577505"
       },
       {
+        "name": "Tignes Unlimited - Charlotte de Witte",
+        "date": "2027-04-02",
+        "source": "ra",
+        "source_id": "ra_2599460"
+      },
+      {
         "name": "ALLMusicParties Diciembre 2026",
         "date": "2026-12-21",
         "source": "ra",
@@ -210,41 +120,127 @@
         "date": "2026-12-11",
         "source": "ra",
         "source_id": "ra_2525388"
+      },
+      {
+        "name": "La Huaka 2027",
+        "date": "2027-01-09",
+        "source": "ra",
+        "source_id": "ra_2569974"
+      },
+      {
+        "name": "Mochakk - Reveillon Spettacolo 2027, P12 Florianópolis",
+        "date": "2026-12-31",
+        "source": "ra",
+        "source_id": "ra_2525398"
+      },
+      {
+        "name": "Amelie Lens",
+        "date": "2027-04-10",
+        "source": "ra",
+        "source_id": "ra_2594584"
+      },
+      {
+        "name": "Wonderworld",
+        "date": "2027-03-06",
+        "source": "ra",
+        "source_id": "ra_2598050"
+      },
+      {
+        "name": "Marco Carola B2B Dennis Cruz - Open Park, Punta del Este - ALLMusicParties",
+        "date": "2027-01-02",
+        "source": "ra",
+        "source_id": "ra_2489895"
+      },
+      {
+        "name": "Miss Monique y Juan Hansen - Open Park, Punta del Este - ALLMusicParties",
+        "date": "2027-01-04",
+        "source": "ra",
+        "source_id": "ra_2557230"
+      },
+      {
+        "name": "THE 5TH ELEMENT FESTIVAL",
+        "date": "2027-01-07",
+        "source": "ra",
+        "source_id": "ra_2555803"
+      },
+      {
+        "name": "Wade - La Estación Sunset, Córdoba - ALLMusicParties",
+        "date": "2026-12-06",
+        "source": "ra",
+        "source_id": "ra_2534518"
+      },
+      {
+        "name": "DON'T LET DADY KNOW PERÚ",
+        "date": "2026-12-19",
+        "source": "ra",
+        "source_id": "ra_2570099"
+      },
+      {
+        "name": "Hibernation Festival Andorra",
+        "date": "2027-03-19",
+        "source": "ra",
+        "source_id": "ra_2563150"
+      },
+      {
+        "name": "Above & Beyond PRESENTS ANJUNABEATS WAREHOUSE - SINGAPORE 2026",
+        "date": "2026-12-05",
+        "source": "ra",
+        "source_id": "ra_2562537"
+      },
+      {
+        "name": "Vastion pres. Argy",
+        "date": "2026-12-04",
+        "source": "ra",
+        "source_id": "ra_2570083"
+      },
+      {
+        "name": "Vastion pres. ANOTR",
+        "date": "2026-12-08",
+        "source": "ra",
+        "source_id": "ra_2570089"
+      },
+      {
+        "name": "Franky Rizardo - La Fábrica, Córdoba - ALLMusicParties",
+        "date": "2026-12-07",
+        "source": "ra",
+        "source_id": "ra_2443715"
+      },
+      {
+        "name": "Flow Lima",
+        "date": "2026-12-12",
+        "source": "ra",
+        "source_id": "ra_2569964"
       }
     ]
   },
   "purge": {
-    "generated": "2026-12-04T14:28:28.838Z",
+    "generated": "2026-12-04T16:32:58.554Z",
     "cutoff": "2026-11-26",
     "retentionDays": 8,
-    "deleted": 28,
-    "orphanSavedEvents": {
-      "status": "ok",
-      "found": 0,
-      "deleted": 0
-    }
+    "deleted": 0
   },
   "namesake": {
-    "generated": "2026-12-04T14:16:23.176Z",
+    "generated": "2026-12-04T16:28:44.586Z",
     "rules": [],
     "allowListed": 0,
     "droppedCount": 0,
     "dropped": [],
-    "reviewCount": 239,
+    "reviewCount": 259,
     "review": [
       {
-        "source_id": "diplo_2026_12_04_universidad_sim_n_bol_var",
-        "name": "Diplo @ Universidad Simón Bolívar",
-        "dj": "Diplo",
-        "venue": "Universidad Simón Bolívar",
-        "city": "Caracas",
-        "country": "Venezuela",
-        "date": "2026-12-04",
-        "ticket_url": "https://www.songkick.com/festivals/3272088-cusica-fest/id/43297274-cusica-fest-2026?utm_medium=organic&utm_source=microformat",
+        "source_id": "sk_43015877",
+        "name": "Rossi @ Kulturzentrum Pavillon",
+        "dj": "Rossi.",
+        "venue": "Kulturzentrum Pavillon",
+        "city": "Hannover",
+        "country": "Germany",
+        "date": "2026-12-12",
+        "ticket_url": "https://www.songkick.com/concerts/43015877-krajenski-at-kulturzentrum-pavillon?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
           "one-word name (common-name collision risk)",
+          "same DJ listed in another country the same day",
           "same DJ listed in another country the next day"
         ]
       },
@@ -257,6 +253,23 @@
         "country": "United States",
         "date": "2026-12-12",
         "ticket_url": "https://www.songkick.com/concerts/43490108-rossi-at-church?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)",
+          "same DJ listed in another country the same day",
+          "same DJ listed in another country the next day"
+        ]
+      },
+      {
+        "source_id": "diplo_2026_12_04_universidad_sim_n_bol_var",
+        "name": "Diplo @ Universidad Simón Bolívar",
+        "dj": "Diplo",
+        "venue": "Universidad Simón Bolívar",
+        "city": "Caracas",
+        "country": "Venezuela",
+        "date": "2026-12-04",
+        "ticket_url": "https://www.songkick.com/festivals/3272088-cusica-fest/id/43297274-cusica-fest-2026?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
@@ -439,21 +452,6 @@
         "country": "Germany",
         "date": "2027-02-14",
         "ticket_url": "https://www.songkick.com/concerts/43256703-luciano-at-kultur-and-festspielhaus-wittenberge?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
-        ]
-      },
-      {
-        "source_id": "sk_43478409",
-        "name": "ASCO @ Gran Teatro Geox",
-        "dj": "ASCO",
-        "venue": "Gran Teatro Geox",
-        "city": "Padua",
-        "country": "Italy",
-        "date": "2027-03-26",
-        "ticket_url": "https://www.songkick.com/concerts/43478409-asco-at-gran-teatro-geox?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",

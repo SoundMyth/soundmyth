@@ -1872,5 +1872,113 @@
     "status": "pending",
     "reason": "DB festival-like title; needs review",
     "first_seen": "2026-12-04"
+  },
+  {
+    "key": "sxm festival 10th year anniversary",
+    "name": "SXM Festival 10TH YEAR ANNIVERSARY",
+    "city": "St Martin",
+    "country": "Saint Martin",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 15,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "key": "recap festival",
+    "name": "Recap Festival",
+    "city": "El-Ghardaqa",
+    "country": "Egypt",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 7,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "key": "dekmantel festival",
+    "name": "Dekmantel Festival",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 4,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "key": "teknbass indoor festival",
+    "name": "Teknbass Indoor Festival",
+    "city": "Liege",
+    "country": "Belgium",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 2,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "key": "the unlimited festival",
+    "name": "The Unlimited Festival",
+    "city": "Chamonix",
+    "country": "France",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 2,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "key": "eelke kleijn tulum beach festival by chronicles",
+    "name": "Eelke Kleijn · Tulum Beach Festival by Chronicles",
+    "city": "Tulum",
+    "country": "Mexico",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 1,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "key": "sola festival",
+    "name": "Sola Festival",
+    "city": "Matara",
+    "country": "Sri Lanka",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 1,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "key": "unkonscious festival",
+    "name": "UnKonscious Festival",
+    "city": "Sattahip",
+    "country": "Thailand",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 1,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "key": "cy n festival",
+    "name": "CYØN Festival",
+    "city": "Paphos",
+    "country": "Cyprus",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 1,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-04"
   }
 ]

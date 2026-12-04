@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T14:11:40.934Z",
+  "generated": "2026-12-04T16:22:55.860Z",
   "likelyErrors": 16,
   "possibleDoubleHeaders": 146,
-  "ignoredFestival": 540,
+  "ignoredFestival": 547,
   "conflicts": [
     {
       "category": "likely-error",
@@ -128,7 +128,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43353780-rossi-at-concourse-project?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 258490,
+        "id": 264970,
         "source_id": "sk_43060452",
         "name": "Rossi @ Kulturzentrum Pavillon",
         "venue": "Kulturzentrum Pavillon",
@@ -155,7 +155,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43490108-rossi-at-church?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 258491,
+        "id": 264971,
         "source_id": "sk_43015877",
         "name": "Rossi @ Kulturzentrum Pavillon",
         "venue": "Kulturzentrum Pavillon",
@@ -209,7 +209,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43536836-horse-meat-disco-at-tbd?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 259384,
+        "id": 265867,
         "source_id": "sk_43522876",
         "name": "Horse Meat Disco @ Outernet",
         "venue": "Outernet",
@@ -236,7 +236,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43536836-horse-meat-disco-at-tbd?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 259385,
+        "id": 265868,
         "source_id": "sk_43525271",
         "name": "Horse Meat Disco @ The Baltic Market",
         "venue": "The Baltic Market",
@@ -414,7 +414,7 @@
       "dj": "Tame Impala",
       "date": "2027-06-02",
       "a": {
-        "id": 261718,
+        "id": 268206,
         "source_id": "ra_2519577",
         "name": "Tame Impala",
         "venue": "Accor Arena",
@@ -425,7 +425,7 @@
         "ticket_url": "https://ra.co/events/2519577"
       },
       "b": {
-        "id": 258533,
+        "id": 265013,
         "source_id": "sk_43380485",
         "name": "Tame Impala @ The O2",
         "venue": "The O2",
@@ -441,7 +441,7 @@
       "dj": "Franky Rizardo",
       "date": "2026-12-04",
       "a": {
-        "id": 257334,
+        "id": 263813,
         "source_id": "sk_43548752",
         "name": "Franky Rizardo @ Club Space",
         "venue": "Club Space",
@@ -695,7 +695,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43374997-andy-c-at-unit-13?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 257937,
+        "id": 264416,
         "source_id": "sk_43466401",
         "name": "Andy C @ XOYO",
         "venue": "XOYO",
@@ -792,7 +792,7 @@
       "dj": "GUDFELLA",
       "date": "2026-12-05",
       "a": {
-        "id": 258941,
+        "id": 265421,
         "source_id": "sk_43479757",
         "name": "GUDFELLA @ Virginia Key Beach Park",
         "venue": "Virginia Key Beach Park",
@@ -803,7 +803,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43479757-gudfella-at-virginia-key-beach-park?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 258942,
+        "id": 265422,
         "source_id": "sk_43540035",
         "name": "GUDFELLA @ National Hotel",
         "venue": "National Hotel",
@@ -857,7 +857,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43514475-locklead-at-sawmills?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 259277,
+        "id": 265759,
         "source_id": "sk_43395245",
         "name": "Locklead @ Invisible Wind Factory",
         "venue": "Invisible Wind Factory",
@@ -911,7 +911,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43386217-morgan-seatree-at-unit-nine?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 259408,
+        "id": 265891,
         "source_id": "sk_43401078",
         "name": "Morgan Seatree @ Blackstone Street Warehouse",
         "venue": "Blackstone Street Warehouse",
@@ -981,7 +981,7 @@
       "dj": "VTSS",
       "date": "2026-12-05",
       "a": {
-        "id": 261351,
+        "id": 267836,
         "source_id": "ra_2512036",
         "name": "VTSS Melbourne",
         "venue": "Preston Warehouse",
@@ -992,7 +992,7 @@
         "ticket_url": "https://ra.co/events/2512036"
       },
       "b": {
-        "id": 258283,
+        "id": 264763,
         "source_id": "sk_43408166",
         "name": "VTSS @ 32 Chifley Dr",
         "venue": "32 Chifley Dr",
@@ -1802,7 +1802,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43457291-max-dean-at-lab11?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 257412,
+        "id": 263891,
         "source_id": "sk_43528667",
         "name": "Max Dean @ Mint Xl",
         "venue": "Mint Xl",
@@ -1856,7 +1856,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43531201-ben-hemsley-at-live-house?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 257511,
+        "id": 263990,
         "source_id": "sk_43531202",
         "name": "Ben Hemsley @ Liquid Room",
         "venue": "Liquid Room",
@@ -1964,7 +1964,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43453819-dusky-at-waves-towradgi-beach-hotel?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 259871,
+        "id": 266355,
         "source_id": "sk_43295351",
         "name": "Dusky @ Selinas",
         "venue": "Selinas",
@@ -1991,7 +1991,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43405524-dusky-at-huskisson-hotel?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 259871,
+        "id": 266355,
         "source_id": "sk_43295351",
         "name": "Dusky @ Selinas",
         "venue": "Selinas",
@@ -2099,7 +2099,7 @@
         "ticket_url": "https://ra.co/events/2528206"
       },
       "b": {
-        "id": 259871,
+        "id": 266355,
         "source_id": "sk_43295351",
         "name": "Dusky @ Selinas",
         "venue": "Selinas",
@@ -2169,7 +2169,7 @@
       "dj": "Horse Meat Disco",
       "date": "2026-12-31",
       "a": {
-        "id": 259384,
+        "id": 265867,
         "source_id": "sk_43522876",
         "name": "Horse Meat Disco @ Outernet",
         "venue": "Outernet",
@@ -2180,7 +2180,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43522876-crazy-p-at-outernet?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 259385,
+        "id": 265868,
         "source_id": "sk_43525271",
         "name": "Horse Meat Disco @ The Baltic Market",
         "venue": "The Baltic Market",
@@ -2223,7 +2223,7 @@
       "dj": "Lowsteppa",
       "date": "2026-12-31",
       "a": {
-        "id": 257750,
+        "id": 264229,
         "source_id": "sk_43531185",
         "name": "Low Steppa @ OVO Arena",
         "venue": "OVO Arena",
@@ -2234,7 +2234,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43531185-basement-jaxx-at-ovo-arena?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 257751,
+        "id": 264230,
         "source_id": "sk_43428383",
         "name": "Low Steppa @ Depot Mayfield",
         "venue": "Depot Mayfield",
@@ -2396,7 +2396,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43418832-richie-hawtin-at-diverbosc?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 257893,
+        "id": 264371,
         "source_id": "sk_43393349",
         "name": "Richie Hawtin @ OUTPUT",
         "venue": "OUTPUT",
@@ -3152,7 +3152,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43521615-skream-at-digital?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 258210,
+        "id": 264702,
         "source_id": "sk_43524513",
         "name": "Skream @ Mint Xl",
         "venue": "Mint Xl",
@@ -3449,7 +3449,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43545109-kream-at-level-one?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 257587,
+        "id": 264066,
         "source_id": "sk_43474201",
         "name": "KREAM @ Level 1, Cannonball Arts",
         "venue": "Level 1, Cannonball Arts",
@@ -3989,7 +3989,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43502056-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 256838,
+        "id": 263316,
         "source_id": "sk_43526693",
         "name": "John Summit @ Big Sky Events Arena",
         "venue": "Big Sky Events Arena",
@@ -4032,7 +4032,7 @@
       "dj": "John Summit",
       "date": "2027-03-14",
       "a": {
-        "id": 256839,
+        "id": 263317,
         "source_id": "sk_43502057",
         "name": "John Summit @ Big Sky Events Arena",
         "venue": "Big Sky Events Arena",
@@ -4043,7 +4043,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43502057-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 256840,
+        "id": 263318,
         "source_id": "sk_43526699",
         "name": "John Summit @ Big Sky Events Arena",
         "venue": "Big Sky Events Arena",
@@ -4124,7 +4124,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43543488-marsh-at-origin-boutique-nightclub?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 257801,
+        "id": 264280,
         "source_id": "sk_43522004",
         "name": "Marsh @ Origin",
         "venue": "Origin",
@@ -4232,7 +4232,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43462918-calvin-harris-at-moody-center?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 256738,
+        "id": 263215,
         "source_id": "sk_43531277",
         "name": "Calvin Harris @ Ariat Arena",
         "venue": "Ariat Arena",
@@ -4340,7 +4340,7 @@
         "ticket_url": "https://ra.co/events/2572399"
       },
       "b": {
-        "id": 257884,
+        "id": 264364,
         "source_id": "sk_43491031",
         "name": "Bicep @ Old Royal Naval College",
         "venue": "Old Royal Naval College",

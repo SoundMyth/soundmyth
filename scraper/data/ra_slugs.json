@@ -1,6 +1,802 @@
 {
+ "22bullets": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "aboveandbeyond": {
+  "slug": "above-beyond",
+  "checked": "2026-12-04"
+ },
+ "acraze": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "ahee": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "aksports": {
+  "slug": "aksports",
+  "checked": "2026-12-04"
+ },
+ "alanshirahama": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "alanwalker": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "alexmorph": {
+  "slug": "alexm.o.r.p.h.",
+  "checked": "2026-12-04"
+ },
+ "alisonwonderland": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "alleycvt": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "alyandfila": {
+  "slug": "alyfila",
+  "checked": "2026-12-04"
+ },
+ "alyciabezgo": {
+  "slug": "alyciabezgo-2",
+  "checked": "2026-12-04"
+ },
+ "amc": {
+  "slug": "a.m.c.",
+  "checked": "2026-12-04"
+ },
+ "amplify": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "amprsandnd": {
+  "slug": "amprsnd",
+  "checked": "2026-12-04"
+ },
+ "andme": {
+  "slug": "me",
+  "checked": "2026-12-04"
+ },
+ "andreacasta": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "anna": {
+  "slug": "djanna",
+  "checked": "2026-12-04"
+ },
+ "aryue": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "asys": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "avacrown": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "ayybo": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "bambis": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "beauz": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "bennicky": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "bhakshar": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "biscuits": {
+  "slug": "biscuits",
+  "checked": "2026-12-04"
+ },
+ "bjones": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "blashaandallatt": {
+  "slug": "blashaallatt",
+  "checked": "2026-12-04"
+ },
+ "blk": {
+  "slug": "blk.",
+  "checked": "2026-12-04"
+ },
+ "blove": {
+  "slug": "b-love",
+  "checked": "2026-12-04"
+ },
+ "blr": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "breathecarolina": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "btsm": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "camoandkrooked": {
+  "slug": "camokrooked",
+  "checked": "2026-12-04"
+ },
+ "carta": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "chapterandverse": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "chaseandstatus": {
+  "slug": "chasestatus",
+  "checked": "2026-12-04"
+ },
+ "chrisstussy": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "cid": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "dart": {
+  "slug": "dart-ie",
+  "checked": "2026-12-04"
+ },
+ "davidforbes": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "dblockandstefan": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "deborahdelucah": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "deezl": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "devault": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "dimitrivegasandlikemike": {
+  "slug": "dimitrivegaslikemike",
+  "checked": "2026-12-04"
+ },
+ "dionmaas": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "discolines": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "djbliss": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "djdiesel": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "djhell": {
+  "slug": "hell",
+  "checked": "2026-12-04"
+ },
+ "djnifra": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "dod": {
+  "slug": "d.o.d.",
+  "checked": "2026-12-04"
+ },
+ "dubdogz": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "dubvision": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "eboo": {
+  "slug": "e-boo",
+  "checked": "2026-12-04"
+ },
+ "eliandfur": {
+  "slug": "elifur",
+  "checked": "2026-12-04"
+ },
+ "eximinds": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "fahlberg": {
+  "slug": "fahlberg-se",
+  "checked": "2026-12-04"
+ },
+ "faustix": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "fisher": {
+  "slug": "fisheroz",
+  "checked": "2026-12-04"
+ },
+ "gabryponte": {
+  "slug": "gabryponte-uk",
+  "checked": "2026-12-04"
+ },
+ "goodboys": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "gregbr": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "griz": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "gudfella": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "halo": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "hamishandtoby": {
+  "slug": "hamishtoby",
+  "checked": "2026-12-04"
+ },
+ "hdude": {
+  "slug": "hidude",
+  "checked": "2026-12-04"
+ },
+ "hills": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
  "hilo": {
   "slug": "hi-lo",
+  "checked": "2026-12-04"
+ },
+ "illenium": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "isoxo": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "jameshype": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "jaxjones": {
+  "slug": "jaxjones-uk",
+  "checked": "2026-12-04"
+ },
+ "jessicaaudiffred": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "joelcorry": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "johnnewman": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "joshwa": {
+  "slug": "joshwauk",
+  "checked": "2026-12-04"
+ },
+ "juicym": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "juliananthony": {
+  "slug": "juliananthonynl",
+  "checked": "2026-12-04"
+ },
+ "julianjordan": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "kaka": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "keinemusik": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "knock2": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "kuko": {
+  "slug": "kuko-de",
+  "checked": "2026-12-04"
+ },
+ "kura": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "laidlaw": {
+  "slug": "laidlaw-uk",
+  "checked": "2026-12-04"
+ },
+ "leshuuk": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "letwins": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "lieks": {
+  "slug": "lieks-ams",
+  "checked": "2026-12-04"
+ },
+ "lillouis": {
+  "slug": "lil-louis",
+  "checked": "2026-12-04"
+ },
+ "linney": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "liu": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "lizzywang": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "lostfrequencies": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "lprhythm": {
+  "slug": "l.p.rhythm",
+  "checked": "2026-12-04"
+ },
+ "lucasandsteve": {
+  "slug": "lucassteve",
+  "checked": "2026-12-04"
+ },
+ "lucatesta": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "lukedean": {
+  "slug": "lukedean_",
+  "checked": "2026-12-04"
+ },
+ "luukvandijk": {
+  "slug": "luukvandijk-nl",
+  "checked": "2026-12-04"
+ },
+ "lyny": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mairee": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "majorlazer": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mareena": {
+  "slug": "mareena_sonderbar",
+  "checked": "2026-12-04"
+ },
+ "marianabo": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mariejulie": {
+  "slug": "marie-julie",
+  "checked": "2026-12-04"
+ },
+ "marksherry": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mart": {
+  "slug": "mar-t",
+  "checked": "2026-12-04"
+ },
+ "matisseandsadko": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mattn": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mcrt": {
+  "slug": "mcr-t",
+  "checked": "2026-12-04"
+ },
+ "metodihristov": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mhigh": {
+  "slug": "m-high",
+  "checked": "2026-12-04"
+ },
+ "michaela": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mikewilliams": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "minna": {
+  "slug": "minna-2",
+  "checked": "2026-12-04"
+ },
+ "missk8": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mk": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mph": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "mrpig": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "msmada": {
+  "slug": "ms.mada",
+  "checked": "2026-12-04"
+ },
+ "nielsvangogh": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "nifra": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "nilsvanzandt": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "nocapz": {
+  "slug": "nocapz.",
+  "checked": "2026-12-04"
+ },
+ "noip": {
+  "slug": "no_ip",
+  "checked": "2026-12-04"
+ },
+ "nostalgix": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "obee": {
+  "slug": "o.bee",
+  "checked": "2026-12-04"
+ },
+ "oddmob": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "ojwillis": {
+  "slug": "willis-uk",
+  "checked": "2026-12-04"
+ },
+ "omar": {
+  "slug": "omar+",
+  "checked": "2026-12-04"
+ },
+ "omnom": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "omri": {
+  "slug": "omri.",
+  "checked": "2026-12-04"
+ },
+ "ousukeuk1matsu": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "ownboss": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "padreguilherme": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "paracek": {
+  "slug": "paraçek",
+  "checked": "2026-12-04"
+ },
+ "pastisandbuenri": {
+  "slug": "pastisbuenri",
+  "checked": "2026-12-04"
+ },
+ "pauloakenfold": {
+  "slug": "oakenfold",
+  "checked": "2026-12-04"
+ },
+ "paulvandyk": {
+  "slug": "pvd",
+  "checked": "2026-12-04"
+ },
+ "phuturenoize": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "pickle": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "pieropirupa": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "piganddan": {
+  "slug": "pigndan",
+  "checked": "2026-12-04"
+ },
+ "plasticfunk": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "plastikfunk": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "plk": {
+  "slug": "plk-1",
+  "checked": "2026-12-04"
+ },
+ "polaandbryson": {
+  "slug": "polabryson",
+  "checked": "2026-12-04"
+ },
+ "push": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "rebelion": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "richardfearless": {
+  "slug": "richardfearless-uk",
+  "checked": "2026-12-04"
+ },
+ "rooler": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "ruback": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "rufusdusol": {
+  "slug": "rufusdusol",
+  "checked": "2026-12-04"
+ },
+ "salome": {
+  "slug": "salome-de",
+  "checked": "2026-12-04"
+ },
+ "sanpacho": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "script": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "shaked": {
+  "slug": "shaked-nl",
+  "checked": "2026-12-04"
+ },
+ "skytech": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "spacelaces": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "spy": {
+  "slug": "s.p.y",
+  "checked": "2026-12-04"
+ },
+ "stryv": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "subtronics": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "subzeroproject": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "sudo": {
+  "slug": "sudo-2",
+  "checked": "2026-12-04"
+ },
+ "sunneryjamesandryanmarciano": {
+  "slug": "sunneryjamesryanmarciano",
+  "checked": "2026-12-04"
+ },
+ "svddendeath": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "syreeta": {
+  "slug": "syreeta-uk",
+  "checked": "2026-12-04"
+ },
+ "taikinulight": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "tapeb": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "tchamixmalaa": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "technimatic": {
+  "slug": "technimatic-uk",
+  "checked": "2026-12-04"
+ },
+ "theshapeshifters": {
+  "slug": "shapeshifters",
+  "checked": "2026-12-04"
+ },
+ "thomasnewson": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "timmytrumpet": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "tomandcollins": {
+  "slug": "tomcollins-mx",
+  "checked": "2026-12-04"
+ },
+ "tomenzy": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "topic": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "trace": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "truthxlies": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "tujamo": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "tungevaag": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "vertile": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "vinai": {
+  "slug": "vinai-uk",
+  "checked": "2026-12-04"
+ },
+ "vinivici": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "wade": {
+  "slug": "wade-es",
+  "checked": "2026-12-04"
+ },
+ "walkerandroyce": {
+  "slug": "walkerroyce",
+  "checked": "2026-12-04"
+ },
+ "wandw": {
+  "slug": "ww",
+  "checked": "2026-12-04"
+ },
+ "westend": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "wh0": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "whippedcream": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "willsparks": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "wukong": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "yvesv": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "yvvanback": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "zerb": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "zhangye": {
+  "slug": "",
+  "checked": "2026-12-04"
+ },
+ "zp": {
+  "slug": "zap",
   "checked": "2026-12-04"
  }
 }

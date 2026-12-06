@@ -1980,5 +1980,29 @@
     "status": "pending",
     "reason": "DB festival-like title; needs review",
     "first_seen": "2026-12-04"
+  },
+  {
+    "key": "solstice festival",
+    "name": "Solstice Festival",
+    "city": "Helsinki",
+    "country": "Finland",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 3,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-06"
+  },
+  {
+    "key": "untold festival",
+    "name": "Untold Festival",
+    "city": "Cluj-Napoca",
+    "country": "Romania",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 2,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-06"
   }
 ]

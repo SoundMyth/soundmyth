@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:52:06Z",
+ "generated": "2026-12-06T11:13:57Z",
  "artists": {
   "1926": {
    "name": "19:26",
@@ -19,17 +19,17 @@
     "hard"
    ]
   },
-  "00rt": {
-   "name": "00rt",
+  "00970": {
+   "name": "00970",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
    "vibes": []
   },
-  "011bpm": {
-   "name": "011bpm",
+  "00rt": {
+   "name": "00rt",
    "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/011bpm.jpg?dateUpdated=1776101208883",
+   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -58,13 +58,6 @@
    "name": "1morning",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/1morning.jpg?dateUpdated=1759499293107",
-   "top100": false,
-   "vibes": []
-  },
-  "1oo1o": {
-   "name": "1OO1O",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/1oo1o.jpg?dateUpdated=1782414218293",
    "top100": false,
    "vibes": []
   },
@@ -189,13 +182,6 @@
    "top100": false,
    "vibes": []
   },
-  "5killz": {
-   "name": "5KILLZ",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "6ejou": {
    "name": "6EJOU",
    "genre": "Hard Techno",
@@ -231,13 +217,6 @@
    "name": "96 Back",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/96back.jpg?dateUpdated=1507525011860",
-   "top100": false,
-   "vibes": []
-  },
-  "96zen": {
-   "name": "96zen",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/96zen.jpg?dateUpdated=1738057848000",
    "top100": false,
    "vibes": []
   },
@@ -423,13 +402,6 @@
    "top100": false,
    "vibes": []
   },
-  "achhra": {
-   "name": "ACHHRA",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/achhra.jpg?dateUpdated=1785053106663",
-   "top100": false,
-   "vibes": []
-  },
   "acidalia": {
    "name": "Acidalia",
    "genre": "Multi-genre",
@@ -485,13 +457,6 @@
    "name": "Activator",
    "genre": "Multi-genre",
    "img": "https://cdn-images.dzcdn.net/images/artist/61ada92ec1924a8c25fdaa6b5c596d1b/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
-  "actone": {
-   "name": "Act One",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -590,22 +555,8 @@
     "melodic"
    ]
   },
-  "adamx": {
-   "name": "Adam X",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/adamx.jpg?dateUpdated=1471598741000",
-   "top100": false,
-   "vibes": []
-  },
   "addisongroove": {
    "name": "Addison Groove",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "addiy": {
-   "name": "Addiy",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -748,13 +699,6 @@
    "top100": false,
    "vibes": []
   },
-  "aen": {
-   "name": "AeN",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/aen.jpg?dateUpdated=1553763519000",
-   "top100": false,
-   "vibes": []
-  },
   "aerea": {
    "name": "AEREA",
    "genre": "Multi-genre",
@@ -843,13 +787,6 @@
   },
   "afterx": {
    "name": "After X",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "ag1": {
-   "name": "AG (1)",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -981,13 +918,6 @@
    "top100": false,
    "vibes": []
   },
-  "ahmetsisman": {
-   "name": "Ahmet Sisman",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/ahmetsisman.jpg?dateUpdated=1465997898210",
-   "top100": false,
-   "vibes": []
-  },
   "ahreum": {
    "name": "AHREUM",
    "genre": "Multi-genre",
@@ -1026,14 +956,7 @@
   "aimeyou": {
    "name": "Aimé You",
    "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "aintgeorge": {
-   "name": "AIN'T GEORGE",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/aintgeorge.jpg?dateUpdated=1792506660823",
+   "img": "https://static.ra.co/images/profiles/square/aimeyou.jpg?dateUpdated=1786436376920",
    "top100": false,
    "vibes": []
   },
@@ -1188,13 +1111,6 @@
    "top100": false,
    "vibes": []
   },
-  "alamandra": {
-   "name": "Σalamandra",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "alana": {
    "name": "A lana",
    "genre": "Multi-genre",
@@ -1307,13 +1223,6 @@
    "rank": 863,
    "vibes": []
   },
-  "alee": {
-   "name": "alee",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "alejandrobernal": {
    "name": "Alejandro Bernal",
    "genre": "Multi-genre",
@@ -1325,6 +1234,13 @@
    "name": "Alejandro Vivanco",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/alejandrovivanco.jpg?dateUpdated=1241778576000",
+   "top100": false,
+   "vibes": []
+  },
+  "aleksiperala": {
+   "name": "Aleksi Perälä",
+   "genre": "Multi-genre",
+   "img": "https://static.ra.co/images/profiles/square/aleksiperala.jpg?dateUpdated=1679065821000",
    "top100": false,
    "vibes": []
   },
@@ -1501,13 +1417,6 @@
    "top100": false,
    "vibes": []
   },
-  "alexlosa": {
-   "name": "Alex Losa",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/alexlosa.jpg?dateUpdated=1715955835000",
-   "top100": false,
-   "vibes": []
-  },
   "alexmorph": {
    "name": "Alex M.O.R.P.H.",
    "genre": "Trance",
@@ -1536,13 +1445,6 @@
    "name": "Alex Pastor",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/alexpastor.jpg?dateUpdated=1495983955773",
-   "top100": false,
-   "vibes": []
-  },
-  "alexstein": {
-   "name": "Alex Stein",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -1592,20 +1494,6 @@
    "top100": false,
    "vibes": []
   },
-  "aliceiguchi": {
-   "name": "Alice Iguchi",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/aliceiguchi.jpg?dateUpdated=1519751191000",
-   "top100": false,
-   "vibes": []
-  },
-  "aliciahahn": {
-   "name": "Alicia Hahn",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/aliciahahn.jpg?dateUpdated=1676279612000",
-   "top100": false,
-   "vibes": []
-  },
   "aliencommunications": {
    "name": "Alien Communications",
    "genre": "Multi-genre",
@@ -1632,13 +1520,6 @@
   },
   "alimac": {
    "name": "Alimac",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "alina": {
-   "name": "Alina",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -2100,20 +1981,6 @@
    "rank": 871,
    "vibes": []
   },
-  "amrtum": {
-   "name": "AMRTUM",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "amulador": {
-   "name": "Amulador",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/amulador.jpg?dateUpdated=1449314672577",
-   "top100": false,
-   "vibes": []
-  },
   "amycutter": {
    "name": "Amy Cutter",
    "genre": "Multi-genre",
@@ -2145,13 +2012,6 @@
   },
   "amz": {
    "name": "Amz",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "anaalves": {
-   "name": "Ana Alves",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -2222,6 +2082,13 @@
    "top100": false,
    "vibes": []
   },
+  "anastazja": {
+   "name": "Anastazja",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "ancientmethods": {
    "name": "Ancient Methods",
    "genre": "Techno",
@@ -2241,13 +2108,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "andersonbourne": {
-   "name": "Anderson Bourne",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "andersonchase": {
    "name": "Anderson Chase",
@@ -2361,13 +2221,6 @@
    "top100": false,
    "vibes": []
   },
-  "andreazarco": {
-   "name": "Andrea Zarco",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/andreazarco.jpg?dateUpdated=1685441981000",
-   "top100": false,
-   "vibes": []
-  },
   "andrebaum": {
    "name": "André Baum",
    "genre": "Multi-genre",
@@ -2386,13 +2239,6 @@
    "name": "Andrei Ciubuc",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "andreimorant": {
-   "name": "Andrei Morant",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/andreimorant.jpg?dateUpdated=1385045026693",
    "top100": false,
    "vibes": []
   },
@@ -2493,13 +2339,6 @@
    "top100": false,
    "vibes": []
   },
-  "ane": {
-   "name": "Ane",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "aneri": {
    "name": "Aneri",
    "genre": "Multi-genre",
@@ -2550,13 +2389,6 @@
    "name": "Angel Karel",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/angelkarel.jpg?dateUpdated=1767607044400",
-   "top100": false,
-   "vibes": []
-  },
-  "angelmaze": {
-   "name": "Angel Maze",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -2644,13 +2476,6 @@
     "hard"
    ]
   },
-  "aninaowly": {
-   "name": "Anina Owly",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/aninaowly.jpg?dateUpdated=1708943410000",
-   "top100": false,
-   "vibes": []
-  },
   "aninha": {
    "name": "Aninha",
    "genre": "Multi-genre",
@@ -2672,13 +2497,6 @@
    "top100": false,
    "vibes": []
   },
-  "anjaschneider": {
-   "name": "Anja Schneider",
-   "genre": "Multi-genre",
-   "img": "https://cdn-images.dzcdn.net/images/artist/f8f84848d89ec41b4d07eb6c298bcee4/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
   "ankkh": {
    "name": "ANKKH",
    "genre": "Multi-genre",
@@ -2695,13 +2513,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "annaeberg": {
-   "name": "Anna Eberg",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/annaeberg.jpg?dateUpdated=1742836874060",
-   "top100": false,
-   "vibes": []
   },
   "annahjalmarsson": {
    "name": "Anna Hjalmarsson",
@@ -2782,13 +2593,6 @@
    "img": "https://static.ra.co/images/profiles/square/annielew.jpg?dateUpdated=1770223800723",
    "top100": false,
    "rank": 879,
-   "vibes": []
-  },
-  "annieo": {
-   "name": "Annie O",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/annieo.jpg?dateUpdated=1447869433307",
-   "top100": false,
    "vibes": []
   },
   "annikawolfe": {
@@ -2901,24 +2705,10 @@
    "top100": false,
    "vibes": []
   },
-  "anthonyrother": {
-   "name": "Anthony Rother",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "antigone": {
    "name": "Antigone",
    "genre": "Multi-genre",
    "img": "https://cdn-images.dzcdn.net/images/artist/d21c97040eda97b71c8b7590e993bb6a/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
-  "antix": {
-   "name": "Antix",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -2968,13 +2758,6 @@
    "name": "ANXHELA",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/anxhela.jpg?dateUpdated=1790899289263",
-   "top100": false,
-   "vibes": []
-  },
-  "anyasa": {
-   "name": "Anyasa",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -3045,13 +2828,6 @@
    "top100": false,
    "vibes": []
   },
-  "apm001": {
-   "name": "APM001",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "apollonia": {
    "name": "Apollonia",
    "genre": "Tech House",
@@ -3111,13 +2887,6 @@
    "rank": 883,
    "vibes": []
   },
-  "architectural": {
-   "name": "Architectural",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/architectural.jpg?dateUpdated=1572886048000",
-   "top100": false,
-   "vibes": []
-  },
   "arck": {
    "name": "ARCK",
    "genre": "Multi-genre",
@@ -3156,6 +2925,13 @@
     "melodic"
    ]
   },
+  "argyuk": {
+   "name": "Argy(uk)",
+   "genre": "Multi-genre",
+   "img": "https://static.ra.co/images/profiles/square/argyuk.jpg?dateUpdated=1646908129000",
+   "top100": false,
+   "vibes": []
+  },
   "ariannaferrara": {
    "name": "Arianna Ferrara",
    "genre": "Multi-genre",
@@ -3192,8 +2968,8 @@
    "top100": false,
    "vibes": []
   },
-  "arjunvagale": {
-   "name": "Arjun Vagale",
+  "arista": {
+   "name": "Arista",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -3322,13 +3098,6 @@
    "top100": false,
    "vibes": []
   },
-  "artattack": {
-   "name": "Art Attack",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "artbat": {
    "name": "ARTBAT",
    "genre": "Melodic Techno",
@@ -3361,40 +3130,12 @@
    "top100": false,
    "vibes": []
   },
-  "arturomaia": {
-   "name": "Arturo Maia",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "arty": {
-   "name": "Arty",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "aryue": {
    "name": "Aryue",
    "genre": "Big Room",
    "img": "https://cdn-images.dzcdn.net/images/artist/a51a1aa1af8f277c26d90c2888338720/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "rank": 215,
-   "vibes": []
-  },
-  "asagittariun": {
-   "name": "A Sagittariun",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/asagittariun.jpg?dateUpdated=1534291200000",
-   "top100": false,
-   "vibes": []
-  },
-  "asarri": {
-   "name": "Asarri",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/asarri.jpg?dateUpdated=1745217208323",
-   "top100": false,
    "vibes": []
   },
   "ascendantvierge": {
@@ -3508,13 +3249,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "asys2": {
-   "name": "A*S*Y*S (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "ataraxy": {
    "name": "ATARAXY",
@@ -3674,24 +3408,10 @@
    "top100": false,
    "vibes": []
   },
-  "auranox": {
-   "name": "Aura Nox",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "aurelieschleger": {
    "name": "Aurélie Schleger",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/aurelieschleger.jpg?dateUpdated=1435429260153",
-   "top100": false,
-   "vibes": []
-  },
-  "auriga": {
-   "name": "Auriga",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/auriga.jpg?dateUpdated=1486121966207",
    "top100": false,
    "vibes": []
   },
@@ -3821,13 +3541,6 @@
    "top100": false,
    "vibes": []
   },
-  "aylinidah": {
-   "name": "AYLIN IDAH",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/aylinidah.jpg?dateUpdated=1675854630000",
-   "top100": false,
-   "vibes": []
-  },
   "ayybo": {
    "name": "Ayybo",
    "genre": "Hard Techno",
@@ -3951,13 +3664,6 @@
    "top100": false,
    "vibes": []
   },
-  "babysquid": {
-   "name": "babysquid",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/babysquid.jpg?dateUpdated=1729705931383",
-   "top100": false,
-   "vibes": []
-  },
   "babywhitz": {
    "name": "Baby Whitz",
    "genre": "Multi-genre",
@@ -3996,13 +3702,6 @@
   },
   "baerg": {
    "name": "Baerg",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "bagageeviphex13": {
-   "name": "Bagagee Viphex13",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -4073,13 +3772,6 @@
   },
   "baleariclondon": {
    "name": "Balearic London",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "balig": {
-   "name": "BALI G",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -4371,15 +4063,15 @@
    "top100": false,
    "vibes": []
   },
-  "bbk": {
-   "name": "BBK",
+  "bbsanii": {
+   "name": "bbsanii",
    "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/bbk.jpg?dateUpdated=1555200000000",
+   "img": "",
    "top100": false,
    "vibes": []
   },
-  "bbsanii": {
-   "name": "bbsanii",
+  "bbshaine": {
+   "name": "BB Shaine",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -4487,13 +4179,6 @@
    "top100": false,
    "vibes": []
   },
-  "bekawu": {
-   "name": "Beka Wu",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "belin": {
    "name": "Belin",
    "genre": "Multi-genre",
@@ -4515,13 +4200,6 @@
    "img": "https://static.ra.co/images/profiles/square/bellaclaxton.jpg?dateUpdated=1787833499090",
    "top100": false,
    "rank": 426,
-   "vibes": []
-  },
-  "belladonna": {
-   "name": "BELLADONNA",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/belladonna.jpg?dateUpdated=1775997009010",
-   "top100": false,
    "vibes": []
   },
   "bellaire": {
@@ -4619,13 +4297,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "benjamindamage": {
-   "name": "Benjamin Damage",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/benjamindamage.jpg?dateUpdated=1795874151297",
-   "top100": false,
-   "vibes": []
   },
   "benjib": {
    "name": "Benji B",
@@ -4780,20 +4451,6 @@
    "top100": false,
    "vibes": []
   },
-  "beqqi": {
-   "name": "Beqqi",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "bereza": {
-   "name": "BEREZA",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/bereza.jpg?dateUpdated=1690189179000",
-   "top100": false,
-   "vibes": []
-  },
   "bergen": {
    "name": "Bergen",
    "genre": "Multi-genre",
@@ -4878,13 +4535,6 @@
    "top100": false,
    "vibes": []
   },
-  "bestrawa": {
-   "name": "Bestrawa",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "beta": {
    "name": "Beta",
    "genre": "Multi-genre",
@@ -4964,13 +4614,6 @@
    "top100": false,
    "vibes": []
   },
-  "bianka": {
-   "name": "BIANKA",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "bicep": {
    "name": "Bicep",
    "genre": "Indie Dance",
@@ -4980,13 +4623,6 @@
    "vibes": [
     "melodic"
    ]
-  },
-  "bigfish": {
-   "name": "BigFish",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "bigredmachine": {
    "name": "BigRedMachine",
@@ -5217,13 +4853,6 @@
    "top100": false,
    "vibes": []
   },
-  "blackmerlin": {
-   "name": "Black Merlin",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "blackship": {
    "name": "Blackship",
    "genre": "Multi-genre",
@@ -5303,13 +4932,6 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/bc2d91a6dc0a8f8a381ffbbae956745b/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "rank": 207,
-   "vibes": []
-  },
-  "blastshadow": {
-   "name": "Blast Shadow",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/blastshadow.jpg?dateUpdated=1787404327467",
-   "top100": false,
    "vibes": []
   },
   "blawan": {
@@ -5663,31 +5285,10 @@
    "top100": false,
    "vibes": []
   },
-  "boundless1": {
-   "name": "Boundless (1)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "bouras": {
    "name": "Bouras",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "bours": {
-   "name": "Bours?",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/bours.jpg?dateUpdated=1634895533000",
-   "top100": false,
-   "vibes": []
-  },
-  "bovski": {
-   "name": "BOVSKI",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/bovski.jpg?dateUpdated=1778143793820",
    "top100": false,
    "vibes": []
   },
@@ -5769,13 +5370,6 @@
    "top100": false,
    "vibes": []
   },
-  "bratstar": {
-   "name": "Brat Star",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/bratstar.jpg?dateUpdated=1697666471000",
-   "top100": false,
-   "vibes": []
-  },
   "brawther": {
    "name": "Brawther",
    "genre": "Multi-genre",
@@ -5814,13 +5408,6 @@
     "mainstream"
    ]
   },
-  "breathless": {
-   "name": "Breathless",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "brecc": {
    "name": "Brecc",
    "genre": "Multi-genre",
@@ -5832,13 +5419,6 @@
    "name": "BREIAL",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "brenda": {
-   "name": "Brenda",
-   "genre": "Multi-genre",
-   "img": "https://cdn-images.dzcdn.net/images/artist/36042612d5c481537abfb636b8d6d990/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "vibes": []
   },
@@ -5865,13 +5445,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "brettjohnson": {
-   "name": "Brett Johnson",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/brettjohnson.jpg?dateUpdated=1467936000000",
-   "top100": false,
-   "vibes": []
   },
   "briain": {
    "name": "Briain",
@@ -6018,13 +5591,6 @@
    "rank": 772,
    "vibes": []
   },
-  "brux": {
-   "name": "Brux",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/brux.jpg?dateUpdated=1322525427000",
-   "top100": false,
-   "vibes": []
-  },
   "bryangee": {
    "name": "Bryan Gee",
    "genre": "Multi-genre",
@@ -6036,13 +5602,6 @@
    "name": "Bryan Kasenic",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/bryankasenic.jpg?dateUpdated=1516011609000",
-   "top100": false,
-   "vibes": []
-  },
-  "brynavery": {
-   "name": "Bryn Avery",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/brynavery.jpg?dateUpdated=1782941326757",
    "top100": false,
    "vibes": []
   },
@@ -6262,13 +5821,6 @@
    "name": "Buzz Fuzz",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/buzzfuzz.jpg?dateUpdated=1734570581000",
-   "top100": false,
-   "vibes": []
-  },
-  "byrn": {
-   "name": "BYØRN",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -6512,13 +6064,6 @@
   },
   "canaryyellow": {
    "name": "canary yellow",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "candycox": {
-   "name": "Candy Cox",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -6912,13 +6457,6 @@
    "top100": false,
    "vibes": []
   },
-  "catchingflies": {
-   "name": "Catching Flies",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "catdealers": {
    "name": "Cat Dealers",
    "genre": "House",
@@ -6928,13 +6466,6 @@
    "vibes": [
     "mainstream"
    ]
-  },
-  "catj": {
-   "name": "Cat-J",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "catladyhi": {
    "name": "CatLadyHi",
@@ -6986,13 +6517,6 @@
    "top100": false,
    "vibes": []
   },
-  "cebrero": {
-   "name": "Cebrero",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/cebrero.jpg?dateUpdated=1796057371400",
-   "top100": false,
-   "vibes": []
-  },
   "ceciliatosh": {
    "name": "Cecilia Tosh",
    "genre": "Multi-genre",
@@ -7011,13 +6535,6 @@
    "name": "Celine Roman",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "celinetechnorama": {
-   "name": "Céline Technorama",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/celinetechnorama.jpg?dateUpdated=1533200887000",
    "top100": false,
    "vibes": []
   },
@@ -7198,13 +6715,6 @@
    "top100": false,
    "vibes": []
   },
-  "charlagreen": {
-   "name": "Charla Green",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "charleenherzig": {
    "name": "Charleen Herzig",
    "genre": "Multi-genre",
@@ -7243,13 +6753,6 @@
     "hard"
    ]
   },
-  "charlietee": {
-   "name": "Charlie Tee",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/charlietee.jpg?dateUpdated=1734535226000",
-   "top100": false,
-   "vibes": []
-  },
   "charlottedewitte": {
    "name": "Charlotte De Witte",
    "genre": "Techno",
@@ -7272,13 +6775,6 @@
    "name": "Charlotte Ord",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/charlotteord.jpg?dateUpdated=1738234277000",
-   "top100": false,
-   "vibes": []
-  },
-  "charlton": {
-   "name": "Charlton",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/charlton.jpg?dateUpdated=1450656000000",
    "top100": false,
    "vibes": []
   },
@@ -7325,13 +6821,6 @@
    "name": "Che Boy",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/cheboy.jpg?dateUpdated=1765797098000",
-   "top100": false,
-   "vibes": []
-  },
-  "cheeks": {
-   "name": "Cheeks",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -7386,13 +6875,6 @@
    "top100": false,
    "vibes": []
   },
-  "chiarafucci": {
-   "name": "Chiara Fucci",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/chiarafucci.jpg?dateUpdated=1770832706840",
-   "top100": false,
-   "vibes": []
-  },
   "chic": {
    "name": "CHIC",
    "genre": "Multi-genre",
@@ -7423,13 +6905,6 @@
   },
   "chida": {
    "name": "CHIDA",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "childplay": {
-   "name": "Childplay",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -7544,13 +7019,6 @@
    "top100": false,
    "vibes": []
   },
-  "chouhal": {
-   "name": "chouhal",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "choukroun": {
    "name": "Choukroun",
    "genre": "Multi-genre",
@@ -7575,24 +7043,10 @@
    "top100": false,
    "vibes": []
   },
-  "chrisdebuerre": {
-   "name": "Chris de Buerre",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/chrisdebuerre.jpg?dateUpdated=1776678480883",
-   "top100": false,
-   "vibes": []
-  },
   "chrisdiperri": {
    "name": "Chris Di Perri",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "chrisfreud": {
-   "name": "Chris Freud",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/chrisfreud.jpg?dateUpdated=1747310537723",
    "top100": false,
    "vibes": []
   },
@@ -7738,13 +7192,6 @@
    "top100": false,
    "vibes": []
   },
-  "cianjoy": {
-   "name": "Cian Joy",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "ciao3lla": {
    "name": "Ciao 3lla",
    "genre": "Multi-genre",
@@ -7851,13 +7298,6 @@
    "top100": false,
    "vibes": []
   },
-  "cirra": {
-   "name": "cirra",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "cis3": {
    "name": "CIS (3)",
    "genre": "Multi-genre",
@@ -7953,13 +7393,6 @@
    "top100": false,
    "vibes": []
   },
-  "clarity": {
-   "name": "Clarity",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/clarity.jpg?dateUpdated=1416918948437",
-   "top100": false,
-   "vibes": []
-  },
   "classmatic": {
    "name": "Classmatic",
    "genre": "Multi-genre",
@@ -7981,13 +7414,6 @@
    "name": "Claudio PRC",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/claudioprc.jpg?dateUpdated=1484731645910",
-   "top100": false,
-   "vibes": []
-  },
-  "clawz": {
-   "name": "CLAWZ",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/clawz.jpg?dateUpdated=1758826520343",
    "top100": false,
    "vibes": []
   },
@@ -8094,13 +7520,6 @@
    "rank": 777,
    "vibes": []
   },
-  "cmicakk": {
-   "name": "cmic.akk",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "cmyk": {
    "name": "CMYK",
    "genre": "Multi-genre",
@@ -8133,20 +7552,6 @@
    "name": "Cobert",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "cockwhoreandmacho": {
-   "name": "Cockwhore & Macho",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "coco": {
-   "name": "Coco",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/coco.jpg?dateUpdated=1494879943427",
    "top100": false,
    "vibes": []
   },
@@ -8318,13 +7723,6 @@
    "top100": false,
    "vibes": []
   },
-  "confidentialrecipe": {
-   "name": "Confidential Recipe",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/confidentialrecipe.jpg?dateUpdated=1741748047553",
-   "top100": false,
-   "vibes": []
-  },
   "confred": {
    "name": "Confred",
    "genre": "Multi-genre",
@@ -8343,13 +7741,6 @@
    "name": "Congo Natty",
    "genre": "Multi-genre",
    "img": "https://cdn-images.dzcdn.net/images/artist/1a9092f005f2a63852ac39797b56ee46/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
-  "connor": {
-   "name": "Connor",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -8416,13 +7807,6 @@
    "top100": false,
    "vibes": []
   },
-  "controlfreak": {
-   "name": "Control Freak",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "convextion": {
    "name": "Convextion",
    "genre": "Multi-genre",
@@ -8465,13 +7849,6 @@
    "name": "Cosmic Force",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/cosmicforce.jpg?dateUpdated=1460449069087",
-   "top100": false,
-   "vibes": []
-  },
-  "cosmicg": {
-   "name": "Cosmic G",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/cosmicg.jpg?dateUpdated=1760698973887",
    "top100": false,
    "vibes": []
   },
@@ -8524,24 +7901,10 @@
    "top100": false,
    "vibes": []
   },
-  "courts": {
-   "name": "Courts",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/courts.jpg?dateUpdated=1358078221623",
-   "top100": false,
-   "vibes": []
-  },
   "cousin": {
    "name": "Cousin",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "cowlick": {
-   "name": "Cowlick",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/cowlick.jpg?dateUpdated=1721060611000",
    "top100": false,
    "vibes": []
   },
@@ -8580,13 +7943,6 @@
    "top100": false,
    "vibes": []
   },
-  "cranz": {
-   "name": "CRANZ",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/cranz.jpg?dateUpdated=1627050691000",
-   "top100": false,
-   "vibes": []
-  },
   "cravo": {
    "name": "CRAVO",
    "genre": "Multi-genre",
@@ -8622,22 +7978,8 @@
    "top100": false,
    "vibes": []
   },
-  "cressida": {
-   "name": "Cressida",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/cressida.jpg?dateUpdated=1634728866000",
-   "top100": false,
-   "vibes": []
-  },
   "cri": {
    "name": "CRi",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "criducoeur": {
-   "name": "Cri du Coeur",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -8768,13 +8110,6 @@
    "rank": 96,
    "vibes": []
   },
-  "cuerpos": {
-   "name": "CUERPOS",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "cultureshock": {
    "name": "Culture Shock",
    "genre": "Tech House",
@@ -8797,20 +8132,6 @@
    "top100": false,
    "vibes": []
   },
-  "cyberhacksystem": {
-   "name": "CYBERHACKSYSTEM",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "cyclobonette": {
-   "name": "CYCLO BONETTE",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "cyclops": {
    "name": "Cyclops",
    "genre": "Multi-genre",
@@ -8820,13 +8141,6 @@
   },
   "cynthiaspiering": {
    "name": "Cynthia Spiering",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "d3nim": {
-   "name": "D3NIM",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -8929,15 +8243,15 @@
    "top100": false,
    "vibes": []
   },
-  "daizy": {
-   "name": "Daizy",
+  "daizz": {
+   "name": "Daizz",
    "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/daizy.jpg?dateUpdated=1756235871970",
+   "img": "",
    "top100": false,
    "vibes": []
   },
-  "daizz": {
-   "name": "Daizz",
+  "dakn": {
+   "name": "Dakn",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -8981,13 +8295,6 @@
   },
   "damytic": {
    "name": "Damytic",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "dananada": {
-   "name": "DANA NADA",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -9071,13 +8378,6 @@
    "top100": false,
    "vibes": []
   },
-  "daniel2000": {
-   "name": "Daniel 2000",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/daniel2000.jpg?dateUpdated=1539011124000",
-   "top100": false,
-   "vibes": []
-  },
   "danielahensel": {
    "name": "Daniela Hensel",
    "genre": "Multi-genre",
@@ -9155,13 +8455,6 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/9be947ee1cd9272b464cca46efa65abf/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "rank": 200,
-   "vibes": []
-  },
-  "dannybyrd": {
-   "name": "Danny Byrd",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "dannydaze": {
@@ -9247,13 +8540,6 @@
    "name": "Danya",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "danyelino": {
-   "name": "Danyelino",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/danyelino.jpg?dateUpdated=1436824396227",
    "top100": false,
    "vibes": []
   },
@@ -9413,13 +8699,6 @@
    "top100": false,
    "vibes": []
   },
-  "daveangel": {
-   "name": "Dave Angel",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/daveangel.jpg?dateUpdated=1465662025873",
-   "top100": false,
-   "vibes": []
-  },
   "daveclarke": {
    "name": "Dave Clarke",
    "genre": "Hard Techno",
@@ -9574,17 +8853,17 @@
     "vocal"
    ]
   },
-  "davidradi": {
-   "name": "David Radi",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/davidradi.jpg?dateUpdated=1747401517000",
-   "top100": false,
-   "vibes": []
-  },
   "davidrodigan": {
    "name": "David Rodigan",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/davidrodigan.jpg?dateUpdated=1264095527000",
+   "top100": false,
+   "vibes": []
+  },
+  "davidrust": {
+   "name": "David Rust",
+   "genre": "Multi-genre",
+   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -9638,13 +8917,6 @@
    "name": "Daxson",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/daxson.jpg?dateUpdated=1789653459000",
-   "top100": false,
-   "vibes": []
-  },
-  "daxta": {
-   "name": "Daxta",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/daxta.jpg?dateUpdated=1453455525337",
    "top100": false,
    "vibes": []
   },
@@ -9895,13 +9167,6 @@
    "name": "Decoder",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/decoder.jpg?dateUpdated=1768564931833",
-   "top100": false,
-   "vibes": []
-  },
-  "deeda": {
-   "name": "Deeda",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/deeda.jpg?dateUpdated=1789500204590",
    "top100": false,
    "vibes": []
   },
@@ -10240,6 +9505,20 @@
    "top100": false,
    "vibes": []
   },
+  "denny": {
+   "name": "denny",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
+  "denzel": {
+   "name": "Denzel",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "deorro": {
    "name": "Deorro",
    "genre": "Big Room",
@@ -10273,7 +9552,7 @@
    "vibes": []
   },
   "desiree": {
-   "name": "Desiree'",
+   "name": "DESIREE",
    "genre": "Multi-genre",
    "img": "https://cdn-images.dzcdn.net/images/artist/7b305bf955db749a0d6a9739c1ff5b08/1000x1000-000000-80-0-0.jpg",
    "top100": false,
@@ -10371,13 +9650,6 @@
    "top100": false,
    "vibes": []
   },
-  "dhumo": {
-   "name": "D. Humo",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "dhuna": {
    "name": "Dhuna",
    "genre": "Multi-genre",
@@ -10434,13 +9706,6 @@
    "top100": false,
    "vibes": []
   },
-  "diebyveg": {
-   "name": "DIEBYVEG",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/diebyveg.jpg?dateUpdated=1787665548870",
-   "top100": false,
-   "vibes": []
-  },
   "diegoknows": {
    "name": "Diego Knows",
    "genre": "Multi-genre",
@@ -10454,13 +9719,6 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/5e73f6128ce25eef6cb5ad5caaec3108/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "rank": 208,
-   "vibes": []
-  },
-  "diegosandiego": {
-   "name": "DIEGO SAN DIEGO",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/diegosandiego.jpg?dateUpdated=1775741554603",
-   "top100": false,
    "vibes": []
   },
   "dieru": {
@@ -10502,13 +9760,6 @@
    "name": "Dig This",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/digthis.jpg?dateUpdated=1653300731000",
-   "top100": false,
-   "vibes": []
-  },
-  "dijipoune": {
-   "name": "Dijipoune",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -10803,13 +10054,6 @@
    "top100": false,
    "vibes": []
   },
-  "divinekaos": {
-   "name": "Divine Kaos",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/divinekaos.jpg?dateUpdated=1765361440000",
-   "top100": false,
-   "vibes": []
-  },
   "dixon": {
    "name": "Dixon",
    "genre": "Indie Dance",
@@ -10819,20 +10063,6 @@
    "vibes": [
     "melodic"
    ]
-  },
-  "dizzyplay": {
-   "name": "Dizzy Play",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "dj2d2": {
-   "name": "DJ2D2",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "dj2late": {
    "name": "DJ 2LATE",
@@ -11004,13 +10234,6 @@
    "top100": false,
    "vibes": []
   },
-  "djcelestealexander": {
-   "name": "DJ Celeste Alexander",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/djcelestealexander.jpg?dateUpdated=1674818379000",
-   "top100": false,
-   "vibes": []
-  },
   "djchromz": {
    "name": "DJ Chromz",
    "genre": "Multi-genre",
@@ -11036,13 +10259,6 @@
    "name": "DJ Co.kr",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "djcosworth": {
-   "name": "DJ Cosworth",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/djcosworth.jpg?dateUpdated=1772200482080",
    "top100": false,
    "vibes": []
   },
@@ -11171,6 +10387,13 @@
   },
   "djfootball": {
    "name": "DJ Football",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
+  "djfra": {
+   "name": "Dj Fra",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -11645,13 +10868,6 @@
    "top100": false,
    "vibes": []
   },
-  "djq": {
-   "name": "DJ Q",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "djrap": {
    "name": "DJ Rap",
    "genre": "Multi-genre",
@@ -11770,13 +10986,6 @@
    "top100": false,
    "vibes": []
   },
-  "djso": {
-   "name": "DJ SO",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/djso.jpg?dateUpdated=1580211517000",
-   "top100": false,
-   "vibes": []
-  },
   "djsoulscape": {
    "name": "DJ Soulscape",
    "genre": "Multi-genre",
@@ -11807,13 +11016,6 @@
   },
   "djsphinx": {
    "name": "DJ SPHiNX",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "djspice": {
-   "name": "DJ Spice",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -11986,13 +11188,6 @@
    "name": "dj try",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "djultraviolet": {
-   "name": "DJ Ultra Violet",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/djultraviolet.jpg?dateUpdated=1651655844000",
    "top100": false,
    "vibes": []
   },
@@ -12193,13 +11388,6 @@
    "top100": false,
    "vibes": []
   },
-  "dolceverde": {
-   "name": "Dolce Verde",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "dollushka": {
    "name": "Dollushka",
    "genre": "Multi-genre",
@@ -12228,13 +11416,6 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/1000x1000-000000-80-0-0.jpg",
    "top100": true,
    "rank": 38,
-   "vibes": []
-  },
-  "domen": {
-   "name": "Domen",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "domeniccappello": {
@@ -12393,13 +11574,6 @@
    "top100": false,
    "vibes": []
   },
-  "doubleo": {
-   "name": "Double O",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "doudoumd": {
    "name": "Doudou MD",
    "genre": "House",
@@ -12429,13 +11603,6 @@
    "top100": false,
    "vibes": []
   },
-  "dragongirl": {
-   "name": "dragongirl",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/dragongirl.jpg?dateUpdated=1762549182083",
-   "top100": false,
-   "vibes": []
-  },
   "dramasourceartifacts": {
    "name": "DRAMA SOURCE ARTIFACTS",
    "genre": "Multi-genre",
@@ -12449,13 +11616,6 @@
    "img": "https://static.ra.co/images/profiles/square/drbanana.jpg?dateUpdated=1688476552503",
    "top100": false,
    "rank": 787,
-   "vibes": []
-  },
-  "drdonk": {
-   "name": "Dr Donk",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "drdubplate": {
@@ -12484,13 +11644,6 @@
    "name": "Dream Sequence",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "dres": {
-   "name": "Drés",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/dres.jpg?dateUpdated=1794832119000",
    "top100": false,
    "vibes": []
   },
@@ -12895,13 +12048,6 @@
    "top100": false,
    "vibes": []
   },
-  "dzbl": {
-   "name": "DZBL",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/dzbl.jpg?dateUpdated=1764174254457",
-   "top100": false,
-   "vibes": []
-  },
   "dzeko": {
    "name": "Dzeko",
    "genre": "Progressive",
@@ -12963,20 +12109,6 @@
    "rank": 340,
    "vibes": []
   },
-  "eatstatic": {
-   "name": "Eat Static",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "ebony": {
-   "name": "Èbony",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "eboo": {
    "name": "E-Boo",
    "genre": "House",
@@ -13033,20 +12165,6 @@
    "img": "https://static.ra.co/images/profiles/edeleandaya.jpg?dateUpdated=1494946978193",
    "top100": false,
    "rank": 927,
-   "vibes": []
-  },
-  "edenbekele": {
-   "name": "EDEN BEKELE",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "edinoma": {
-   "name": "Edin (Oma)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "edn": {
@@ -13233,13 +12351,6 @@
     "mainstream"
    ]
   },
-  "electra2": {
-   "name": "Electra (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "electricrescue": {
    "name": "Electric Rescue",
    "genre": "Multi-genre",
@@ -13265,13 +12376,6 @@
    "name": "Elena Megi",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "elenpayne": {
-   "name": "Elen Payne",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/elenpayne.jpg?dateUpdated=1694079683000",
    "top100": false,
    "vibes": []
   },
@@ -13399,13 +12503,6 @@
    "name": "Elisen",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/elisen.jpg?dateUpdated=1776101023837",
-   "top100": false,
-   "vibes": []
-  },
-  "elite": {
-   "name": "e-Lite",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -13565,6 +12662,13 @@
    "rank": 932,
    "vibes": []
   },
+  "elzira": {
+   "name": "ELZIRA",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "ema1": {
    "name": "EMA (1)",
    "genre": "Multi-genre",
@@ -13581,13 +12685,6 @@
   },
   "emanuelebarilli": {
    "name": "Emanuele Barilli",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "emanuelsatie": {
-   "name": "Emanuel Satie",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -13679,13 +12776,6 @@
    "top100": false,
    "vibes": []
   },
-  "emmas2": {
-   "name": "EMMA S. (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "emmef": {
    "name": "Emmef",
    "genre": "Multi-genre",
@@ -13713,13 +12803,6 @@
    "img": "https://static.ra.co/images/profiles/empireofthesun.jpg?dateUpdated=1778196610177",
    "top100": false,
    "rank": 791,
-   "vibes": []
-  },
-  "empiricmind": {
-   "name": "Empiric Mind",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "emvae": {
@@ -13831,13 +12914,6 @@
    "top100": false,
    "vibes": []
   },
-  "enzioetchaberri": {
-   "name": "Enzio Etchaberri",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/enzioetchaberri.jpg?dateUpdated=1674566027000",
-   "top100": false,
-   "vibes": []
-  },
   "enzoisburning": {
    "name": "Enzo is Burning",
    "genre": "Tech House",
@@ -13892,22 +12968,8 @@
     "hard"
    ]
   },
-  "equiss": {
-   "name": "EQUISS",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/equiss.jpg?dateUpdated=1636020071000",
-   "top100": false,
-   "vibes": []
-  },
   "erefaanpearce": {
    "name": "Erefaan Pearce",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "erez": {
-   "name": "E R E Z",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -13969,13 +13031,6 @@
    "name": "Erik Jabari",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/erikjabari.jpg?dateUpdated=1732633455000",
-   "top100": false,
-   "vibes": []
-  },
-  "erikluebs": {
-   "name": "Erik Luebs",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -14065,13 +13120,6 @@
    "img": "https://static.ra.co/images/profiles/eskuche.jpg?dateUpdated=1493152039407",
    "top100": false,
    "rank": 936,
-   "vibes": []
-  },
-  "esquizo": {
-   "name": "Esquizo",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "esse": {
@@ -14304,13 +13352,6 @@
    "top100": false,
    "vibes": []
   },
-  "evilactivities": {
-   "name": "Evil Activities",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/evilactivities.jpg?dateUpdated=1738232305000",
-   "top100": false,
-   "vibes": []
-  },
   "evilgrimace": {
    "name": "Evil Grimace",
    "genre": "Multi-genre",
@@ -14338,13 +13379,6 @@
    "img": "https://static.ra.co/images/profiles/square/ewanmcvicar.jpg?dateUpdated=1624473712353",
    "top100": false,
    "rank": 615,
-   "vibes": []
-  },
-  "excalibur": {
-   "name": "Excalibur",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "excision": {
@@ -14432,13 +13466,6 @@
    "name": "Fabio",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/fabio.jpg?dateUpdated=1472641873000",
-   "top100": false,
-   "vibes": []
-  },
-  "fabioflorido": {
-   "name": "Fabio Florido",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/fabioflorido.jpg?dateUpdated=1573633630000",
    "top100": false,
    "vibes": []
   },
@@ -14535,13 +13562,6 @@
    "rank": 938,
    "vibes": []
   },
-  "fakeagent": {
-   "name": "Fake Agent",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/fakeagent.jpg?dateUpdated=1793106546087",
-   "top100": false,
-   "vibes": []
-  },
   "fakear": {
    "name": "Fakear",
    "genre": "Multi-genre",
@@ -14570,13 +13590,6 @@
    "top100": false,
    "vibes": []
   },
-  "fallforward": {
-   "name": "Fall Forward",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "fank": {
    "name": "FANK",
    "genre": "Multi-genre",
@@ -14596,13 +13609,6 @@
   },
   "fantastictwins": {
    "name": "Fantastic Twins",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "fanxib": {
-   "name": "FANXI B",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -14833,22 +13839,8 @@
    "top100": false,
    "vibes": []
   },
-  "felon5": {
-   "name": "Felon5",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/felon5.jpg?dateUpdated=1697389637167",
-   "top100": false,
-   "vibes": []
-  },
   "femmelectric": {
    "name": "Femmelectric",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "femmi": {
-   "name": "FEMMI",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -14869,24 +13861,10 @@
    "rank": 793,
    "vibes": []
   },
-  "feral": {
-   "name": "Feral",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "ferbr": {
    "name": "Fer BR",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "ferdinger": {
-   "name": "Ferdinger",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/ferdinger.jpg?dateUpdated=1792492682010",
    "top100": false,
    "vibes": []
   },
@@ -14913,13 +13891,6 @@
   },
   "ferhatalbayrak": {
    "name": "Ferhat Albayrak",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "ferias": {
-   "name": "Ferias",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -15006,13 +13977,6 @@
    "top100": false,
    "vibes": []
   },
-  "fieldnote": {
-   "name": "Field Note",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "fififorte": {
    "name": "FIFI FORTE",
    "genre": "Multi-genre",
@@ -15036,13 +14000,6 @@
   },
   "filipxavi": {
    "name": "Filip Xavi",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "film": {
-   "name": "FILM",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -15075,13 +14032,6 @@
    "img": "https://static.ra.co/images/profiles/finnebassen.jpg?dateUpdated=1529569393000",
    "top100": false,
    "rank": 941,
-   "vibes": []
-  },
-  "fiord": {
-   "name": "Fiord",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "fiorella": {
@@ -15569,13 +14519,6 @@
    "top100": false,
    "vibes": []
   },
-  "frankiebones": {
-   "name": "Frankie Bones",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/frankiebones.jpg?dateUpdated=1337766472000",
-   "top100": false,
-   "vibes": []
-  },
   "frankieteardrop": {
    "name": "Frankie Teardrop",
    "genre": "Multi-genre",
@@ -15695,20 +14638,6 @@
    "rank": 673,
    "vibes": []
   },
-  "frederic": {
-   "name": "Frederic.",
-   "genre": "Multi-genre",
-   "img": "https://cdn-images.dzcdn.net/images/artist/8be82b11a2011c9d1f1eb3d2302d5ed0/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
-  "frederiktollund": {
-   "name": "Frederik Tollund",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/frederiktollund.jpg?dateUpdated=1775299589190",
-   "top100": false,
-   "vibes": []
-  },
   "fredv": {
    "name": "Fred V",
    "genre": "Drum & Bass",
@@ -15775,6 +14704,13 @@
   },
   "fridadarko": {
    "name": "Frida Darko",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
+  "frieda": {
+   "name": "FRÏEDA",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -15934,13 +14870,6 @@
    "rank": 674,
    "vibes": []
   },
-  "gaaas": {
-   "name": "GAAAS",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "gabbana": {
    "name": "Gabbana",
    "genre": "Multi-genre",
@@ -15959,13 +14888,6 @@
    "name": "Gabbs",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/gabbs.jpg?dateUpdated=1779356391133",
-   "top100": false,
-   "vibes": []
-  },
-  "gabrielanddresden": {
-   "name": "Gabriel & Dresden",
-   "genre": "Multi-genre",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Joshgabrielanddavedresden.jpg/330px-Joshgabrielanddavedresden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "top100": false,
    "vibes": []
   },
@@ -16132,6 +15054,13 @@
    "top100": false,
    "vibes": []
   },
+  "gange": {
+   "name": "Gange",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "gantz": {
    "name": "Gantz",
    "genre": "Multi-genre",
@@ -16152,13 +15081,6 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/7517bf536ded7137283962033976cd7f/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "rank": 945,
-   "vibes": []
-  },
-  "garethwild": {
-   "name": "Gareth Wild",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/garethwild.jpg?dateUpdated=1490918400000",
-   "top100": false,
    "vibes": []
   },
   "garrettdavid": {
@@ -16219,6 +15141,13 @@
    "top100": false,
    "vibes": []
   },
+  "gayfelony": {
+   "name": "Gay Felony",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "gazi": {
    "name": "GAZI",
    "genre": "Multi-genre",
@@ -16237,13 +15166,6 @@
    "name": "GECO",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "geelane": {
-   "name": "Gee Lane",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/geelane.jpg?dateUpdated=1732274004000",
    "top100": false,
    "vibes": []
   },
@@ -16299,13 +15221,6 @@
     "melodic"
    ]
   },
-  "genetellem": {
-   "name": "Gene Tellem",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "geneva2": {
    "name": "Geneva (2)",
    "genre": "Multi-genre",
@@ -16322,13 +15237,6 @@
   },
   "genoelvonlilienstern": {
    "name": "Genoël von Lilienstern",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "georgebolton": {
-   "name": "George Bolton",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -16384,24 +15292,10 @@
    "top100": false,
    "vibes": []
   },
-  "georgmt": {
-   "name": "Georg MT",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "gerardoniva": {
    "name": "Gerardo Niva",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/gerardoniva.jpg?dateUpdated=1730214625000",
-   "top100": false,
-   "vibes": []
-  },
-  "gerd": {
-   "name": "Gerd",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -16733,13 +15627,6 @@
    "top100": false,
    "vibes": []
   },
-  "golpe": {
-   "name": "Golpe",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/golpe.jpg?dateUpdated=1752077096207",
-   "top100": false,
-   "vibes": []
-  },
   "goodboys": {
    "name": "GOODBOYS",
    "genre": "House",
@@ -16935,13 +15822,6 @@
     "melodic"
    ]
   },
-  "gregbrockmann": {
-   "name": "Greg Brockmann",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "greglord": {
    "name": "Greg Lord",
    "genre": "Multi-genre",
@@ -17020,13 +15900,6 @@
    "rank": 625,
    "vibes": []
   },
-  "gronk": {
-   "name": "Gronk",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "groovearmada": {
    "name": "Groove Armada",
    "genre": "Tech House",
@@ -17053,13 +15926,6 @@
    "name": "Grooverider",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/grooverider.jpg?dateUpdated=1187272638407",
-   "top100": false,
-   "vibes": []
-  },
-  "ground1": {
-   "name": "Ground (1)",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -17172,22 +16038,8 @@
    "top100": false,
    "vibes": []
   },
-  "guthrie": {
-   "name": "Guthrie",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/guthrie.jpg?dateUpdated=1741102931510",
-   "top100": false,
-   "vibes": []
-  },
   "guti": {
    "name": "Guti",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "gutkind": {
-   "name": "Gutkind",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -17270,13 +16122,6 @@
    "name": "gyrofield",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/gyrofield.jpg?dateUpdated=1788792302623",
-   "top100": false,
-   "vibes": []
-  },
-  "h1bou": {
-   "name": "h1bou",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -17553,13 +16398,6 @@
    "top100": false,
    "vibes": []
   },
-  "harripepper": {
-   "name": "Harri Pepper",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "harrisonbdp": {
    "name": "Harrison BDP",
    "genre": "Multi-genre",
@@ -17707,13 +16545,6 @@
    "top100": false,
    "vibes": []
   },
-  "hearthug": {
-   "name": "HearThug",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "heavora": {
    "name": "Heavora",
    "genre": "Multi-genre",
@@ -17747,13 +16578,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "hedonist": {
-   "name": "Hedonist",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "heelsandsouls": {
    "name": "Heels & Souls",
@@ -17830,13 +16654,6 @@
   },
   "hendrikbrown": {
    "name": "Hendrik Brown",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "henge": {
-   "name": "HENGE",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -17955,24 +16772,10 @@
    "rank": 957,
    "vibes": []
   },
-  "hifisean": {
-   "name": "Hifi Sean",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "hijinx": {
    "name": "HIJINX",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/hijinx.jpg?dateUpdated=1752576978000",
-   "top100": false,
-   "vibes": []
-  },
-  "hiki": {
-   "name": "Hi-Ki",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -18145,7 +16948,7 @@
    ]
   },
   "hoax": {
-   "name": "Hoax",
+   "name": "HOAX",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/hoax.jpg?dateUpdated=1675419456000",
    "top100": false,
@@ -18242,6 +17045,13 @@
    "top100": false,
    "vibes": []
   },
+  "hoomance": {
+   "name": "Hoomance",
+   "genre": "Multi-genre",
+   "img": "https://static.ra.co/images/profiles/square/hoomance.jpg?dateUpdated=1763612864000",
+   "top100": false,
+   "vibes": []
+  },
   "horsegiirl": {
    "name": "horsegiirL",
    "genre": "Techno",
@@ -18314,13 +17124,6 @@
    "name": "Huamaniser",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "hubey": {
-   "name": "hubey",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/hubey.jpg?dateUpdated=1792570582090",
    "top100": false,
    "vibes": []
   },
@@ -18617,13 +17420,6 @@
    "top100": false,
    "vibes": []
   },
-  "idiotyuuka": {
-   "name": "idiotYuuka",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/idiotyuuka.jpg?dateUpdated=1709137639000",
-   "top100": false,
-   "vibes": []
-  },
   "idrissd": {
    "name": "Idriss D",
    "genre": "Multi-genre",
@@ -18732,13 +17528,6 @@
    "top100": false,
    "vibes": []
   },
-  "ilovdaddyz": {
-   "name": "ILOVDADDYZ",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/ilovdaddyz.jpg?dateUpdated=1786446122467",
-   "top100": false,
-   "vibes": []
-  },
   "imanjanes": {
    "name": "Iman Janes",
    "genre": "Multi-genre",
@@ -18797,13 +17586,6 @@
   },
   "impulsivebehaviour": {
    "name": "Impulsive Behaviour",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "imus": {
-   "name": "imus",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -19252,20 +18034,6 @@
    "top100": false,
    "vibes": []
   },
-  "ivancarbone": {
-   "name": "Ivan Carbone",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/ivancarbone.jpg?dateUpdated=1759185434560",
-   "top100": false,
-   "vibes": []
-  },
-  "ivanolima": {
-   "name": "Iváno Lima",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/ivanolima.jpg?dateUpdated=1761209371000",
-   "top100": false,
-   "vibes": []
-  },
   "ivansmagghe": {
    "name": "Ivan Smagghe",
    "genre": "Multi-genre",
@@ -19407,13 +18175,6 @@
    "top100": false,
    "vibes": []
   },
-  "jackysommer": {
-   "name": "Jacky Sommer",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/jackysommer.jpg?dateUpdated=1781894379420",
-   "top100": false,
-   "vibes": []
-  },
   "jacquicunningham": {
    "name": "Jacqui Cunningham",
    "genre": "Multi-genre",
@@ -19432,13 +18193,6 @@
    "name": "Jaden Thompson",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/jadenthompson.jpg?dateUpdated=1796045568323",
-   "top100": false,
-   "vibes": []
-  },
-  "jadeseatle": {
-   "name": "Jade Seatle",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/jadeseatle.jpg?dateUpdated=1505749499000",
    "top100": false,
    "vibes": []
   },
@@ -19582,13 +18336,6 @@
    "top100": false,
    "vibes": []
   },
-  "jamesparker": {
-   "name": "James Parker",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/jamesparker.jpg?dateUpdated=1567396779057",
-   "top100": false,
-   "vibes": []
-  },
   "jamespepper": {
    "name": "James Pepper",
    "genre": "Multi-genre",
@@ -19600,13 +18347,6 @@
    "name": "James Poole",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "jamesruskin": {
-   "name": "James Ruskin",
-   "genre": "Multi-genre",
-   "img": "https://cdn-images.dzcdn.net/images/artist/4fa1d77f066cbf5a120a68981a2d5ccb/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "vibes": []
   },
@@ -19693,13 +18433,6 @@
    "top100": false,
    "vibes": []
   },
-  "janikatenn": {
-   "name": "Janika Tenn",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/janikatenn.jpg?dateUpdated=1778159858697",
-   "top100": false,
-   "vibes": []
-  },
   "janina": {
    "name": "Janina",
    "genre": "Multi-genre",
@@ -19711,13 +18444,6 @@
    "name": "Janis Zielinski",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/janiszielinski.jpg?dateUpdated=1685613572000",
-   "top100": false,
-   "vibes": []
-  },
-  "janko": {
-   "name": "Janko",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/janko.jpg?dateUpdated=1726569829000",
    "top100": false,
    "vibes": []
   },
@@ -19784,13 +18510,6 @@
    "top100": false,
    "vibes": []
   },
-  "jasonkaakoush": {
-   "name": "Jason Kaakoush",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/jasonkaakoush.jpg?dateUpdated=1494402430487",
-   "top100": false,
-   "vibes": []
-  },
   "jasonkitchen": {
    "name": "Jason Kitchen",
    "genre": "Multi-genre",
@@ -19828,13 +18547,6 @@
   },
   "jateen": {
    "name": "Jateen",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "javiercarballo": {
-   "name": "Javier Carballo",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -20151,13 +18863,6 @@
    "top100": false,
    "vibes": []
   },
-  "jensky": {
-   "name": "jensky",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "jentzen": {
    "name": "Jentzen",
    "genre": "Multi-genre",
@@ -20191,13 +18896,6 @@
    "name": "Jeremy Underground",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/jeremyunderground.jpg?dateUpdated=1507717921000",
-   "top100": false,
-   "vibes": []
-  },
-  "jeromerobins": {
-   "name": "Jerome Robins",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/jeromerobins.jpg?dateUpdated=1706005239000",
    "top100": false,
    "vibes": []
   },
@@ -20352,13 +19050,6 @@
    "top100": false,
    "vibes": []
   },
-  "jinsynth": {
-   "name": "Jin Synth",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "jipsey": {
    "name": "JIPSEY",
    "genre": "Multi-genre",
@@ -20422,13 +19113,6 @@
    "img": "https://cdn-images.dzcdn.net/images/artist/eec5a8c32ca9301a54295699c66eba91/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "rank": 967,
-   "vibes": []
-  },
-  "joana": {
-   "name": "Joana",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/joana.jpg?dateUpdated=1235668459000",
-   "top100": false,
    "vibes": []
   },
   "joanliver": {
@@ -20663,13 +19347,6 @@
     "vocal"
    ]
   },
-  "johnnychief": {
-   "name": "Johnny Chief",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/johnnychief.jpg?dateUpdated=1760491712000",
-   "top100": false,
-   "vibes": []
-  },
   "johnocallaghan": {
    "name": "John O'Callaghan",
    "genre": "Multi-genre",
@@ -20765,20 +19442,6 @@
    "vibes": [
     "melodic"
    ]
-  },
-  "jonaslandwehr": {
-   "name": "Jonas Landwehr",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/jonaslandwehr.jpg?dateUpdated=1495670400000",
-   "top100": false,
-   "vibes": []
-  },
-  "jonastuk": {
-   "name": "Jonas Tuk",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "jonasxenon": {
    "name": "Jonas Xenon",
@@ -20908,24 +19571,10 @@
    "top100": false,
    "vibes": []
   },
-  "jorgkuning": {
-   "name": "Jorg Kuning",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "jorisdelacroix": {
    "name": "Joris Delacroix",
    "genre": "Multi-genre",
    "img": "https://cdn-images.dzcdn.net/images/artist/3583bc164edc591db1d314f387b025e1/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
-  "joristurenhout": {
-   "name": "Joris Turenhout",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/joristurenhout.jpg?dateUpdated=1655725878000",
    "top100": false,
    "vibes": []
   },
@@ -21227,13 +19876,6 @@
    "rank": 720,
    "vibes": []
   },
-  "juliagovor": {
-   "name": "Julia Govor",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "julianahuxtable": {
    "name": "Juliana Huxtable",
    "genre": "Multi-genre",
@@ -21247,20 +19889,6 @@
    "img": "https://images.sk-static.com/images/media/profile_images/artists/9363154/huge_avatar",
    "top100": false,
    "rank": 973,
-   "vibes": []
-  },
-  "julianax": {
-   "name": "Juliana X",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "julianfeierabend": {
-   "name": "Julian Feierabend",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "julianfijma": {
@@ -21353,26 +19981,12 @@
    "top100": false,
    "vibes": []
   },
-  "juliotorres": {
-   "name": "Julio Torres",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/juliotorres.jpg?dateUpdated=1461110400000",
-   "top100": false,
-   "vibes": []
-  },
   "julyakarma": {
    "name": "Julya Karma",
    "genre": "House",
    "img": "https://static.ra.co/images/profiles/square/julyakarma.jpg?dateUpdated=1772742530227",
    "top100": false,
    "rank": 975,
-   "vibes": []
-  },
-  "julzlever": {
-   "name": "Julz Lever",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/julzlever.jpg?dateUpdated=1731960235793",
-   "top100": false,
    "vibes": []
   },
   "jumpingjackfrost": {
@@ -21413,7 +20027,7 @@
   "junkiekid": {
    "name": "Junkie Kid",
    "genre": "Multi-genre",
-   "img": "",
+   "img": "https://static.ra.co/images/profiles/square/junkiekid.jpg?dateUpdated=1780484840000",
    "top100": false,
    "vibes": []
   },
@@ -21463,13 +20077,6 @@
    "name": "Justin Martin",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "justinshaffer": {
-   "name": "Justin Shaffer",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/justinshaffer.jpg?dateUpdated=1790873854247",
    "top100": false,
    "vibes": []
   },
@@ -21546,13 +20153,6 @@
    "top100": false,
    "vibes": []
   },
-  "k1ngarthur": {
-   "name": "K1ng Arthur",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/k1ngarthur.jpg?dateUpdated=1789639258627",
-   "top100": false,
-   "vibes": []
-  },
   "kaai": {
    "name": "KAAI",
    "genre": "Multi-genre",
@@ -21582,13 +20182,6 @@
    "top100": false,
    "vibes": []
   },
-  "kabocana": {
-   "name": "KABOCANA",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "kadeejahstreets": {
    "name": "Kadeejah Streets",
    "genre": "Multi-genre",
@@ -21598,13 +20191,6 @@
   },
   "kaesar": {
    "name": "Kaesar",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kafim": {
-   "name": "Kafim",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -21624,13 +20210,6 @@
    "top100": false,
    "vibes": []
   },
-  "kaikai": {
-   "name": "KAIKAI",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "kailyncrabbe": {
    "name": "Kailyn Crabbe",
    "genre": "Multi-genre",
@@ -21642,13 +20221,6 @@
    "name": "KaioBarssalos",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/kaiobarssalos.jpg?dateUpdated=1580738912000",
-   "top100": false,
-   "vibes": []
-  },
-  "kairikomoda": {
-   "name": "Kairi Komoda",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kairikomoda.jpg?dateUpdated=1747144335593",
    "top100": false,
    "vibes": []
   },
@@ -21837,13 +20409,6 @@
    "top100": false,
    "vibes": []
   },
-  "karinaoksa": {
-   "name": "Karina Oksa",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "karinaschneider": {
    "name": "Karina Schneider",
    "genre": "Multi-genre",
@@ -21945,13 +20510,6 @@
   },
   "kasablanca": {
    "name": "Kasablanca",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kaseytaylor": {
-   "name": "Kasey Taylor",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -22098,13 +20656,6 @@
    "name": "Kat_Es",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "katesavage": {
-   "name": "Kate Savage",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/katesavage.jpg?dateUpdated=1767780894000",
    "top100": false,
    "vibes": []
   },
@@ -22361,20 +20912,6 @@
    "top100": false,
    "vibes": []
   },
-  "kenuk": {
-   "name": "Ken(UK)",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kenuk.jpg?dateUpdated=1761124620000",
-   "top100": false,
-   "vibes": []
-  },
-  "kenyaarakama": {
-   "name": "Kenya Arakama",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kenyaarakama.jpg?dateUpdated=1770401239430",
-   "top100": false,
-   "vibes": []
-  },
   "kenz": {
    "name": "KENZ",
    "genre": "Multi-genre",
@@ -22542,13 +21079,6 @@
    "top100": false,
    "vibes": []
   },
-  "khora": {
-   "name": "Khôra",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "khrome": {
    "name": "KHROME",
    "genre": "Multi-genre",
@@ -22619,13 +21149,6 @@
    "top100": false,
    "vibes": []
   },
-  "kidlib": {
-   "name": "Kid Lib",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "kidoo": {
    "name": "Kidoo",
    "genre": "Tech House",
@@ -22638,13 +21161,6 @@
    "name": "Kieran Landwehr",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kihiranaoki": {
-   "name": "Kihira Naoki",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/kihiranaoki.jpg?dateUpdated=1495464756737",
    "top100": false,
    "vibes": []
   },
@@ -22681,13 +21197,6 @@
   },
   "kikiorix": {
    "name": "Kikiorix",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kili3": {
-   "name": "Kili (3)",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -22809,13 +21318,6 @@
    "top100": false,
    "vibes": []
   },
-  "kingchuga": {
-   "name": "King Chuga",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "kingsoftherollers": {
    "name": "Kings of the Rollers",
    "genre": "Multi-genre",
@@ -22892,13 +21394,6 @@
    "name": "KISEWA",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/kisewa.jpg?dateUpdated=1767780912000",
-   "top100": false,
-   "vibes": []
-  },
-  "kitsta": {
-   "name": "Kitsta",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kitsta.jpg?dateUpdated=1646825398837",
    "top100": false,
    "vibes": []
   },
@@ -23032,13 +21527,6 @@
    "top100": false,
    "vibes": []
   },
-  "kmartin": {
-   "name": "K. Martin",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kmartin.jpg?dateUpdated=1780473290463",
-   "top100": false,
-   "vibes": []
-  },
   "kmotionz": {
    "name": "K Motionz",
    "genre": "Multi-genre",
@@ -23062,13 +21550,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "kobashimitsuki": {
-   "name": "Kobashi Mitsuki",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "kobosil": {
    "name": "Kobosil",
@@ -23223,24 +21704,10 @@
    "top100": false,
    "vibes": []
   },
-  "koopmusik": {
-   "name": "Koopmusik",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/Koopmusik.jpg?dateUpdated=1680082868000",
-   "top100": false,
-   "vibes": []
-  },
   "koperblond": {
    "name": "Koperblond",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kopy": {
-   "name": "KOPY",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kopy.jpg?dateUpdated=1673260138000",
    "top100": false,
    "vibes": []
   },
@@ -23258,13 +21725,6 @@
    "name": "Korsakoff",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "koruth": {
-   "name": "Koruth",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/koruth.jpg?dateUpdated=1704973208000",
    "top100": false,
    "vibes": []
   },
@@ -23363,24 +21823,10 @@
    "top100": false,
    "vibes": []
   },
-  "krisguilty": {
-   "name": "Kris Guilty",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "kristinvelvet": {
    "name": "Kristin Velvet",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/kristinvelvet.jpg?dateUpdated=1764417316007",
-   "top100": false,
-   "vibes": []
-  },
-  "kriya": {
-   "name": "KRIYA",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -23456,13 +21902,6 @@
    "top100": false,
    "vibes": []
   },
-  "ksenyeah": {
-   "name": "Ksenyeah",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/ksenyeah.jpg?dateUpdated=1765397187693",
-   "top100": false,
-   "vibes": []
-  },
   "kshmr": {
    "name": "KSHMR",
    "genre": "Big Room",
@@ -23505,13 +21944,6 @@
    "name": "Kuba'97",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kubok": {
-   "name": "Kubok",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kubok.jpg?dateUpdated=1636627925000",
    "top100": false,
    "vibes": []
   },
@@ -23580,13 +22012,6 @@
    "top100": false,
    "vibes": []
   },
-  "kuriozum": {
-   "name": "Kuriozum",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "kuss": {
    "name": "KUSS",
    "genre": "Multi-genre",
@@ -23615,22 +22040,8 @@
    "top100": false,
    "vibes": []
   },
-  "kvge": {
-   "name": "KVGE",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kvge.jpg?dateUpdated=1794831551000",
-   "top100": false,
-   "vibes": []
-  },
   "kvlr": {
    "name": "KVLR",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kwake": {
-   "name": "KWAKE",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -23640,13 +22051,6 @@
    "name": "kwality",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kwartz": {
-   "name": "Kwartz",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/kwartz.jpg?dateUpdated=1467716594477",
    "top100": false,
    "vibes": []
   },
@@ -23687,20 +22091,6 @@
    "vibes": [
     "melodic"
    ]
-  },
-  "kylecortis": {
-   "name": "Kyle Cortis",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "kylegeiger": {
-   "name": "Kyle Geiger",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "kylehall": {
    "name": "Kyle Hall",
@@ -23810,13 +22200,6 @@
    "rank": 985,
    "vibes": []
   },
-  "ladydeep": {
-   "name": "Lady Deep",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/ladydeep.jpg?dateUpdated=1756378531000",
-   "top100": false,
-   "vibes": []
-  },
   "ladymonix": {
    "name": "LADYMONIX",
    "genre": "Multi-genre",
@@ -23923,6 +22306,13 @@
    "top100": false,
    "vibes": []
   },
+  "lamache": {
+   "name": "Lamache",
+   "genre": "Multi-genre",
+   "img": "https://static.ra.co/images/profiles/lamache.jpg?dateUpdated=1776950543520",
+   "top100": false,
+   "vibes": []
+  },
   "lamalanoche": {
    "name": "La Mala Noche",
    "genre": "Multi-genre",
@@ -23989,7 +22379,7 @@
   "larasinclair": {
    "name": "Lara Sinclair",
    "genre": "Multi-genre",
-   "img": "",
+   "img": "https://static.ra.co/images/profiles/square/larasinclair.jpg?dateUpdated=1741267733703",
    "top100": false,
    "vibes": []
   },
@@ -23997,13 +22387,6 @@
    "name": "Larria",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/larria.jpg?dateUpdated=1617868927000",
-   "top100": false,
-   "vibes": []
-  },
-  "larsgoldammer": {
-   "name": "Lars Goldammer",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -24021,13 +22404,6 @@
    "top100": false,
    "vibes": []
   },
-  "latenightworkout": {
-   "name": "Late Night Workout",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "latenitetuffguy": {
    "name": "Late Nite Tuff Guy",
    "genre": "Multi-genre",
@@ -24039,13 +22415,6 @@
    "name": "Late Replies",
    "genre": "Multi-genre",
    "img": "https://cdn-images.dzcdn.net/images/artist/61c39f625ca4661629d0ac28bd129102/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
-  "laurabcr": {
-   "name": "Laura BCR",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -24086,13 +22455,6 @@
    "vibes": [
     "melodic"
    ]
-  },
-  "lauravanhal": {
-   "name": "Laura van Hal",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/lauravanhal.jpg?dateUpdated=1768895173063",
-   "top100": false,
-   "vibes": []
   },
   "lauraweaver": {
    "name": "Laura Weaver",
@@ -24420,20 +22782,6 @@
    "top100": false,
    "vibes": []
   },
-  "lefblom": {
-   "name": "Lefblom",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "lefse": {
-   "name": "LEFSE",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "leftfield": {
    "name": "Leftfield",
    "genre": "Multi-genre",
@@ -24450,13 +22798,6 @@
   },
   "leith": {
    "name": "Leith",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "lekkerfaces": {
-   "name": "Lekkerfaces",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -24602,13 +22943,6 @@
    "name": "Lewis Carroll",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/lewiscarroll.jpg?dateUpdated=1790696149747",
-   "top100": false,
-   "vibes": []
-  },
-  "lewisfautzi": {
-   "name": "Lewis Fautzi",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -24946,13 +23280,6 @@
    "top100": false,
    "vibes": []
   },
-  "lisdalton": {
-   "name": "Lis Dalton",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "lisek": {
    "name": "Lisek",
    "genre": "Multi-genre",
@@ -25180,13 +23507,6 @@
    "top100": false,
    "vibes": []
   },
-  "loktibrada": {
-   "name": "Loktibrada",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "lolacerise": {
    "name": "Lola Cerise",
    "genre": "Multi-genre",
@@ -25334,13 +23654,6 @@
    "name": "Los Canarios",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "losoul": {
-   "name": "Losoul",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/losoul.jpg?dateUpdated=1527943471000",
    "top100": false,
    "vibes": []
   },
@@ -25498,24 +23811,10 @@
    "top100": false,
    "vibes": []
   },
-  "lowfek": {
-   "name": "lowfek",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/lowfek.jpg?dateUpdated=1725293765000",
-   "top100": false,
-   "vibes": []
-  },
   "lowjack": {
    "name": "Low Jack",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "lowprofile": {
-   "name": "Lowprofile",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/lowprofile.jpg?dateUpdated=1774949724000",
    "top100": false,
    "vibes": []
   },
@@ -25705,13 +24004,6 @@
    "top100": false,
    "vibes": []
   },
-  "lucascabello": {
-   "name": "Lucas Cabello",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "lucatesta": {
    "name": "Luca Testa",
    "genre": "Big Room",
@@ -25828,13 +24120,6 @@
    "top100": false,
    "vibes": []
   },
-  "luckylube": {
-   "name": "Lucky Lube",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "lucylennox": {
    "name": "Lucy Lennox",
    "genre": "Multi-genre",
@@ -25851,13 +24136,6 @@
   },
   "luffy2": {
    "name": "Luffy (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "lui6": {
-   "name": "Lui (6)",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -25976,13 +24254,6 @@
     "underground"
    ]
   },
-  "lukesolomon": {
-   "name": "Luke Solomon",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "lukeuna": {
    "name": "Luke Una",
    "genre": "Multi-genre",
@@ -26013,13 +24284,6 @@
   },
   "lumiere": {
    "name": "Lumiere",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "lumiina": {
-   "name": "LUMIINA",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -26070,13 +24334,6 @@
   },
   "luxivillar": {
    "name": "Luxi Villar",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "luzi2": {
-   "name": "LUZI (2)",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -26278,13 +24535,6 @@
    "top100": false,
    "vibes": []
   },
-  "macysee": {
-   "name": "Macy See",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "madagain2": {
    "name": "Mad.Again (2)",
    "genre": "Multi-genre",
@@ -26365,13 +24615,6 @@
    "name": "mad miran",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/madmiran.jpg?dateUpdated=1694510743000",
-   "top100": false,
-   "vibes": []
-  },
-  "madmotormiquel": {
-   "name": "Madmotormiquel",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/madmotormiquel.jpg?dateUpdated=1559123980000",
    "top100": false,
    "vibes": []
   },
@@ -26472,13 +24715,6 @@
    "name": "MAGDALENA MAY",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/magdalenamay.jpg?dateUpdated=1781880138217",
-   "top100": false,
-   "vibes": []
-  },
-  "maggysmiss": {
-   "name": "Maggy Smiss",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/maggysmiss.jpg?dateUpdated=1657721570000",
    "top100": false,
    "vibes": []
   },
@@ -26643,13 +24879,6 @@
    "rank": 999,
    "vibes": []
   },
-  "makipolne": {
-   "name": "Maki Polne",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "makoto": {
    "name": "Makoto",
    "genre": "Multi-genre",
@@ -26659,13 +24888,6 @@
   },
   "maksim": {
    "name": "Maksim",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "maksimdark": {
-   "name": "Maksim Dark",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -26780,20 +25002,6 @@
    "top100": false,
    "vibes": []
   },
-  "mambaexe": {
-   "name": "mamba.exe",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "mambidexter": {
-   "name": "Mambi Dexter",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/mambidexter.jpg?dateUpdated=1782256133877",
-   "top100": false,
-   "vibes": []
-  },
   "mammo": {
    "name": "Mammo",
    "genre": "Multi-genre",
@@ -26886,20 +25094,6 @@
    "top100": false,
    "vibes": []
   },
-  "mangoboogy": {
-   "name": "Mango Boogy",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "manguito": {
-   "name": "Manguito",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/manguito.jpg?dateUpdated=1758102162000",
-   "top100": false,
-   "vibes": []
-  },
   "manifestdestiny": {
    "name": "Manifest Destiny",
    "genre": "Multi-genre",
@@ -26946,13 +25140,6 @@
    "name": "Man Power",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "mansun": {
-   "name": "Mansun",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/mansun.jpg?dateUpdated=1736420177000",
    "top100": false,
    "vibes": []
   },
@@ -27030,13 +25217,6 @@
    "name": "MARA BRAVO",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "maraghodoy": {
-   "name": "Mara Ghodoy",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/maraghodoy.jpg?dateUpdated=1794915071000",
    "top100": false,
    "vibes": []
   },
@@ -27412,13 +25592,6 @@
   },
   "marinaherlop": {
    "name": "Marina Herlop",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "marinalovic": {
-   "name": "Marina Lović",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -27922,13 +26095,6 @@
    "top100": false,
    "vibes": []
   },
-  "maryjane": {
-   "name": "Mary Jane",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "marylake": {
    "name": "Mary Lake",
    "genre": "Multi-genre",
@@ -27968,13 +26134,6 @@
    "name": "MASCHINO",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "maseriche": {
-   "name": "Maseriche",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/maseriche.jpg?dateUpdated=1794860418853",
    "top100": false,
    "vibes": []
   },
@@ -28033,13 +26192,6 @@
   },
   "massimilianopagliara": {
    "name": "Massimiliano Pagliara",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "masstive": {
-   "name": "Masstive",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -28208,13 +26360,6 @@
    "top100": false,
    "vibes": []
   },
-  "matthewdexter": {
-   "name": "Matthew Dexter",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "matthewneequaye": {
    "name": "Matthew Neequaye",
    "genre": "Multi-genre",
@@ -28224,13 +26369,6 @@
   },
   "matthias1": {
    "name": "Matthias (1)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "matthiaskaiser": {
-   "name": "Matthias Kaiser",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -28289,13 +26427,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "mattychiabi": {
-   "name": "Matty Chiabi",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/mattychiabi.jpg?dateUpdated=1770123838193",
-   "top100": false,
-   "vibes": []
   },
   "mattyralph": {
    "name": "Matty Ralph",
@@ -28440,13 +26571,6 @@
    "top100": false,
    "vibes": []
   },
-  "maximeraki": {
-   "name": "Maxi Meraki",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/maximeraki.jpg?dateUpdated=1786888746147",
-   "top100": false,
-   "vibes": []
-  },
   "maximilian": {
    "name": "Maximilian",
    "genre": "Multi-genre",
@@ -28480,13 +26604,6 @@
    "name": "MAX KUESTERS",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "maxrenn": {
-   "name": "Max Renn",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/maxrenn.jpg?dateUpdated=1795112783667",
    "top100": false,
    "vibes": []
   },
@@ -28642,13 +26759,6 @@
    "rank": 730,
    "vibes": []
   },
-  "mctexas": {
-   "name": "MC Texas",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "mdngt": {
    "name": "mdngt",
    "genre": "Multi-genre",
@@ -28658,13 +26768,6 @@
   },
   "meakin": {
    "name": "MEAKIN",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "measuredivide": {
-   "name": "Measure Divide",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -28765,13 +26868,6 @@
    "top100": false,
    "vibes": []
   },
-  "mele": {
-   "name": "Melé",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/mele.jpg?dateUpdated=1500508800000",
-   "top100": false,
-   "vibes": []
-  },
   "melinaserser": {
    "name": "Melina Serser",
    "genre": "Multi-genre",
@@ -28819,13 +26915,6 @@
   },
   "memyselfandi": {
    "name": "me, myself &i",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "mendel": {
-   "name": "Mendel",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -28901,6 +26990,13 @@
    "top100": false,
    "vibes": []
   },
+  "mesme": {
+   "name": "Mesmé",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "messie": {
    "name": "MESSIE",
    "genre": "Multi-genre",
@@ -28926,29 +27022,8 @@
    "top100": false,
    "vibes": []
   },
-  "meute": {
-   "name": "MEUTE",
-   "genre": "Multi-genre",
-   "img": "https://cdn-images.dzcdn.net/images/artist/90e70f763b51147974f6c4369011e604/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
   "meyem": {
    "name": "MEYEM",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "mezmonty": {
-   "name": "Mez Monty",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/mezmonty.jpg?dateUpdated=1768287892723",
-   "top100": false,
-   "vibes": []
-  },
-  "mhairi": {
-   "name": "Mha iri",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -29107,13 +27182,6 @@
   },
   "mickyhurts": {
    "name": "Micky Hurts",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "microchic": {
-   "name": "Microchic",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -29298,13 +27366,6 @@
    "top100": false,
    "vibes": []
   },
-  "mikerish": {
-   "name": "Mike Rish",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "mikeservito": {
    "name": "Mike Servito",
    "genre": "Multi-genre",
@@ -29386,22 +27447,8 @@
     "melodic"
    ]
   },
-  "milamorr": {
-   "name": "Mila Morr",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/milamorr.jpg?dateUpdated=1692310283000",
-   "top100": false,
-   "vibes": []
-  },
   "milenaadamis": {
    "name": "Milena Adamis",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "milesfrommars": {
-   "name": "Miles From Mars",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -29444,13 +27491,6 @@
   },
   "millu": {
    "name": "Millú",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "millyonair": {
-   "name": "Milly on Air",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -29540,13 +27580,6 @@
    "name": "Mindstate",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "minehero": {
-   "name": "Minehero",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/minehero.jpg?dateUpdated=1770116212000",
    "top100": false,
    "vibes": []
   },
@@ -29706,13 +27739,6 @@
    "vibes": [
     "melodic"
    ]
-  },
-  "misspuppy": {
-   "name": "Miss Puppy",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "misterwillis": {
    "name": "Mister Willis",
@@ -29997,13 +28023,6 @@
    "top100": false,
    "vibes": []
   },
-  "monkeytimers": {
-   "name": "Monkey Timers",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/monkeytimers.jpg?dateUpdated=1471533578000",
-   "top100": false,
-   "vibes": []
-  },
   "monolink": {
    "name": "Monolink",
    "genre": "Techno",
@@ -30014,13 +28033,6 @@
   },
   "monolyth": {
    "name": "Monolyth",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "monophonik": {
-   "name": "Monophonik",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -30098,29 +28110,8 @@
    "top100": false,
    "vibes": []
   },
-  "moraitov": {
-   "name": "Moraitov",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "mordeaux": {
-   "name": "Mordeaux",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "mordi": {
    "name": "Mordi",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "more3": {
-   "name": "More (3)",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -30248,13 +28239,6 @@
    "top100": false,
    "vibes": []
   },
-  "moulin": {
-   "name": "Moulin",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "mounique": {
    "name": "moUnique",
    "genre": "Multi-genre",
@@ -30343,13 +28327,6 @@
    "name": "MPH (1)",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "mrak": {
-   "name": "MRAK",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/mrak.jpg?dateUpdated=1700047330000",
    "top100": false,
    "vibes": []
   },
@@ -30454,13 +28431,6 @@
    "top100": false,
    "vibes": []
   },
-  "muimui": {
-   "name": "Mui Mui",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/muimui.jpg?dateUpdated=1682590251000",
-   "top100": false,
-   "vibes": []
-  },
   "mulligan": {
    "name": "MULLIGAN",
    "genre": "Multi-genre",
@@ -30480,6 +28450,13 @@
    "name": "Mungo Sound Machine",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/mungosoundmachine.jpg?dateUpdated=1721772979000",
+   "top100": false,
+   "vibes": []
+  },
+  "murf": {
+   "name": "Murf",
+   "genre": "Multi-genre",
+   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -30505,24 +28482,10 @@
    "top100": false,
    "vibes": []
   },
-  "musa": {
-   "name": "musa",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "mute": {
    "name": "Mute.",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/mute.jpg?dateUpdated=1243009856000",
-   "top100": false,
-   "vibes": []
-  },
-  "mvche": {
-   "name": "MVCHE",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -30577,13 +28540,6 @@
   },
   "myohmy": {
    "name": "MYOHMY",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "myris": {
-   "name": "Myris",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -30659,10 +28615,10 @@
    "top100": false,
    "vibes": []
   },
-  "nada": {
-   "name": "Naďa",
+  "nadiabelair": {
+   "name": "Nadia Bel Air",
    "genre": "Multi-genre",
-   "img": "https://cdn-images.dzcdn.net/images/artist/f8653411fa55023e292d0f26a1676616/1000x1000-000000-80-0-0.jpg",
+   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -30677,13 +28633,6 @@
    "name": "Nadia Struiwigh",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/nadiastruiwigh.jpg?dateUpdated=1756970007473",
-   "top100": false,
-   "vibes": []
-  },
-  "nadiasummer": {
-   "name": "Nadia Summer",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/nadiasummer.jpg?dateUpdated=1684829673000",
    "top100": false,
    "vibes": []
   },
@@ -30793,13 +28742,6 @@
    "name": "Narciss",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "naska": {
-   "name": "Naska",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/naska.jpg?dateUpdated=1652880244540",
    "top100": false,
    "vibes": []
   },
@@ -30931,13 +28873,6 @@
   },
   "natsuki": {
    "name": "Natsuki",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "natta": {
-   "name": "NATTA",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -31077,20 +29012,6 @@
    "top100": false,
    "vibes": []
   },
-  "neibiss": {
-   "name": "Neibiss",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/neibiss.jpg?dateUpdated=1725287528000",
-   "top100": false,
-   "vibes": []
-  },
-  "neidex": {
-   "name": "Neidex",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "neillandstrumm": {
    "name": "Neil Landstrumm",
    "genre": "Multi-genre",
@@ -31116,13 +29037,6 @@
    "name": "Nelly",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "neloh": {
-   "name": "Neloh",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/neloh.jpg?dateUpdated=1794828703000",
    "top100": false,
    "vibes": []
   },
@@ -31156,13 +29070,6 @@
   },
   "neonwasabi": {
    "name": "Neon Wasabi",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "neophyte": {
-   "name": "Neophyte",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -31466,13 +29373,6 @@
     "hard"
    ]
   },
-  "nicounejad": {
-   "name": "Nicou Nejad",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/nicounejad.jpg?dateUpdated=1771235727000",
-   "top100": false,
-   "vibes": []
-  },
   "nicvesperi": {
    "name": "Nic Vesperi",
    "genre": "Multi-genre",
@@ -31611,13 +29511,6 @@
    "rank": 613,
    "vibes": []
   },
-  "nikothek1d": {
-   "name": "NIKO THE K1D",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "niks": {
    "name": "NIKS",
    "genre": "Multi-genre",
@@ -31705,6 +29598,13 @@
    "top100": false,
    "vibes": []
   },
+  "ninetree": {
+   "name": "Ninetree",
+   "genre": "Multi-genre",
+   "img": "https://static.ra.co/images/profiles/square/ninetree.jpg?dateUpdated=1781713419000",
+   "top100": false,
+   "vibes": []
+  },
   "ninobrown": {
    "name": "Nino Brown",
    "genre": "Multi-genre",
@@ -31779,13 +29679,6 @@
    "top100": false,
    "vibes": []
   },
-  "nobena": {
-   "name": "nobena",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "nobuharumorimoto": {
    "name": "Nobuharu Morimoto",
    "genre": "Multi-genre",
@@ -31822,29 +29715,8 @@
    "top100": false,
    "vibes": []
   },
-  "nofex": {
-   "name": "NOFEX",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/nofex.jpg?dateUpdated=1783157762923",
-   "top100": false,
-   "vibes": []
-  },
   "nogaerez": {
    "name": "Noga Erez",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "nohlim": {
-   "name": "nohlim",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "noia": {
-   "name": "NOIA",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -31872,13 +29744,6 @@
    "top100": false,
    "vibes": []
   },
-  "noisenotwar": {
-   "name": "Noise Not War",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/noisenotwar.jpg?dateUpdated=1795006495490",
-   "top100": false,
-   "vibes": []
-  },
   "noizar": {
    "name": "Noizar",
    "genre": "Multi-genre",
@@ -31887,7 +29752,7 @@
    "vibes": []
   },
   "nomad": {
-   "name": "Nomad",
+   "name": "No:mad",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/nomad.jpg?dateUpdated=1495298109150",
    "top100": false,
@@ -31902,13 +29767,6 @@
   },
   "nonogigsta": {
    "name": "Nono Gigsta",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "nonpunire": {
-   "name": "Non Punire",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -31978,13 +29836,6 @@
    "name": "Norman Nodge",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "norot": {
-   "name": "NORO$T",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/norot.jpg?dateUpdated=1759394670000",
    "top100": false,
    "vibes": []
   },
@@ -32100,20 +29951,6 @@
    "top100": false,
    "vibes": []
   },
-  "novze": {
-   "name": "NOVZE",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/novze.jpg?dateUpdated=1655292712000",
-   "top100": false,
-   "vibes": []
-  },
-  "noway": {
-   "name": "NO WAY",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "nowosad": {
    "name": "Nowosad",
    "genre": "Multi-genre",
@@ -32137,13 +29974,6 @@
   },
   "noxvahn": {
    "name": "Nox Vahn",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "npcgroove": {
-   "name": "NPCgroove",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -32186,31 +30016,10 @@
    "rank": 832,
    "vibes": []
   },
-  "nuncapara2": {
-   "name": "NUNCA PARA (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "nurb": {
    "name": "Nur B",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/nurb.jpg?dateUpdated=1702916389000",
-   "top100": false,
-   "vibes": []
-  },
-  "nusnoom": {
-   "name": "NUSNOOM",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/nusnoom.jpg?dateUpdated=1778216500787",
-   "top100": false,
-   "vibes": []
-  },
-  "nutone": {
-   "name": "Nu:Tone",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -32522,13 +30331,6 @@
    "rank": 1032,
    "vibes": []
   },
-  "okgiorgio": {
-   "name": "okgiorgio",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/okgiorgio.jpg?dateUpdated=1725289268000",
-   "top100": false,
-   "vibes": []
-  },
   "oklou": {
    "name": "Oklou",
    "genre": "Bass",
@@ -32539,13 +30341,6 @@
   },
   "oko1": {
    "name": "OKO (1)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "oksy": {
-   "name": "OKSY",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -32565,10 +30360,10 @@
    "top100": false,
    "vibes": []
   },
-  "oldboy": {
-   "name": "Oldboy",
+  "oldshoes": {
+   "name": "Oldshoes",
    "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/oldboy.jpg?dateUpdated=1320703466000",
+   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -32615,26 +30410,12 @@
    "top100": false,
    "vibes": []
   },
-  "oliverhafenbauer": {
-   "name": "Oliver Hafenbauer",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "oliverheldens": {
    "name": "Oliver Heldens",
    "genre": "House",
    "img": "https://images.sk-static.com/images/media/profile_images/artists/7776184/huge_avatar",
    "top100": true,
    "rank": 39,
-   "vibes": []
-  },
-  "oliverhuntemann": {
-   "name": "Oliver Huntemann",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "oliverr": {
@@ -32679,20 +30460,6 @@
    "top100": false,
    "vibes": []
   },
-  "olympe4000": {
-   "name": "Olympe4000",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "omaar": {
-   "name": "OMAAR",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "omaks": {
    "name": "OMAKS",
    "genre": "Multi-genre",
@@ -32724,20 +30491,6 @@
   },
   "omarsherif": {
    "name": "Omar Sherif",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "ombra": {
-   "name": "Ombra",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "omemegangimari": {
-   "name": "omeme_gangimari",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -32795,13 +30548,6 @@
    "top100": false,
    "vibes": []
   },
-  "onemilliontoys": {
-   "name": "One Million Toys",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "onlyfire": {
    "name": "Only Fire",
    "genre": "Multi-genre",
@@ -32839,13 +30585,6 @@
    "rank": 1033,
    "vibes": []
   },
-  "oolia": {
-   "name": "OOLIA",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "oonaghhaines": {
    "name": "Oonagh Haines",
    "genre": "Multi-genre",
@@ -32874,6 +30613,13 @@
    "top100": false,
    "vibes": []
   },
+  "opoku": {
+   "name": "Opoku",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "oppidan": {
    "name": "Oppidan",
    "genre": "House",
@@ -32888,13 +30634,6 @@
    "name": "Optimo (Espacio)",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "optimuss": {
-   "name": "Optimuss",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/optimuss.jpg?dateUpdated=1790676652000",
    "top100": false,
    "vibes": []
   },
@@ -32930,13 +30669,6 @@
    "name": "Orbital",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "orfigyal": {
-   "name": "ORFIGYAL",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/orfigyal.jpg?dateUpdated=1779708724370",
    "top100": false,
    "vibes": []
   },
@@ -33100,13 +30832,6 @@
    "name": "Oxia",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "ozan": {
-   "name": "Ozan",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/ozan.jpg?dateUpdated=1761012284507",
    "top100": false,
    "vibes": []
   },
@@ -33405,13 +31130,6 @@
    "rank": 1038,
    "vibes": []
   },
-  "parraforcuva": {
-   "name": "Parra for Cuva",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "parris": {
    "name": "Parris",
    "genre": "Multi-genre",
@@ -33439,13 +31157,6 @@
    "name": "PARTIGIRL",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/partigirl.jpg?dateUpdated=1746001787000",
-   "top100": false,
-   "vibes": []
-  },
-  "parts": {
-   "name": "PARTS",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -33591,13 +31302,6 @@
   },
   "pau6": {
    "name": "PAU (6)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "paulacazenave": {
-   "name": "Paula Cazenave",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -33759,13 +31463,6 @@
    "vibes": [
     "underground"
    ]
-  },
-  "pbl1": {
-   "name": "PBL (1)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "peach": {
    "name": "Peach",
@@ -33989,13 +31686,6 @@
    "top100": false,
    "vibes": []
   },
-  "petecannon": {
-   "name": "Pete Cannon",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "peterblue": {
    "name": "PETERBLUE",
    "genre": "Hard Techno",
@@ -34168,13 +31858,6 @@
    "top100": false,
    "vibes": []
   },
-  "philty": {
-   "name": "PHIL TY",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/philty.jpg?dateUpdated=1739805939340",
-   "top100": false,
-   "vibes": []
-  },
   "philweeks": {
    "name": "Phil Weeks",
    "genre": "Multi-genre",
@@ -34320,24 +32003,10 @@
     "mainstream"
    ]
   },
-  "pinotello": {
-   "name": "Pinotello",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "pinto": {
    "name": "Pinto",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "pip3dr3am": {
-   "name": "PIP3DR3AM",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/pip3dr3am.jpg?dateUpdated=1731092975473",
    "top100": false,
    "vibes": []
   },
@@ -34439,13 +32108,6 @@
    "img": "https://images.sk-static.com/images/media/profile_images/artists/951509/huge_avatar",
    "top100": true,
    "rank": 90,
-   "vibes": []
-  },
-  "platt": {
-   "name": "Platt",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "playerdave": {
@@ -34600,6 +32262,13 @@
    "top100": false,
    "vibes": []
   },
+  "pooley": {
+   "name": "Pooley",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "porcelain": {
    "name": "Porcelain",
    "genre": "Multi-genre",
@@ -34664,13 +32333,6 @@
    "name": "Praxys",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/praxys.jpg?dateUpdated=1776675819000",
-   "top100": false,
-   "vibes": []
-  },
-  "prdepartment": {
-   "name": "PR Department",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -34760,13 +32422,6 @@
    "top100": false,
    "vibes": []
   },
-  "privatepress": {
-   "name": "Private Press",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/privatepress.jpg?dateUpdated=1521476462000",
-   "top100": false,
-   "vibes": []
-  },
   "prizefight": {
    "name": "Prizefight",
    "genre": "Multi-genre",
@@ -34811,13 +32466,6 @@
   },
   "project313": {
    "name": "Project 313",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "prometheus": {
-   "name": "Prometheus",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -34893,13 +32541,6 @@
    "name": "PSYKEDELIA",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "puccikat": {
-   "name": "PucciKat",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/puccikat.jpg?dateUpdated=1793879415000",
    "top100": false,
    "vibes": []
   },
@@ -35019,13 +32660,6 @@
   },
   "pythius": {
    "name": "Pythius",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "pza": {
-   "name": "PØZA",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -35172,13 +32806,6 @@
    "rank": 1047,
    "vibes": []
   },
-  "rach3": {
-   "name": "RACH (3)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "rachelnoon": {
    "name": "Rachel Noon",
    "genre": "Multi-genre",
@@ -35188,13 +32815,6 @@
   },
   "radian": {
    "name": "Radian",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "radicalredemption": {
-   "name": "Radical Redemption",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -35277,20 +32897,6 @@
    "top100": false,
    "vibes": []
   },
-  "rafasiles": {
-   "name": "Rafa Siles",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "rafiki": {
-   "name": "Rafiki",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "rage3": {
    "name": "RAGE (3)",
    "genre": "Multi-genre",
@@ -35358,13 +32964,6 @@
     "underground"
    ]
   },
-  "ranairavani": {
-   "name": "Rana Iravani",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "randali": {
    "name": "Randali",
    "genre": "Multi-genre",
@@ -35397,24 +32996,10 @@
    "rank": 1049,
    "vibes": []
   },
-  "raph": {
-   "name": "RA PH",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "raphaeldincsoy": {
    "name": "Raphael Dincsoy",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/raphaeldincsoy.jpg?dateUpdated=1510531200000",
-   "top100": false,
-   "vibes": []
-  },
-  "rar": {
-   "name": "RAR",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -35451,13 +33036,6 @@
    "name": "Raul Ortiz",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/raulortiz.jpg?dateUpdated=1711992477000",
-   "top100": false,
-   "vibes": []
-  },
-  "raulpacheco": {
-   "name": "Raúl Pacheco",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -35525,13 +33103,6 @@
    "name": "Ray Keith",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/raykeith.jpg?dateUpdated=1449500360670",
-   "top100": false,
-   "vibes": []
-  },
-  "razzor": {
-   "name": "Razzor",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -35729,13 +33300,6 @@
     "underground"
    ]
   },
-  "reiss": {
-   "name": "Reiss",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/reiss.jpg?dateUpdated=1463075925090",
-   "top100": false,
-   "vibes": []
-  },
   "rekazalan": {
    "name": "Reka Zalan",
    "genre": "Multi-genre",
@@ -35810,6 +33374,13 @@
    "name": "renai",
    "genre": "Multi-genre",
    "img": "",
+   "top100": false,
+   "vibes": []
+  },
+  "renatoratier": {
+   "name": "Renato Ratier",
+   "genre": "Multi-genre",
+   "img": "https://cdn-images.dzcdn.net/images/artist/b7cd3295bc9d0fd9bc0a4107f5ec8f71/1000x1000-000000-80-0-0.jpg",
    "top100": false,
    "vibes": []
   },
@@ -36163,10 +33734,10 @@
    "top100": false,
    "vibes": []
   },
-  "rikk2": {
-   "name": "Rikk (2)",
+  "rikhter": {
+   "name": "RIKHTER",
    "genre": "Multi-genre",
-   "img": "",
+   "img": "https://static.ra.co/images/profiles/square/rikhter.jpg?dateUpdated=1674680557733",
    "top100": false,
    "vibes": []
   },
@@ -36247,13 +33818,6 @@
    "img": "https://static.ra.co/images/profiles/square/risataniguchi.jpg?dateUpdated=1768382140573",
    "top100": false,
    "rank": 1057,
-   "vibes": []
-  },
-  "riva": {
-   "name": "Riva",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "rivastarr": {
@@ -36378,29 +33942,8 @@
    "top100": false,
    "vibes": []
   },
-  "robsessive": {
-   "name": "Robsessive",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "robstrobe": {
    "name": "Rob Strobe",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "rod": {
-   "name": "ROD",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "rodent": {
-   "name": "Rodent",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -36626,13 +34169,6 @@
    "top100": false,
    "vibes": []
   },
-  "ronyseikaly": {
-   "name": "Rony Seikaly",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "ronze": {
    "name": "Ronze",
    "genre": "Multi-genre",
@@ -36673,13 +34209,6 @@
   },
   "roombot": {
    "name": "Roombot",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "roomtoo": {
-   "name": "RoomToo",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -36774,13 +34303,6 @@
    "top100": false,
    "vibes": []
   },
-  "rosy": {
-   "name": "Rosy",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "rotational": {
    "name": "Rotational",
    "genre": "Multi-genre",
@@ -36824,13 +34346,6 @@
    "top100": false,
    "vibes": []
   },
-  "row1": {
-   "name": "ROW1",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "roxieli": {
    "name": "Roxie Li",
    "genre": "Multi-genre",
@@ -36854,13 +34369,6 @@
   },
   "rozie": {
    "name": "Rozie",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "rozina": {
-   "name": "Rozina",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -36927,13 +34435,6 @@
     "melodic"
    ]
   },
-  "rubato": {
-   "name": "Rubato",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/rubato.jpg?dateUpdated=1683020171000",
-   "top100": false,
-   "vibes": []
-  },
   "rubbermiro": {
    "name": "Rubbermiro",
    "genre": "Multi-genre",
@@ -36986,13 +34487,6 @@
    "top100": false,
    "vibes": []
   },
-  "ruffian": {
-   "name": "Ruffian",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "rufus": {
    "name": "Rufus",
    "genre": "Multi-genre",
@@ -37017,13 +34511,6 @@
     "melodic"
    ]
   },
-  "ruisenor": {
-   "name": "Ruiseñor",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "ruivargas": {
    "name": "Rui Vargas",
    "genre": "Multi-genre",
@@ -37045,24 +34532,10 @@
    "top100": false,
    "vibes": []
   },
-  "rumbler": {
-   "name": "Rumbler",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/rumbler.jpg?dateUpdated=1664964248000",
-   "top100": false,
-   "vibes": []
-  },
   "runninghot": {
    "name": "Running Hot",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/runninghot.jpg?dateUpdated=1767695243517",
-   "top100": false,
-   "vibes": []
-  },
-  "runy": {
-   "name": "Runy",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -37133,26 +34606,12 @@
   "ryanresso": {
    "name": "Ryan Resso",
    "genre": "Multi-genre",
-   "img": "",
+   "img": "https://static.ra.co/images/profiles/square/ryanresso.jpg?dateUpdated=1781793948217",
    "top100": false,
    "vibes": []
   },
   "ryansmith": {
    "name": "Ryan Smith",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "ryda": {
-   "name": "RYDA",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "rymetyme": {
-   "name": "Ryme Tyme",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -37175,13 +34634,6 @@
   },
   "ryu": {
    "name": "Ryu",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "ryussi": {
-   "name": "Ryussi",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -37236,13 +34688,6 @@
    "top100": false,
    "vibes": []
   },
-  "sabre": {
-   "name": "Sabre",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/sabre.jpg?dateUpdated=1266242574233",
-   "top100": false,
-   "vibes": []
-  },
   "sabrina": {
    "name": "Sabrina",
    "genre": "Multi-genre",
@@ -37293,13 +34738,6 @@
    "rank": 1066,
    "vibes": []
   },
-  "saharz": {
-   "name": "Sahar Z",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/saharz.jpg?dateUpdated=1425859200000",
-   "top100": false,
-   "vibes": []
-  },
   "sahrabass": {
    "name": "Sahra Bass",
    "genre": "Multi-genre",
@@ -37335,13 +34773,6 @@
    "img": "https://static.ra.co/images/profiles/square/saintludo.jpg?dateUpdated=1767805084890",
    "top100": false,
    "rank": 1067,
-   "vibes": []
-  },
-  "sako": {
-   "name": "SAKO",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/sako.jpg?dateUpdated=1703761281000",
-   "top100": false,
    "vibes": []
   },
   "sakusahara": {
@@ -37381,26 +34812,12 @@
    "top100": false,
    "vibes": []
   },
-  "salo3": {
-   "name": "SALO (3)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "salome": {
    "name": "Salomé",
    "genre": "Techno",
    "img": "https://images.sk-static.com/images/media/profile_images/artists/153586/huge_avatar",
    "top100": false,
    "rank": 748,
-   "vibes": []
-  },
-  "salomelechat": {
-   "name": "Salomé Le Chat",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "salute": {
@@ -37412,13 +34829,6 @@
    "vibes": [
     "underground"
    ]
-  },
-  "sam": {
-   "name": "S.A.M.",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "sam9": {
    "name": "SAM (9)",
@@ -37515,8 +34925,8 @@
    "top100": false,
    "vibes": []
   },
-  "samlondt": {
-   "name": "Sam Londt",
+  "samkitt": {
+   "name": "Sam Kitt",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -37563,13 +34973,6 @@
    "vibes": [
     "underground"
    ]
-  },
-  "samo": {
-   "name": "Samo",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "sampaganini": {
    "name": "Sam Paganini",
@@ -37772,13 +35175,6 @@
    "rank": 749,
    "vibes": []
   },
-  "sarahkay": {
-   "name": "Sarah Kay",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "sarahmezentseva": {
    "name": "Sarah Mezentseva",
    "genre": "Multi-genre",
@@ -37823,13 +35219,6 @@
    "name": "Sariim",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "sartrax": {
-   "name": "Sartrax",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/sartrax.jpg?dateUpdated=1736420859000",
    "top100": false,
    "vibes": []
   },
@@ -38020,13 +35409,6 @@
    "top100": false,
    "vibes": []
   },
-  "schwa": {
-   "name": "Schwa",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "schweppo": {
    "name": "Schweppo",
    "genre": "Multi-genre",
@@ -38058,13 +35440,6 @@
   },
   "scotia": {
    "name": "Scotia",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "scotproject": {
-   "name": "Scot Project",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -38104,13 +35479,6 @@
    "name": "Scruz",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/scruz.jpg?dateUpdated=1679486163000",
-   "top100": false,
-   "vibes": []
-  },
-  "scythe": {
-   "name": "Scythe",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -38202,13 +35570,6 @@
    "rank": 1079,
    "vibes": []
   },
-  "sebastianmullaert": {
-   "name": "Sebastian Mullaert",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "sebastienbouchet": {
    "name": "Sebastien Bouchet",
    "genre": "Multi-genre",
@@ -38259,13 +35620,6 @@
    "top100": false,
    "vibes": []
   },
-  "secretcinema": {
-   "name": "Secret Cinema",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "sedefadasi": {
    "name": "Sedef Adasï",
    "genre": "Multi-genre",
@@ -38296,13 +35650,6 @@
   },
   "segun": {
    "name": "Segun",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "seia": {
-   "name": "Sei A",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -38357,13 +35704,6 @@
    "top100": false,
    "vibes": []
   },
-  "selma": {
-   "name": "Selma",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "semihakay": {
    "name": "Semih Akay",
    "genre": "Multi-genre",
@@ -38410,13 +35750,6 @@
    "name": "Sensu",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "seor": {
-   "name": "Seor",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/seor.jpg?dateUpdated=1756978658000",
    "top100": false,
    "vibes": []
   },
@@ -38509,13 +35842,6 @@
    "name": "Serial Killaz",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/serialkillaz.jpg?dateUpdated=1454674701600",
-   "top100": false,
-   "vibes": []
-  },
-  "sertacsahin": {
-   "name": "Sertac Sahin",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/sertacsahin.jpg?dateUpdated=1473172139430",
    "top100": false,
    "vibes": []
   },
@@ -39020,13 +36346,6 @@
    "rank": 1082,
    "vibes": []
   },
-  "shpongle": {
-   "name": "Shpongle",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "shu1": {
    "name": "SHŪ (1)",
    "genre": "Multi-genre",
@@ -39036,20 +36355,6 @@
   },
   "shubostar": {
    "name": "Shubostar",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "shuffa": {
-   "name": "SHUFFA",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "shugz": {
-   "name": "Shugz",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -39181,13 +36486,6 @@
    "top100": false,
    "vibes": []
   },
-  "siggy": {
-   "name": "SIGGY",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "sigma": {
    "name": "Sigma",
    "genre": "Tech House",
@@ -39215,13 +36513,6 @@
    "name": "Silja Ellis",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/siljaellis.jpg?dateUpdated=1785323884000",
-   "top100": false,
-   "vibes": []
-  },
-  "silk": {
-   "name": "SILK!",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -39364,13 +36655,6 @@
    "top100": false,
    "vibes": []
   },
-  "simoneliberali": {
-   "name": "Simone Liberali",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/simoneliberali.jpg?dateUpdated=1745914808903",
-   "top100": false,
-   "vibes": []
-  },
   "simonezino": {
    "name": "Simone Zino",
    "genre": "Multi-genre",
@@ -39389,13 +36673,6 @@
    "name": "Simon Popp",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/simonpopp.jpg?dateUpdated=1795110392000",
-   "top100": false,
-   "vibes": []
-  },
-  "simonsays": {
-   "name": "Simon Says",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -39436,13 +36713,6 @@
    "vibes": [
     "underground"
    ]
-  },
-  "sinaxx": {
-   "name": "Sina XX",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "sindicatodelbaile": {
    "name": "Sindicato Del Baile",
@@ -39528,10 +36798,10 @@
    "top100": false,
    "vibes": []
   },
-  "sistersystem": {
-   "name": "Sister System",
+  "sita": {
+   "name": "SITA",
    "genre": "Multi-genre",
-   "img": "",
+   "img": "https://static.ra.co/images/profiles/square/sita.jpg?dateUpdated=1669135211000",
    "top100": false,
    "vibes": []
   },
@@ -39581,13 +36851,6 @@
    "name": "Skee Mask",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/skeemask.jpg?dateUpdated=1599050844000",
-   "top100": false,
-   "vibes": []
-  },
-  "skeletoryogi": {
-   "name": "Skeletor Yogi",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -39977,13 +37240,6 @@
    "top100": false,
    "vibes": []
   },
-  "solange2": {
-   "name": "Solange (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "solar": {
    "name": "Solar",
    "genre": "Multi-genre",
@@ -40006,13 +37262,6 @@
    "rank": 334,
    "vibes": []
   },
-  "solarstone": {
-   "name": "Solarstone",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "solbrown": {
    "name": "Sol Brown",
    "genre": "Multi-genre",
@@ -40024,13 +37273,6 @@
    "name": "SOLE DOSI",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/soledosi.jpg?dateUpdated=1757690082330",
-   "top100": false,
-   "vibes": []
-  },
-  "solisjade": {
-   "name": "Solis Jade",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/solisjade.jpg?dateUpdated=1701101143000",
    "top100": false,
    "vibes": []
   },
@@ -40119,13 +37361,6 @@
    "top100": false,
    "vibes": []
   },
-  "sonitus2": {
-   "name": "SONITUS (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "sonjamoonear": {
    "name": "Sonja Moonear",
    "genre": "Techno",
@@ -40177,13 +37412,6 @@
    "top100": false,
    "vibes": []
   },
-  "sophielloyd": {
-   "name": "Sophie Lloyd",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "sophiemcalister": {
    "name": "Sophie McAlister",
    "genre": "Multi-genre",
@@ -40214,6 +37442,13 @@
    "rank": 657,
    "vibes": []
   },
+  "sosh": {
+   "name": "SO/SH",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "sosoklein": {
    "name": "Soso Klein",
    "genre": "Multi-genre",
@@ -40223,13 +37458,6 @@
   },
   "sota": {
    "name": "SOTA",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "souallen": {
-   "name": "Sou Allen",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -40268,13 +37496,6 @@
    "name": "Sound Metaphors Djs",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/soundmetaphorsdjs.jpg?dateUpdated=1768310894867",
-   "top100": false,
-   "vibes": []
-  },
-  "soundrush": {
-   "name": "Sound Rush",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -40445,13 +37666,6 @@
    "top100": false,
    "vibes": []
   },
-  "spencerbrown": {
-   "name": "Spencer Brown",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "spfdj": {
    "name": "SPFDJ",
    "genre": "Hard Techno",
@@ -40513,13 +37727,6 @@
    "rank": 745,
    "vibes": []
   },
-  "srna": {
-   "name": "SRNA",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "ssero": {
    "name": "Ssero",
    "genre": "Multi-genre",
@@ -40560,13 +37767,6 @@
   },
   "stalvartjohn": {
    "name": "Stalvart John",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "stameni": {
-   "name": "Stameni",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -40631,13 +37831,6 @@
    "top100": false,
    "vibes": []
   },
-  "staszko": {
-   "name": "Staszko",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "stateofff": {
    "name": "State OFFF",
    "genre": "Multi-genre",
@@ -40663,20 +37856,6 @@
    "name": "STDJ",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "steamboi": {
-   "name": "steamboi",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "steelgrooves": {
-   "name": "Steel Grooves",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/steelgrooves.jpg?dateUpdated=1342413151810",
    "top100": false,
    "vibes": []
   },
@@ -40790,13 +37969,6 @@
   },
   "steracelectronics": {
    "name": "Sterac Electronics",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "stereounderground": {
-   "name": "Stereo Underground",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -40967,13 +38139,6 @@
    "top100": false,
    "vibes": []
   },
-  "stratah": {
-   "name": "STRATAH",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/stratah.jpg?dateUpdated=1752679607000",
-   "top100": false,
-   "vibes": []
-  },
   "strategy": {
    "name": "Strategy",
    "genre": "Multi-genre",
@@ -40983,13 +38148,6 @@
   },
   "strawbry": {
    "name": "STRAWBRY",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "strontiumdog": {
-   "name": "Strontium Dog",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -41109,24 +38267,10 @@
    "top100": false,
    "vibes": []
   },
-  "suesix": {
-   "name": "SUE SIX",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/suesix.jpg?dateUpdated=1743000663000",
-   "top100": false,
-   "vibes": []
-  },
   "suetsugu": {
    "name": "SUETSUGU",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/suetsugu.jpg?dateUpdated=1540217176000",
-   "top100": false,
-   "vibes": []
-  },
-  "sueveneers": {
-   "name": "Sue Veneers",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/sueveneers.jpg?dateUpdated=1738164238000",
    "top100": false,
    "vibes": []
   },
@@ -41186,13 +38330,6 @@
    "top100": false,
    "vibes": []
   },
-  "sunilsharpe": {
-   "name": "Sunil Sharpe",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "sunjuhargun": {
    "name": "Sunju Hargun",
    "genre": "Multi-genre",
@@ -41237,13 +38374,6 @@
    "name": "Supergloss",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/supergloss.jpg?dateUpdated=1635156619000",
-   "top100": false,
-   "vibes": []
-  },
-  "supervenus": {
-   "name": "Super Venus",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -41305,13 +38435,6 @@
   },
   "suz": {
    "name": "súz",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "suzana": {
-   "name": "Suzana",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -41504,13 +38627,6 @@
    "top100": false,
    "vibes": []
   },
-  "sydgris": {
-   "name": "Syd Gris",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/sydgris.jpg?dateUpdated=1517244453000",
-   "top100": false,
-   "vibes": []
-  },
   "sydka": {
    "name": "Sydka",
    "genre": "Multi-genre",
@@ -41527,13 +38643,6 @@
   },
   "sydwoz": {
    "name": "Syd Woz",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "syeyl": {
-   "name": "SYEYL",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -41621,13 +38730,6 @@
    "name": "szoliver",
    "genre": "Multi-genre",
    "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "szunflower": {
-   "name": "Szunflower",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/szunflower.jpg?dateUpdated=1715590216000",
    "top100": false,
    "vibes": []
   },
@@ -41823,13 +38925,6 @@
    "top100": false,
    "vibes": []
   },
-  "tamburineri": {
-   "name": "Tamburi Neri",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "tameimpala": {
    "name": "Tame Impala",
    "genre": "Indie Dance",
@@ -41990,13 +39085,6 @@
    "top100": false,
    "vibes": []
   },
-  "taxsh": {
-   "name": "Taxsh",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/taxsh.jpg?dateUpdated=1698849509000",
-   "top100": false,
-   "vibes": []
-  },
   "tayga": {
    "name": "Tayga",
    "genre": "Multi-genre",
@@ -42077,22 +39165,8 @@
    "rank": 848,
    "vibes": []
   },
-  "technofruhstuck": {
-   "name": "Techno Frühstück",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "teddpatterson": {
    "name": "Tedd Patterson",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "teecra": {
-   "name": "Teecra",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -42153,34 +39227,6 @@
   },
   "tekka2": {
    "name": "tekka (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "tekkdjz": {
-   "name": "Tekk DJ'z",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/tekkdjz.jpg?dateUpdated=1425331277147",
-   "top100": false,
-   "vibes": []
-  },
-  "tekknik": {
-   "name": "Tekknik",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "tekknikk": {
-   "name": "Tekk Nikk",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/tekknikk.jpg?dateUpdated=1709767125440",
-   "top100": false,
-   "vibes": []
-  },
-  "tekko": {
-   "name": "TEKKO",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -42252,13 +39298,6 @@
    "rank": 1088,
    "vibes": []
   },
-  "terryfrancis": {
-   "name": "Terry Francis",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/terryfrancis.jpg?dateUpdated=1754423978000",
-   "top100": false,
-   "vibes": []
-  },
   "tersteven": {
    "name": "Ter Steven",
    "genre": "Multi-genre",
@@ -42287,6 +39326,13 @@
    "top100": false,
    "vibes": []
   },
+  "thanila": {
+   "name": "THANILA",
+   "genre": "Multi-genre",
+   "img": "https://static.ra.co/images/profiles/square/thanila.jpg?dateUpdated=1737558756000",
+   "top100": false,
+   "vibes": []
+  },
   "thao": {
    "name": "Thao",
    "genre": "Multi-genre",
@@ -42296,13 +39342,6 @@
   },
   "thc": {
    "name": "THC",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "theadvent": {
-   "name": "The Advent",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -42466,13 +39505,6 @@
    "vibes": [
     "underground"
    ]
-  },
-  "thelibrary": {
-   "name": "The Library",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
   },
   "thelma": {
    "name": "THELMA",
@@ -42661,13 +39693,6 @@
    "top100": false,
    "vibes": []
   },
-  "thieverycorporation": {
-   "name": "Thievery Corporation",
-   "genre": "Multi-genre",
-   "img": "https://cdn-images.dzcdn.net/images/artist/5b4d5cc0aeaf942b259956efc72c962b/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
   "thimble": {
    "name": "Thimble",
    "genre": "Multi-genre",
@@ -42735,13 +39760,6 @@
    "top100": false,
    "vibes": []
   },
-  "thomparris": {
-   "name": "Thom Parris",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "thomstraxx": {
    "name": "Thoms Traxx",
    "genre": "Multi-genre",
@@ -42791,13 +39809,6 @@
    "top100": false,
    "vibes": []
   },
-  "tiagowalter": {
-   "name": "Tiago Walter",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/tiagowalter.jpg?dateUpdated=1532003615493",
-   "top100": false,
-   "vibes": []
-  },
   "tiarnola": {
    "name": "Tiarnola",
    "genre": "Multi-genre",
@@ -42841,13 +39852,6 @@
    "name": "Tigerhead",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/tigerhead.jpg?dateUpdated=1740699947250",
-   "top100": false,
-   "vibes": []
-  },
-  "tiia": {
-   "name": "TIIA",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -43045,13 +40049,6 @@
    "top100": false,
    "vibes": []
   },
-  "tnseei": {
-   "name": "tnseei",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/tnseei.jpg?dateUpdated=1785078761810",
-   "top100": false,
-   "vibes": []
-  },
   "tnt1": {
    "name": "tnt (1)",
    "genre": "Multi-genre",
@@ -43061,6 +40058,13 @@
   },
   "tnt2": {
    "name": "TNT (2)",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
+  "tntc": {
+   "name": "TNTC",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -43371,13 +40375,6 @@
    "top100": false,
    "vibes": []
   },
-  "tomzy": {
-   "name": "tomzy",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "tonicwalter": {
    "name": "Tonic Walter",
    "genre": "Multi-genre",
@@ -43442,13 +40439,6 @@
    "top100": false,
    "vibes": []
   },
-  "tonyprice": {
-   "name": "TONY PRICE",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/tonyprice.jpg?dateUpdated=1790938089000",
-   "top100": false,
-   "vibes": []
-  },
   "tonyromera": {
    "name": "Tony Romera",
    "genre": "Big Room",
@@ -43459,20 +40449,6 @@
   },
   "toobris": {
    "name": "Toobris",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "tooraw": {
-   "name": "Too Raw",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "topcat": {
-   "name": "Top Cat",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -43524,13 +40500,6 @@
    "top100": false,
    "vibes": []
   },
-  "torteline": {
-   "name": "Torteline",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "toruikemoto": {
    "name": "Toru Ikemoto",
    "genre": "Multi-genre",
@@ -43561,13 +40530,6 @@
   },
   "touchoffunk": {
    "name": "Touch Of Funk",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "townshiprebellion": {
-   "name": "Township Rebellion",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -43648,6 +40610,20 @@
    "top100": false,
    "vibes": []
   },
+  "triggr": {
+   "name": "Triggr",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
+  "triggruk": {
+   "name": "TRIGGR UK",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "trillosta": {
    "name": "trillosta",
    "genre": "Multi-genre",
@@ -43671,13 +40647,6 @@
   },
   "triqi": {
    "name": "Triqi",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "tristanbres": {
-   "name": "Tristan Bres",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -43782,20 +40751,6 @@
    "rank": 619,
    "vibes": []
   },
-  "trypd": {
-   "name": "Trypdø",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/trypdo.jpg?dateUpdated=1791986718883",
-   "top100": false,
-   "vibes": []
-  },
-  "tschatsching": {
-   "name": "Tschatsching",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/tschatsching.jpg?dateUpdated=1792344703097",
-   "top100": false,
-   "vibes": []
-  },
   "tsepo": {
    "name": "Tsepo",
    "genre": "Multi-genre",
@@ -43865,13 +40820,6 @@
     "mainstream"
    ]
   },
-  "turtlenex": {
-   "name": "turtle nex",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "tvisker": {
    "name": "Tvísker",
    "genre": "Multi-genre",
@@ -43907,10 +40855,10 @@
    "top100": false,
    "vibes": []
   },
-  "tyreecooper": {
-   "name": "Tyree Cooper",
+  "tylerjack": {
+   "name": "Tyler Jack",
    "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/tyreecooper.jpg?dateUpdated=1790099314583",
+   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -43935,13 +40883,6 @@
    "img": "https://static.ra.co/images/profiles/square/ueberrest.jpg?dateUpdated=1756985771000",
    "top100": false,
    "rank": 852,
-   "vibes": []
-  },
-  "ueue2": {
-   "name": "ueue (2)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "uffie": {
@@ -44009,6 +40950,13 @@
    "top100": false,
    "vibes": []
   },
+  "una1": {
+   "name": "una (1)",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "unai": {
    "name": "UNAI",
    "genre": "Multi-genre",
@@ -44035,13 +40983,6 @@
    "name": "Uncle Dugs",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/uncledugs.jpg?dateUpdated=1343658402440",
-   "top100": false,
-   "vibes": []
-  },
-  "underblackhelmet": {
-   "name": "Under Black Helmet",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/underblackhelmet.jpg?dateUpdated=1774528952973",
    "top100": false,
    "vibes": []
   },
@@ -44185,15 +41126,15 @@
    "top100": false,
    "vibes": []
   },
-  "uvb76": {
-   "name": "UVB 76",
+  "vaccaro": {
+   "name": "Vaccaro",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
    "vibes": []
   },
-  "vaccaro": {
-   "name": "Vaccaro",
+  "vaert": {
+   "name": "Vaert",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -44203,13 +41144,6 @@
    "name": "Vagabund",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/vagabund.jpg?dateUpdated=1703111020693",
-   "top100": false,
-   "vibes": []
-  },
-  "vaibs": {
-   "name": "VAIBS",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -44223,13 +41157,6 @@
     "melodic",
     "underground"
    ]
-  },
-  "valav": {
-   "name": "ValaV",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/valav.jpg?dateUpdated=1611143066000",
-   "top100": false,
-   "vibes": []
   },
   "valeby": {
    "name": "Valeby",
@@ -44402,24 +41329,10 @@
    "top100": false,
    "vibes": []
   },
-  "vecsille": {
-   "name": "VECSILLE",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "vedikerem": {
    "name": "Vedi Kerem",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/vedikerem.jpg?dateUpdated=1758709559000",
-   "top100": false,
-   "vibes": []
-  },
-  "velota": {
-   "name": "VELOTA",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -44432,13 +41345,6 @@
    "vibes": [
     "hard"
    ]
-  },
-  "vennegur": {
-   "name": "Vennegur",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/vennegur.jpg?dateUpdated=1711026074000",
-   "top100": false,
-   "vibes": []
   },
   "venusflytrap2": {
    "name": "Venus Flytrap (2)",
@@ -44560,13 +41466,6 @@
    "top100": false,
    "vibes": []
   },
-  "victorruiz": {
-   "name": "Victor Ruiz",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "viezeasbak": {
    "name": "Vieze Asbak",
    "genre": "Tech House",
@@ -44598,20 +41497,6 @@
   },
   "vilain": {
    "name": "VILAIN",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "vilchezz": {
-   "name": "Vilchezz",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "villain": {
-   "name": "Villain",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -44748,13 +41633,6 @@
    "top100": false,
    "vibes": []
   },
-  "virtualflavor": {
-   "name": "Virtual Flavor",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "visages": {
    "name": "Visages",
    "genre": "Multi-genre",
@@ -44820,13 +41698,6 @@
   },
   "vivek": {
    "name": "V.I.V.E.K.",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "vivi": {
-   "name": "VÏVÏ",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -44949,6 +41820,13 @@
    "rank": 1098,
    "vibes": []
   },
+  "voiski": {
+   "name": "Voiski",
+   "genre": "Multi-genre",
+   "img": "",
+   "top100": false,
+   "vibes": []
+  },
   "volkanakin": {
    "name": "Volkan Akin",
    "genre": "Multi-genre",
@@ -44960,13 +41838,6 @@
    "name": "Volkoder",
    "genre": "Multi-genre",
    "img": "https://cdn-images.dzcdn.net/images/artist/6629a6d262ffd6ecccdda364003df8fb/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
-  "volmaan": {
-   "name": "Volmaan",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/volmaan.jpg?dateUpdated=1711991990000",
    "top100": false,
    "vibes": []
   },
@@ -45051,13 +41922,6 @@
   },
   "vscvaultsessionscollective": {
    "name": "VSC (Vault Sessions Collective)",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "vsk": {
-   "name": "VSK",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -45158,13 +42022,6 @@
    "top100": false,
    "vibes": []
   },
-  "wakka": {
-   "name": "Wakka",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "waldo": {
    "name": "Waldo",
    "genre": "Multi-genre",
@@ -45225,13 +42082,6 @@
    "top100": false,
    "vibes": []
   },
-  "wasp": {
-   "name": "WASP",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/wasp.jpg?dateUpdated=1717513174000",
-   "top100": false,
-   "vibes": []
-  },
   "wataigarashi": {
    "name": "Wata Igarashi",
    "genre": "Multi-genre",
@@ -45248,13 +42098,6 @@
   },
   "watchers": {
    "name": "Watchers",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "waverunner": {
-   "name": "WAVERÛNNER",
    "genre": "Multi-genre",
    "img": "",
    "top100": false,
@@ -45387,20 +42230,6 @@
     "hard"
    ]
   },
-  "whiteaura": {
-   "name": "White Aura",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
-  "whiteoff": {
-   "name": "WHITE OFF",
-   "genre": "Multi-genre",
-   "img": "https://static.ra.co/images/profiles/square/whiteoff.jpg?dateUpdated=1787926865000",
-   "top100": false,
-   "vibes": []
-  },
   "who": {
    "name": "WHO",
    "genre": "Tech House",
@@ -45435,13 +42264,6 @@
    "name": "Wilba",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/wilba.jpg?dateUpdated=1796206946073",
-   "top100": false,
-   "vibes": []
-  },
-  "wildbloodandqueenie": {
-   "name": "Wildblood and Queenie",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },
@@ -45582,13 +42404,6 @@
    "img": "https://static.ra.co/images/profiles/square/winsonngoh.jpg?dateUpdated=1776706302000",
    "top100": false,
    "rank": 1102,
-   "vibes": []
-  },
-  "wiosna": {
-   "name": "Wiosna",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
    "vibes": []
   },
   "wittes": {
@@ -45982,13 +42797,6 @@
    "top100": false,
    "vibes": []
   },
-  "yess": {
-   "name": "Yess",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "yikes": {
    "name": "Yikes",
    "genre": "Multi-genre",
@@ -46234,13 +43042,6 @@
    "top100": false,
    "vibes": []
   },
-  "yurivalen": {
-   "name": "YURI VALEN",
-   "genre": "Multi-genre",
-   "img": "",
-   "top100": false,
-   "vibes": []
-  },
   "yushh": {
    "name": "Yushh",
    "genre": "Multi-genre",
@@ -46255,24 +43056,10 @@
    "top100": false,
    "vibes": []
   },
-  "yussefdayes": {
-   "name": "Yussef Dayes",
-   "genre": "Multi-genre",
-   "img": "https://cdn-images.dzcdn.net/images/artist/34f3a685ab189b390232a9b421dc35cc/1000x1000-000000-80-0-0.jpg",
-   "top100": false,
-   "vibes": []
-  },
   "yusu": {
    "name": "Yu Su",
    "genre": "Multi-genre",
    "img": "https://static.ra.co/images/profiles/square/yusu.jpg?dateUpdated=1738764607000",
-   "top100": false,
-   "vibes": []
-  },
-  "yuuara": {
-   "name": "Yuuara",
-   "genre": "Multi-genre",
-   "img": "",
    "top100": false,
    "vibes": []
   },

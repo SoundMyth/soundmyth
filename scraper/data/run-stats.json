@@ -1,32 +1,32 @@
 {
   "festivals": {
     "added": [],
-    "candidates": 144
+    "candidates": 146
   },
   "dedupe": {
-    "generated": "2026-12-04T16:27:50.436Z",
-    "likelyErrors": 16,
-    "possibleDoubleHeaders": 146,
-    "ignoredFestival": 547,
+    "generated": "2026-12-06T11:10:31.403Z",
+    "likelyErrors": 12,
+    "possibleDoubleHeaders": 128,
+    "ignoredFestival": 511,
     "fragmentsMerged": 7,
-    "keepersMerged": 737,
-    "rowsDeleted": 1673
+    "keepersMerged": 647,
+    "rowsDeleted": 1562
   },
   "validate": {
-    "generated": "2026-12-04T16:28:44.586Z",
-    "future": 4705,
+    "generated": "2026-12-06T11:11:03.517Z",
+    "future": 4268,
     "cityCanonicalized": 0,
     "cityFromVenue": 0,
     "countryFilled": 0,
     "hubCountryFixed": 0,
     "djListsCleaned": 0,
-    "droppedNoGeo": 79,
+    "droppedNoGeo": 69,
     "droppedDate": 2,
     "droppedLegacyWebsite": 0,
     "blocked": 1,
     "namesakeDropped": 0,
-    "namesakeReview": 259,
-    "dropped": 82,
+    "namesakeReview": 255,
+    "dropped": 72,
     "geoFlags": {
       "hubMismatch": [],
       "hubMismatchCount": 0,
@@ -34,7 +34,7 @@
         {
           "city": "Birmingham",
           "countries": [
-            "United Kingdom (19)",
+            "United Kingdom (17)",
             "United States (1)"
           ]
         },
@@ -77,7 +77,7 @@
           "city": "Hesse",
           "countries": [
             "Australia (1)",
-            "Germany (2)"
+            "Germany (1)"
           ]
         },
         {
@@ -182,18 +182,6 @@
         "source_id": "ra_2563150"
       },
       {
-        "name": "Above & Beyond PRESENTS ANJUNABEATS WAREHOUSE - SINGAPORE 2026",
-        "date": "2026-12-05",
-        "source": "ra",
-        "source_id": "ra_2562537"
-      },
-      {
-        "name": "Vastion pres. Argy",
-        "date": "2026-12-04",
-        "source": "ra",
-        "source_id": "ra_2570083"
-      },
-      {
         "name": "Vastion pres. ANOTR",
         "date": "2026-12-08",
         "source": "ra",
@@ -210,22 +198,39 @@
         "date": "2026-12-12",
         "source": "ra",
         "source_id": "ra_2569964"
+      },
+      {
+        "name": "Iceland Eclipse",
+        "date": "2027-08-12",
+        "source": "ra",
+        "source_id": "ra_2320495"
+      },
+      {
+        "name": "Galactica Ferrara with Holy Priest, Luca Agnelli, elMefti, KAAI, Mattia Trani, Noyse",
+        "date": "2026-12-19",
+        "source": "ra",
+        "source_id": "ra_2577444"
       }
     ]
   },
   "purge": {
-    "generated": "2026-12-04T16:32:58.554Z",
-    "cutoff": "2026-11-26",
+    "generated": "2026-12-06T11:13:58.966Z",
+    "cutoff": "2026-11-28",
     "retentionDays": 8,
-    "deleted": 0
+    "deleted": 116,
+    "orphanSavedEvents": {
+      "status": "ok",
+      "found": 0,
+      "deleted": 0
+    }
   },
   "namesake": {
-    "generated": "2026-12-04T16:28:44.586Z",
+    "generated": "2026-12-06T11:11:03.517Z",
     "rules": [],
     "allowListed": 0,
     "droppedCount": 0,
     "dropped": [],
-    "reviewCount": 259,
+    "reviewCount": 255,
     "review": [
       {
         "source_id": "sk_43015877",
@@ -262,22 +267,6 @@
         ]
       },
       {
-        "source_id": "diplo_2026_12_04_universidad_sim_n_bol_var",
-        "name": "Diplo @ Universidad Simón Bolívar",
-        "dj": "Diplo",
-        "venue": "Universidad Simón Bolívar",
-        "city": "Caracas",
-        "country": "Venezuela",
-        "date": "2026-12-04",
-        "ticket_url": "https://www.songkick.com/festivals/3272088-cusica-fest/id/43297274-cusica-fest-2026?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)",
-          "same DJ listed in another country the next day"
-        ]
-      },
-      {
         "source_id": "sk_43517126",
         "name": "Kanine @ Glaz'art",
         "dj": "Kanine",
@@ -291,66 +280,6 @@
           "one-word name (common-name collision risk)",
           "same DJ listed in another country the same day",
           "same DJ listed in another country the next day"
-        ]
-      },
-      {
-        "source_id": "sk_43538745",
-        "name": "Alisha @ Groove Club Bremen",
-        "dj": "Alisha",
-        "venue": "Groove Club Bremen",
-        "city": "Bremen",
-        "country": "Germany",
-        "date": "2026-12-04",
-        "ticket_url": "https://www.songkick.com/concerts/43538745-alisha-at-groove-club-bremen?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "one-word name (common-name collision risk)",
-          "same DJ listed in another country the same day"
-        ]
-      },
-      {
-        "source_id": "sk_43528910",
-        "name": "HUGEL @ National hotel Miami Beach",
-        "dj": "Hugel",
-        "venue": "National hotel Miami Beach",
-        "city": "Miami",
-        "country": "United States",
-        "date": "2026-12-04",
-        "ticket_url": "https://www.songkick.com/concerts/43528910-hugel-at-national-hotel-miami-beach?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
-        ]
-      },
-      {
-        "source_id": "sk_43480829",
-        "name": "Paul van Dyk @ Teatro C",
-        "dj": "Paul van Dyk",
-        "venue": "Teatro C",
-        "city": "Santiago",
-        "country": "Chile",
-        "date": "2026-12-04",
-        "ticket_url": "https://www.songkick.com/concerts/43480829-paul-van-dyk-at-teatro-c?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "same DJ listed in another country the next day"
-        ]
-      },
-      {
-        "source_id": "sk_43513315",
-        "name": "DEVAULT @ Ocean Resort Casino - HQ2 Beachclub",
-        "dj": "DeVault",
-        "venue": "Ocean Resort Casino - HQ2 Beachclub",
-        "city": "Atlantic City",
-        "country": "United States",
-        "date": "2026-12-05",
-        "ticket_url": "https://www.songkick.com/concerts/43513315-devault-at-ocean-resort-casino-hq2-beachclub?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
         ]
       },
       {
@@ -456,6 +385,81 @@
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
           "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43478409",
+        "name": "ASCO @ Gran Teatro Geox",
+        "dj": "ASCO",
+        "venue": "Gran Teatro Geox",
+        "city": "Padua",
+        "country": "Italy",
+        "date": "2027-03-26",
+        "ticket_url": "https://www.songkick.com/concerts/43478409-asco-at-gran-teatro-geox?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43323016",
+        "name": "Luciano @ Kulturzentrum Kreuzkirche",
+        "dj": "Luciano",
+        "venue": "Kulturzentrum Kreuzkirche",
+        "city": "Nurtingen",
+        "country": "Germany",
+        "date": "2027-04-04",
+        "ticket_url": "https://www.songkick.com/concerts/43323016-luciano-at-kulturzentrum-kreuzkirche?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43478410",
+        "name": "ASCO @ Teatro Cartiere Carrara",
+        "dj": "ASCO",
+        "venue": "Teatro Cartiere Carrara",
+        "city": "Florence",
+        "country": "Italy",
+        "date": "2027-04-09",
+        "ticket_url": "https://www.songkick.com/concerts/43478410-asco-at-teatro-cartiere-carrara?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43323020",
+        "name": "Luciano @ Maritim Hotel Bad Wildungen",
+        "dj": "Luciano",
+        "venue": "Maritim Hotel Bad Wildungen",
+        "city": "Bad Wildungen",
+        "country": "Germany",
+        "date": "2027-04-24",
+        "ticket_url": "https://www.songkick.com/concerts/43323020-luciano-at-maritim-hotel-bad-wildungen?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43526681",
+        "name": "Purple Disco Machine @ Compensa Concert Hall",
+        "dj": "Purple Disco Machine",
+        "venue": "Compensa Concert Hall",
+        "city": "Vilnius",
+        "country": "Lithuania",
+        "date": "2027-10-21",
+        "ticket_url": "https://www.songkick.com/concerts/43526681-purple-disco-machine-at-compensa-concert-hall?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "same DJ listed in another country the next day"
         ]
       }
     ]

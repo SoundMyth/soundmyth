@@ -2004,5 +2004,71 @@
     "status": "pending",
     "reason": "DB festival-like title; needs review",
     "first_seen": "2026-12-06"
+  },
+  {
+    "key": "ultra buenos aires en punta carrasco",
+    "name": "Ultra Buenos Aires en Punta Carrasco",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "date": "2027-04-02",
+    "ra_id": "2606516",
+    "via": "brand",
+    "artists": 0,
+    "known_artists": 0,
+    "first_seen": "2026-12-13",
+    "status": "pending",
+    "reason": "same brand+city already listed"
+  },
+  {
+    "key": "loveland festival",
+    "name": "Loveland Festival",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "date": "2027-08-14",
+    "ra_id": "2512290",
+    "via": "generic",
+    "artists": 0,
+    "known_artists": 0,
+    "first_seen": "2026-12-13",
+    "status": "pending",
+    "reason": "only 0 listed artists"
+  },
+  {
+    "key": "shifted festival",
+    "name": "Shifted Festival",
+    "city": "Berlin",
+    "country": "Germany",
+    "date": "2027-08-05",
+    "ra_id": "2514078",
+    "via": "generic",
+    "artists": 3,
+    "known_artists": 2,
+    "first_seen": "2026-12-13",
+    "status": "pending",
+    "reason": "only 2 lineup artists in artists_all"
+  },
+  {
+    "key": "skyline festival",
+    "name": "Skyline Festival",
+    "city": "Los Angeles",
+    "country": "United States",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 28,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "key": "ost free christmas weekender",
+    "name": "OST Free Christmas Weekender",
+    "city": "Berlin",
+    "country": "Germany",
+    "via": "db",
+    "events_in_db": 1,
+    "known_artists": 1,
+    "status": "pending",
+    "reason": "DB festival-like title; needs review",
+    "first_seen": "2026-12-13"
   }
 ]

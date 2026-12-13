@@ -1,31 +1,31 @@
 {
   "festivals": {
     "added": [],
-    "candidates": 146
+    "candidates": 151
   },
   "dedupe": {
-    "generated": "2026-12-06T11:10:31.403Z",
-    "likelyErrors": 12,
-    "possibleDoubleHeaders": 128,
-    "ignoredFestival": 511,
-    "fragmentsMerged": 7,
-    "keepersMerged": 647,
-    "rowsDeleted": 1562
+    "generated": "2026-12-13T16:54:22.077Z",
+    "likelyErrors": 11,
+    "possibleDoubleHeaders": 130,
+    "ignoredFestival": 565,
+    "fragmentsMerged": 8,
+    "keepersMerged": 686,
+    "rowsDeleted": 1705
   },
   "validate": {
-    "generated": "2026-12-06T11:11:03.517Z",
-    "future": 4268,
+    "generated": "2026-12-13T16:55:59.557Z",
+    "future": 4380,
     "cityCanonicalized": 0,
     "cityFromVenue": 0,
     "countryFilled": 0,
     "hubCountryFixed": 0,
     "djListsCleaned": 0,
-    "droppedNoGeo": 69,
+    "droppedNoGeo": 70,
     "droppedDate": 2,
     "droppedLegacyWebsite": 0,
-    "blocked": 1,
+    "blocked": 0,
     "namesakeDropped": 0,
-    "namesakeReview": 255,
+    "namesakeReview": 245,
     "dropped": 72,
     "geoFlags": {
       "hubMismatch": [],
@@ -34,7 +34,7 @@
         {
           "city": "Birmingham",
           "countries": [
-            "United Kingdom (17)",
+            "United Kingdom (15)",
             "United States (1)"
           ]
         },
@@ -60,6 +60,13 @@
           ]
         },
         {
+          "city": "Brunswick",
+          "countries": [
+            "Germany (1)",
+            "Australia (1)"
+          ]
+        },
+        {
           "city": "Lincoln",
           "countries": [
             "United States (1)",
@@ -67,17 +74,10 @@
           ]
         },
         {
-          "city": "Victoria",
-          "countries": [
-            "Canada (1)",
-            "Australia (1)"
-          ]
-        },
-        {
           "city": "Hesse",
           "countries": [
             "Australia (1)",
-            "Germany (1)"
+            "Germany (10)"
           ]
         },
         {
@@ -116,16 +116,34 @@
         "source_id": "ra_2579530"
       },
       {
-        "name": "SIGNAL FESTIVAL x CAPTIVE SOUL",
-        "date": "2026-12-11",
+        "name": "Vintage Culture en P12 Jurerê",
+        "date": "2026-12-29",
         "source": "ra",
-        "source_id": "ra_2525388"
+        "source_id": "ra_2602172"
+      },
+      {
+        "name": "Black Coffee Año Nuevo en Cipriani, Punta del Este",
+        "date": "2026-12-31",
+        "source": "ra",
+        "source_id": "ra_2602152"
       },
       {
         "name": "La Huaka 2027",
         "date": "2027-01-09",
         "source": "ra",
         "source_id": "ra_2569974"
+      },
+      {
+        "name": "Solomun en Open Park, Punta del Este",
+        "date": "2026-12-29",
+        "source": "ra",
+        "source_id": "ra_2602166"
+      },
+      {
+        "name": "Solomun en el Teatro Griego Frank Romero Day, Mendoza",
+        "date": "2026-12-31",
+        "source": "ra",
+        "source_id": "ra_2602175"
       },
       {
         "name": "Mochakk - Reveillon Spettacolo 2027, P12 Florianópolis",
@@ -155,7 +173,7 @@
         "name": "Miss Monique y Juan Hansen - Open Park, Punta del Este - ALLMusicParties",
         "date": "2027-01-04",
         "source": "ra",
-        "source_id": "ra_2557230"
+        "source_id": "ra_2602189"
       },
       {
         "name": "THE 5TH ELEMENT FESTIVAL",
@@ -164,10 +182,10 @@
         "source_id": "ra_2555803"
       },
       {
-        "name": "Wade - La Estación Sunset, Córdoba - ALLMusicParties",
-        "date": "2026-12-06",
+        "name": "Fort X Festival",
+        "date": "2027-09-02",
         "source": "ra",
-        "source_id": "ra_2534518"
+        "source_id": "ra_2605345"
       },
       {
         "name": "DON'T LET DADY KNOW PERÚ",
@@ -182,136 +200,38 @@
         "source_id": "ra_2563150"
       },
       {
-        "name": "Vastion pres. ANOTR",
-        "date": "2026-12-08",
+        "name": "ANOTR en Cipriani, Punta del Este",
+        "date": "2026-12-28",
         "source": "ra",
-        "source_id": "ra_2570089"
-      },
-      {
-        "name": "Franky Rizardo - La Fábrica, Córdoba - ALLMusicParties",
-        "date": "2026-12-07",
-        "source": "ra",
-        "source_id": "ra_2443715"
-      },
-      {
-        "name": "Flow Lima",
-        "date": "2026-12-12",
-        "source": "ra",
-        "source_id": "ra_2569964"
+        "source_id": "ra_2602164"
       },
       {
         "name": "Iceland Eclipse",
         "date": "2027-08-12",
         "source": "ra",
         "source_id": "ra_2320495"
-      },
-      {
-        "name": "Galactica Ferrara with Holy Priest, Luca Agnelli, elMefti, KAAI, Mattia Trani, Noyse",
-        "date": "2026-12-19",
-        "source": "ra",
-        "source_id": "ra_2577444"
       }
     ]
   },
   "purge": {
-    "generated": "2026-12-06T11:13:58.966Z",
-    "cutoff": "2026-11-28",
+    "generated": "2026-12-13T17:03:06.249Z",
+    "cutoff": "2026-12-05",
     "retentionDays": 8,
-    "deleted": 116,
+    "deleted": 420,
     "orphanSavedEvents": {
       "status": "ok",
-      "found": 0,
-      "deleted": 0
+      "found": 1,
+      "deleted": 1
     }
   },
   "namesake": {
-    "generated": "2026-12-06T11:11:03.517Z",
+    "generated": "2026-12-13T16:55:59.557Z",
     "rules": [],
     "allowListed": 0,
     "droppedCount": 0,
     "dropped": [],
-    "reviewCount": 255,
+    "reviewCount": 245,
     "review": [
-      {
-        "source_id": "sk_43015877",
-        "name": "Rossi @ Kulturzentrum Pavillon",
-        "dj": "Rossi.",
-        "venue": "Kulturzentrum Pavillon",
-        "city": "Hannover",
-        "country": "Germany",
-        "date": "2026-12-12",
-        "ticket_url": "https://www.songkick.com/concerts/43015877-krajenski-at-kulturzentrum-pavillon?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)",
-          "same DJ listed in another country the same day",
-          "same DJ listed in another country the next day"
-        ]
-      },
-      {
-        "source_id": "sk_43490108",
-        "name": "Rossi @ The Church",
-        "dj": "Rossi.",
-        "venue": "The Church",
-        "city": "Denver",
-        "country": "United States",
-        "date": "2026-12-12",
-        "ticket_url": "https://www.songkick.com/concerts/43490108-rossi-at-church?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)",
-          "same DJ listed in another country the same day",
-          "same DJ listed in another country the next day"
-        ]
-      },
-      {
-        "source_id": "sk_43517126",
-        "name": "Kanine @ Glaz'art",
-        "dj": "Kanine",
-        "venue": "Glaz'art",
-        "city": "Paris",
-        "country": "France",
-        "date": "2027-02-26",
-        "ticket_url": "https://www.songkick.com/concerts/43517126-a-night-in-texas-at-glazart?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "one-word name (common-name collision risk)",
-          "same DJ listed in another country the same day",
-          "same DJ listed in another country the next day"
-        ]
-      },
-      {
-        "source_id": "sk_43463710",
-        "name": "Beltran @ Fillmore Auditorium",
-        "dj": "Beltran",
-        "venue": "Fillmore Auditorium",
-        "city": "Denver",
-        "country": "United States",
-        "date": "2026-12-11",
-        "ticket_url": "https://www.songkick.com/concerts/43463710-beltran-at-fillmore-auditorium?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
-          "one-word name (common-name collision risk)"
-        ]
-      },
-      {
-        "source_id": "sk_43519042",
-        "name": "Magda @ The Bunker Club",
-        "dj": "Magda",
-        "venue": "The Bunker Club",
-        "city": "London",
-        "country": "United Kingdom",
-        "date": "2026-12-11",
-        "ticket_url": "https://www.songkick.com/concerts/43519042-magda-at-bunker-club?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "one-word name (common-name collision risk)",
-          "same DJ listed in another country the same day"
-        ]
-      },
       {
         "source_id": "sk_43529602",
         "name": "ANOTR @ St. Regis Hotel",
@@ -373,6 +293,21 @@
         ]
       },
       {
+        "source_id": "sk_43567350",
+        "name": "Anané @ Kapelle am Urban",
+        "dj": "Anane",
+        "venue": "Kapelle am Urban",
+        "city": "Berlin",
+        "country": "Germany",
+        "date": "2027-01-09",
+        "ticket_url": "https://www.songkick.com/concerts/43567350-stella-at-kapelle-am-urban?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
         "source_id": "sk_43256703",
         "name": "Luciano @ Kultur- & Festspielhaus Wittenberge",
         "dj": "Luciano",
@@ -381,6 +316,21 @@
         "country": "Germany",
         "date": "2027-02-14",
         "ticket_url": "https://www.songkick.com/concerts/43256703-luciano-at-kultur-and-festspielhaus-wittenberge?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43503414",
+        "name": "Mozey @ Great Hall, Cardiff University Students' Union",
+        "dj": "Mozey",
+        "venue": "Great Hall, Cardiff University Students' Union",
+        "city": "Cardiff",
+        "country": "United Kingdom",
+        "date": "2027-03-05",
+        "ticket_url": "https://www.songkick.com/concerts/43503414-mozey-at-great-hall-cardiff-university-students-union?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
@@ -459,6 +409,50 @@
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "same DJ listed in another country the next day"
+        ]
+      },
+      {
+        "source_id": "sk_43444137",
+        "name": "Marten Lou @ Hotel Via",
+        "dj": "Marten Lou",
+        "venue": "Hotel Via",
+        "city": "San Francisco",
+        "country": "United States",
+        "date": "2026-12-13",
+        "ticket_url": "https://www.songkick.com/concerts/43444137-marten-lou-at-hotel-via?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)"
+        ]
+      },
+      {
+        "source_id": "sk_43459766",
+        "name": "Mozey @ Eddies Haverfordwest",
+        "dj": "Mozey",
+        "venue": "Eddies Haverfordwest",
+        "city": "Haverfordwest",
+        "country": "United Kingdom",
+        "date": "2026-12-18",
+        "ticket_url": "https://www.songkick.com/concerts/43459766-mozey-at-eddies-haverfordwest?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "one-word name (common-name collision risk)",
+          "same DJ listed in another country the next day"
+        ]
+      },
+      {
+        "source_id": "sk_43509086",
+        "name": "Maddix @ Sonik Arena",
+        "dj": "Maddix",
+        "venue": "Sonik Arena",
+        "city": "Thessaloniki",
+        "country": "Greece",
+        "date": "2026-12-25",
+        "ticket_url": "https://www.songkick.com/concerts/43509086-maddix-at-sonik-arena?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "one-word name (common-name collision risk)",
           "same DJ listed in another country the next day"
         ]
       }

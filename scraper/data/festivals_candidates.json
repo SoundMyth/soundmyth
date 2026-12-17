@@ -25,8 +25,8 @@
     "artists": 21,
     "known_artists": 20,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "time warp los angeles",
@@ -69,8 +69,8 @@
     "artists": 0,
     "known_artists": 0,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "city/country unknown"
+    "status": "rejected",
+    "reason": "city/country unknown · reviewed 2026-12-17: rejected"
   },
   {
     "key": "awakenings exo",
@@ -98,8 +98,8 @@
     "artists": 48,
     "known_artists": 18,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "beyond wonderland southern california",
@@ -127,8 +127,8 @@
     "artists": 9,
     "known_artists": 6,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "dgtl ade tinlicker and special guests",
@@ -141,8 +141,8 @@
     "artists": 3,
     "known_artists": 0,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "dgtl ade friday night",
@@ -155,8 +155,8 @@
     "artists": 5,
     "known_artists": 3,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "durations festival",
@@ -169,8 +169,8 @@
     "artists": 31,
     "known_artists": 1,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "only 1 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 1 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "ekko festival",
@@ -183,8 +183,8 @@
     "artists": 18,
     "known_artists": 1,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "only 1 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 1 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "muse festival",
@@ -267,8 +267,8 @@
     "artists": 0,
     "known_artists": 0,
     "first_seen": "2026-10-18",
-    "status": "pending",
-    "reason": "only 0 listed artists"
+    "status": "rejected",
+    "reason": "only 0 listed artists · reviewed 2026-12-17: rejected (already listed)"
   },
   {
     "key": "loop nyd festival",
@@ -278,8 +278,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 5,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-10-18"
   },
   {
@@ -290,8 +290,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-10-18"
   },
   {
@@ -302,8 +302,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-10-18"
   },
   {
@@ -314,8 +314,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-10-18"
   },
   {
@@ -326,8 +326,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-10-18"
   },
   {
@@ -338,8 +338,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-10-18"
   },
   {
@@ -350,8 +350,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-10-18"
   },
   {
@@ -393,8 +393,8 @@
     "artists": 23,
     "known_artists": 0,
     "first_seen": "2026-10-19",
-    "status": "pending",
-    "reason": "only 0 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 0 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "modulair festival",
@@ -435,8 +435,8 @@
     "artists": 1,
     "known_artists": 1,
     "first_seen": "2026-10-25",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "dgtl ade fuse",
@@ -449,8 +449,8 @@
     "artists": 17,
     "known_artists": 16,
     "first_seen": "2026-10-25",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "c2c festival",
@@ -463,8 +463,8 @@
     "artists": 20,
     "known_artists": 1,
     "first_seen": "2026-10-25",
-    "status": "pending",
-    "reason": "only 1 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 1 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "44 festival",
@@ -491,8 +491,8 @@
     "artists": 3,
     "known_artists": 0,
     "first_seen": "2026-10-25",
-    "status": "pending",
-    "reason": "only 0 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 0 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "open beatz festival",
@@ -516,8 +516,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 4,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-10-25"
   },
   {
@@ -559,8 +559,8 @@
     "artists": 48,
     "known_artists": 41,
     "first_seen": "2026-11-08",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "dgtl amsterdam",
@@ -573,8 +573,8 @@
     "artists": 9,
     "known_artists": 7,
     "first_seen": "2026-11-08",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "listen festival",
@@ -601,8 +601,8 @@
     "artists": 0,
     "known_artists": 0,
     "first_seen": "2026-11-15",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "time warp afterparty",
@@ -615,8 +615,8 @@
     "artists": 2,
     "known_artists": 1,
     "first_seen": "2026-11-15",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "beyond wonderland midwest",
@@ -629,8 +629,8 @@
     "artists": 0,
     "known_artists": 0,
     "first_seen": "2026-11-15",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "a3 festival",
@@ -654,8 +654,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-11-15"
   },
   {
@@ -669,8 +669,8 @@
     "artists": 17,
     "known_artists": 0,
     "first_seen": "2026-11-16",
-    "status": "pending",
-    "reason": "only 0 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 0 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "together festival pre party with fanrasm",
@@ -680,8 +680,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-11-16"
   },
   {
@@ -692,8 +692,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-11-16"
   },
   {
@@ -707,8 +707,8 @@
     "artists": 1,
     "known_artists": 1,
     "first_seen": "2026-11-22",
-    "status": "pending",
-    "reason": "city/country unknown"
+    "status": "rejected",
+    "reason": "city/country unknown · reviewed 2026-12-17: rejected"
   },
   {
     "key": "beyond wonderland at the gorge",
@@ -750,8 +750,8 @@
     "artists": 25,
     "known_artists": 16,
     "first_seen": "2026-11-22",
-    "status": "pending",
-    "reason": "city/country unknown"
+    "status": "added",
+    "reason": "city/country unknown · reviewed 2026-12-17: added"
   },
   {
     "key": "docklands festival",
@@ -778,8 +778,8 @@
     "artists": 10,
     "known_artists": 2,
     "first_seen": "2026-11-22",
-    "status": "pending",
-    "reason": "only 2 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 2 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "plein air festival",
@@ -792,8 +792,8 @@
     "artists": 6,
     "known_artists": 2,
     "first_seen": "2026-11-22",
-    "status": "pending",
-    "reason": "only 2 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 2 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "recap festival at el gouna red sea",
@@ -803,8 +803,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 7,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-11-22"
   },
   {
@@ -815,8 +815,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-11-22"
   },
   {
@@ -844,8 +844,8 @@
     "artists": 1,
     "known_artists": 0,
     "first_seen": "2026-11-29",
-    "status": "pending",
-    "reason": "title has no festival keyword"
+    "status": "rejected",
+    "reason": "title has no festival keyword · reviewed 2026-12-17: rejected"
   },
   {
     "key": "pltfrm forest festival",
@@ -869,8 +869,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-11-29"
   },
   {
@@ -881,8 +881,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-11-29"
   },
   {
@@ -893,8 +893,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-11-29"
   },
   {
@@ -908,8 +908,8 @@
     "artists": 1,
     "known_artists": 1,
     "first_seen": "2026-12-02",
-    "status": "pending",
-    "reason": "city/country unknown"
+    "status": "rejected",
+    "reason": "city/country unknown · reviewed 2026-12-17: rejected"
   },
   {
     "key": "s festival",
@@ -978,8 +978,8 @@
     "artists": 30,
     "known_artists": 2,
     "first_seen": "2026-12-02",
-    "status": "pending",
-    "reason": "only 2 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 2 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "festival closer music",
@@ -992,8 +992,8 @@
     "artists": 7,
     "known_artists": 0,
     "first_seen": "2026-12-02",
-    "status": "pending",
-    "reason": "only 0 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 0 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "baltic weekender",
@@ -1017,8 +1017,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 34,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1029,8 +1029,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 30,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1041,8 +1041,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 30,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1053,8 +1053,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 28,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1065,8 +1065,8 @@
     "via": "db",
     "events_in_db": 2,
     "known_artists": 19,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1077,8 +1077,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 18,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1089,8 +1089,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 17,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1101,8 +1101,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 14,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1113,8 +1113,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 14,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1125,8 +1125,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 13,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1137,8 +1137,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 10,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1149,8 +1149,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 9,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1161,8 +1161,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 9,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1173,8 +1173,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 8,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1185,8 +1185,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 8,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1197,8 +1197,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 8,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1209,8 +1209,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 8,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1221,8 +1221,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 7,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1233,8 +1233,8 @@
     "via": "db",
     "events_in_db": 5,
     "known_artists": 6,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1245,8 +1245,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 5,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1257,8 +1257,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 5,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1269,8 +1269,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 4,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1281,8 +1281,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 4,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1293,8 +1293,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 4,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1305,8 +1305,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1317,8 +1317,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1329,8 +1329,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1341,8 +1341,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1353,8 +1353,8 @@
     "via": "db",
     "events_in_db": 2,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1365,8 +1365,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1377,8 +1377,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1389,8 +1389,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1401,8 +1401,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1413,8 +1413,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1425,8 +1425,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1437,8 +1437,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1449,8 +1449,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1461,8 +1461,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1473,8 +1473,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1485,8 +1485,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1497,8 +1497,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1509,8 +1509,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1521,8 +1521,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1533,8 +1533,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1545,8 +1545,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1557,8 +1557,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1569,8 +1569,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1581,8 +1581,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1593,8 +1593,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1605,8 +1605,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1617,8 +1617,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1629,8 +1629,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1641,8 +1641,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1653,8 +1653,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1665,8 +1665,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1677,8 +1677,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1689,8 +1689,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1701,8 +1701,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1713,8 +1713,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1725,8 +1725,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1737,8 +1737,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1749,8 +1749,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1761,8 +1761,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1773,8 +1773,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1785,8 +1785,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1797,8 +1797,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1809,8 +1809,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1821,8 +1821,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1833,8 +1833,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1845,8 +1845,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1857,8 +1857,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1869,8 +1869,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 0,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1881,8 +1881,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 15,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1893,8 +1893,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 7,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-04"
   },
   {
@@ -1905,8 +1905,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 4,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1917,8 +1917,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1929,8 +1929,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1941,8 +1941,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1953,8 +1953,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1965,8 +1965,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1977,8 +1977,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-04"
   },
   {
@@ -1989,8 +1989,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 3,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-06"
   },
   {
@@ -2001,8 +2001,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 2,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-06"
   },
   {
@@ -2016,8 +2016,8 @@
     "artists": 0,
     "known_artists": 0,
     "first_seen": "2026-12-13",
-    "status": "pending",
-    "reason": "same brand+city already listed"
+    "status": "rejected",
+    "reason": "same brand+city already listed · reviewed 2026-12-17: rejected"
   },
   {
     "key": "loveland festival",
@@ -2030,8 +2030,8 @@
     "artists": 0,
     "known_artists": 0,
     "first_seen": "2026-12-13",
-    "status": "pending",
-    "reason": "only 0 listed artists"
+    "status": "rejected",
+    "reason": "only 0 listed artists · reviewed 2026-12-17: rejected (already listed)"
   },
   {
     "key": "shifted festival",
@@ -2044,8 +2044,8 @@
     "artists": 3,
     "known_artists": 2,
     "first_seen": "2026-12-13",
-    "status": "pending",
-    "reason": "only 2 lineup artists in artists_all"
+    "status": "rejected",
+    "reason": "only 2 lineup artists in artists_all · reviewed 2026-12-17: rejected"
   },
   {
     "key": "skyline festival",
@@ -2055,8 +2055,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 28,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "added",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: added",
     "first_seen": "2026-12-13"
   },
   {
@@ -2067,8 +2067,8 @@
     "via": "db",
     "events_in_db": 1,
     "known_artists": 1,
-    "status": "pending",
-    "reason": "DB festival-like title; needs review",
+    "status": "rejected",
+    "reason": "DB festival-like title; needs review · reviewed 2026-12-17: rejected",
     "first_seen": "2026-12-13"
   }
 ]

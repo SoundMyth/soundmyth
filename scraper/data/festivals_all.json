@@ -2365,5 +2365,375 @@
     "website": "https://thailand.tomorrowland.com/",
     "date_raw": "December 11-13, 2026",
     "style": "Big Room"
+  },
+  {
+    "ranking": 276,
+    "name": "Otherways Festival",
+    "city": "Mallorca",
+    "country": "Spain",
+    "website": "",
+    "date_raw": "2027-04-30",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 277,
+    "name": "Temper Festival",
+    "city": "San Diego",
+    "country": "United States",
+    "website": "",
+    "date_raw": "2026-12-30",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 278,
+    "name": "Skyline Festival",
+    "city": "Los Angeles",
+    "country": "United States",
+    "website": "",
+    "date_raw": "2027-02-27",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 279,
+    "name": "Terminal V Festival",
+    "city": "Glasgow",
+    "country": "United Kingdom",
+    "website": "",
+    "date_raw": "2027-06-04",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 280,
+    "name": "Wildlands Festival",
+    "city": "Brisbane",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2026-12-31",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 281,
+    "name": "VERKNIPT Festival",
+    "city": "Eindhoven",
+    "country": "Netherlands",
+    "website": "",
+    "date_raw": "2027-06-05",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 282,
+    "name": "Pitch Music & Arts",
+    "city": "Melbourne",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2027-03-05",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 283,
+    "name": "SXM Festival",
+    "city": "St Martin",
+    "country": "Saint Martin",
+    "website": "",
+    "date_raw": "2027-03-17",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 284,
+    "name": "Radar Festival Perth",
+    "city": "Perth",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2026-12-28",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 285,
+    "name": "Radar Festival Brisbane",
+    "city": "Brisbane",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2027-01-02",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 286,
+    "name": "Run Away Festival",
+    "city": "London",
+    "country": "United Kingdom",
+    "website": "",
+    "date_raw": "2026-12-31",
+    "style": "House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 287,
+    "name": "Elrow Weekender",
+    "city": "Chicago",
+    "country": "United States",
+    "website": "",
+    "date_raw": "2026-12-11",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 288,
+    "name": "Agapē Winter Festival",
+    "city": "New York",
+    "country": "United States",
+    "website": "",
+    "date_raw": "2027-02-19",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 289,
+    "name": "Hidden Valley Festival",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "website": "",
+    "date_raw": "2026-12-27",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 290,
+    "name": "Gop Tun Festival",
+    "city": "Sao Paulo",
+    "country": "Brazil",
+    "website": "",
+    "date_raw": "2027-04-09",
+    "style": "Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 291,
+    "name": "JOY Indoor Festival",
+    "city": "Eindhoven",
+    "country": "Netherlands",
+    "website": "",
+    "date_raw": "2026-12-12",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 292,
+    "name": "Ubbi Dubbi Festival",
+    "city": "Dallas/Fort Worth",
+    "country": "United States",
+    "website": "",
+    "date_raw": "2027-04-23",
+    "style": "Bass",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 293,
+    "name": "DALMA Festival",
+    "city": "",
+    "country": "Malta",
+    "website": "",
+    "date_raw": "2026-12-04",
+    "style": "Multi-genre",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 294,
+    "name": "Recap Festival",
+    "city": "El Gouna",
+    "country": "Egypt",
+    "website": "",
+    "date_raw": "2026-12-28",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 295,
+    "name": "Soenda Festival",
+    "city": "Utrecht",
+    "country": "Netherlands",
+    "website": "",
+    "date_raw": "2027-05-29",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 296,
+    "name": "Dangerous Goods XXL Festival",
+    "city": "Perth",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2027-01-15",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 297,
+    "name": "Loop NYD Festival",
+    "city": "Madrid",
+    "country": "Spain",
+    "website": "",
+    "date_raw": "2027-01-01",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 298,
+    "name": "Wild Wood Festival",
+    "city": "South + East",
+    "country": "United Kingdom",
+    "website": "",
+    "date_raw": "2027-06-18",
+    "style": "Deep House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 299,
+    "name": "Blackworks New Year's Day Festival",
+    "city": "Madrid",
+    "country": "Spain",
+    "website": "",
+    "date_raw": "2027-01-01",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 300,
+    "name": "Brixton Disco Festival",
+    "city": "London",
+    "country": "United Kingdom",
+    "website": "",
+    "date_raw": "2027-05-01",
+    "style": "House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 301,
+    "name": "M3F Festival",
+    "city": "Phoenix",
+    "country": "United States",
+    "website": "",
+    "date_raw": "2027-03-05",
+    "style": "Tech House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 302,
+    "name": "VERKNIPT Switzerland Open Air",
+    "city": "Bern",
+    "country": "Switzerland",
+    "website": "",
+    "date_raw": "2027-06-12",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 303,
+    "name": "Eat The Beat Festival",
+    "city": "Melbourne",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2027-02-26",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 304,
+    "name": "Isle of Summer Festival",
+    "city": "Munich",
+    "country": "Germany",
+    "website": "",
+    "date_raw": "2027-06-12",
+    "style": "Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 305,
+    "name": "Queen's Park Spring Weekender",
+    "city": "Glasgow",
+    "country": "United Kingdom",
+    "website": "",
+    "date_raw": "2027-05-01",
+    "style": "Deep House",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 306,
+    "name": "Sidebyside Festival",
+    "city": "Adelaide",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2027-01-30",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 307,
+    "name": "Sinewave Festival",
+    "city": "Gold Coast",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2027-02-27",
+    "style": "Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 308,
+    "name": "Solstice Festival",
+    "city": "Helsinki",
+    "country": "Finland",
+    "website": "",
+    "date_raw": "2027-06-24",
+    "style": "Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 309,
+    "name": "The Cause New Year's Festival",
+    "city": "London",
+    "country": "United Kingdom",
+    "website": "",
+    "date_raw": "2026-12-31",
+    "style": "Hard Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 310,
+    "name": "Time and Space Festival",
+    "city": "Morelos",
+    "country": "Mexico",
+    "website": "",
+    "date_raw": "2026-12-05",
+    "style": "Progressive",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 311,
+    "name": "YOON Fest",
+    "city": "Los Angeles",
+    "country": "United States",
+    "website": "",
+    "date_raw": "2027-05-07",
+    "style": "Techno",
+    "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 312,
+    "name": "ZURI Festival Melbourne",
+    "city": "Melbourne",
+    "country": "Australia",
+    "website": "",
+    "date_raw": "2026-12-20",
+    "style": "Indie Dance",
+    "discovered": "2026-12-17"
   }
 ]

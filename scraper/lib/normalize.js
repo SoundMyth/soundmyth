@@ -572,7 +572,53 @@ export function festivalEditionName(ev, djCount, festNames = []) {
   return curated || candidate;
 }
 
+// ── Manual festival line-ups (data/festival_lineups.json, step 04) ──────────────────
+/** Event rows for line-ups typed in by hand, for festivals whose full line-up no source gives us
+ *  (Tomorrowland Winter 2027: Songkick lists 5 of our DJs, the official site is JS-rendered, it is
+ *  not on RA). Each row is a festival fragment: dedupe Pass 3 folds it into the edition the
+ *  scrapers found (same day and city) and merges the line-ups. Entries for a festival that is not
+ *  in festivals_all.json, or for a past date, give no row. Pure. */
+export function manualLineupRows(entries, festivals, today) {
+  const byName = new Map((festivals || []).map(f => [normText(f.name), f]));
+  const rows = [];
+  for (const e of entries || []) {
+    const fest = byName.get(normText(e.festival));
+    if (!fest || !/^\d{4}-\d{2}-\d{2}$/.test(e.date || '') || e.date < today) continue;
+    const djs = [...new Set((e.djs || []).map(d => String(d).trim()).filter(Boolean))];
+    if (!djs.length) continue;
+    rows.push({
+      name: `${fest.name} ${e.date.slice(0, 4)}`, venue: e.venue || '', city: fest.city || '', country: fest.country || '',
+      date: e.date, djs, genre: 'Multi-genre', tags: ['festival'], price: '',
+      ticket_url: e.url || fest.website || '', img_url: '', source: 'website',
+      source_id: `lineup_${normText(fest.name).replace(/\s+/g, '_')}_${e.date}`,
+    });
+  }
+  return rows;
+}
+
 // ── Dedupe merge rules (steps/09-dedupe.js) ───────────────────────────────────────
+/** Event name key for cross-source matching: no year, no "festival"/"presents", no punctuation. */
+function eventNameKey(name) {
+  return normText(String(name || '').replace(/\([^)]*\)/g, ' ').replace(/\b20\d{2}\b/g, ' '))
+    .replace(/\b(festival|fest|openair|open air|the|at|presents|pres|edition|vol)\b/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/** One event listed under two city names: RA files Insomniac's "Countdown NYE" at NOS Event Center
+ *  under "Los Angeles", Songkick under "San Bernardino". Same day and country are the caller's
+ *  check; here: the same name or venue (one contains the other), and at least 2 shared DJs that
+ *  make up half or more of the smaller line-up. A DJ playing two different shows that day shares
+ *  neither the name nor the line-up, so it is never merged (that is Pass 6's double booking). */
+export function sameEventOtherCity(a, b) {
+  const ka = new Set((a.djs || []).map(djMatchKey).filter(Boolean));
+  const kb = [...new Set((b.djs || []).map(djMatchKey).filter(Boolean))];
+  const shared = kb.filter(k => ka.has(k)).length, small = Math.min(ka.size, kb.length);
+  if (shared < 2 || shared * 2 < small) return false;
+  const va = normText(a.venue).replace(/\s+/g, ''), vb = normText(b.venue).replace(/\s+/g, '');
+  const sameVenue = va.length >= 5 && vb.length >= 5 && (va.includes(vb) || vb.includes(va));
+  const na = eventNameKey(a.name), nb = eventNameKey(b.name);
+  return (!!na && na === nb) || sameVenue;
+}
+
 /** Split a duplicate group (keeper first) into the keeper and the rows to delete. A row with the
  *  keeper's own id is never in `rest`: deleting it would delete the event that is kept. */
 export function splitKeeper(group) {

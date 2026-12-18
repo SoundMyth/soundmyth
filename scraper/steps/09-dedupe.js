@@ -21,7 +21,7 @@ import { fileURLToPath } from 'url';
 import { dirname, resolve } from 'path';
 import { withRetry } from '../lib/http.js';
 import { makeClient, loadEnv, fetchAllRows, uniqueById } from '../lib/db.js';
-import { canonCity, todayISO, planFestivalFragments, makeFestivalTest, splitKeeper, mergedDate, venueMatch, festivalEditionName, sameClubEventAcrossDays } from '../lib/normalize.js';
+import { canonCity, todayISO, planFestivalFragments, makeFestivalTest, splitKeeper, mergedDate, venueMatch, festivalEditionName, sameClubEventAcrossDays, sameEventOtherCity } from '../lib/normalize.js';
 import { makeBrandMatcher } from '../lib/genres.js';
 import { detectConflicts, CATEGORY } from '../lib/conflicts.js';
 import { writeRunStat } from '../lib/run-stats.js';
@@ -446,6 +446,37 @@ async function main() {
     }
   }
   console.log(`  DJ-day merges: ${djDayMerged}`);
+
+  // ── Pass 5b: one event under two city names (same day and country, shared name/venue and line-up) ──
+  // "Countdown NYE" at NOS Event Center: RA says Los Angeles, Songkick says San Bernardino.
+  console.log('\n  Pass 5b: same event, two city names...');
+  let otherCityMerged = 0;
+  const byDayCountry = new Map();
+  for (const [key, evs] of groups) {
+    for (const ev of evs) {
+      if (!ev.country || (ev.djs || []).length < 2) continue;
+      const dk = `${ev.date}|${norm(ev.country)}`;
+      if (!byDayCountry.has(dk)) byDayCountry.set(dk, []);
+      byDayCountry.get(dk).push({ key, ev });
+    }
+  }
+  for (const items of byDayCountry.values()) {
+    if (items.length < 2) continue;
+    for (let i = 0; i < items.length; i++) {
+      for (let j = i + 1; j < items.length; j++) {
+        const a = items[i], b = items[j];
+        if (a.key === b.key || !groups.has(a.key) || !groups.has(b.key)) continue;
+        if (normCity(a.ev.city) === normCity(b.ev.city)) continue;
+        if (!sameEventOtherCity(a.ev, b.ev)) continue;
+        groups.get(a.key).push(...groups.get(b.key));
+        groups.delete(b.key);
+        for (const it of items) if (it.key === b.key) it.key = a.key;   // later pairs follow the merged group
+        otherCityMerged++;
+        console.log(`  ⇄ ${a.ev.date} │ ${a.ev.name} (${a.ev.city}) ≡ ${b.ev.name} (${b.ev.city})`);
+      }
+    }
+  }
+  console.log(`  Two-city merges: ${otherCityMerged}`);
 
   // ── Pass 6: DJ double-booking (detection only) ──
   // The same DJ on the same date in two cities is recorded, never acted on. Festival-like events

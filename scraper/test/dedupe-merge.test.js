@@ -50,3 +50,34 @@ test('mergedDate: rows without a date never win', () => {
   const a = { id: 1, date: '2026-11-07' }, b = { id: 2, date: '' };
   assert.equal(mergedDate({ keeper: a, rest: [b], isFestival: true }), '2026-11-07');
 });
+
+// ── Pass 5b: one event under two city names (2026-12 review with Asis: "Countdown NYE" twice) ──
+import { sameEventOtherCity } from '../lib/normalize.js';
+
+test('sameEventOtherCity: Countdown NYE on RA (Los Angeles) and Songkick (San Bernardino) is one event', () => {
+  const ra = { name: 'Countdown NYE', venue: 'NOS Event Center', city: 'Los Angeles',
+    djs: ['Alesso', 'DJ Snake', 'Marshmello', 'Oliver Heldens', 'Seven Lions', 'Space Laces', 'Walker & Royce', 'James Hype'] };
+  const sk = { name: 'Countdown Nye 2026', venue: 'National Orange Show (NOS) Event Center', city: 'San Bernardino',
+    djs: ['Alesso', 'Jessica Audiffred', 'Marshmello', 'Oliver Heldens', 'Seven Lions', 'Space Laces', 'Walker & Royce'] };
+  assert.equal(sameEventOtherCity(ra, sk), true);
+  assert.equal(sameEventOtherCity(sk, ra), true);
+});
+
+test('sameEventOtherCity: same venue, different name still matches when the line-up is shared', () => {
+  const a = { name: 'NYE Mainstage', venue: 'NOS Event Center', djs: ['A', 'B', 'C'] };
+  const b = { name: 'Countdown', venue: 'National Orange Show NOS Event Center', djs: ['A', 'B'] };
+  assert.equal(sameEventOtherCity(a, b), true);
+});
+
+test('sameEventOtherCity: a DJ at two different shows the same day is not merged', () => {
+  const slc = { name: "New Year's Eve Festival", venue: 'Delta Center', djs: ['Post Malone', 'Alesso'] };
+  const sb = { name: 'Countdown NYE', venue: 'NOS Event Center', djs: ['Alesso', 'Marshmello', 'Seven Lions'] };
+  assert.equal(sameEventOtherCity(slc, sb), false);
+});
+
+test('sameEventOtherCity: same name but only one shared DJ, or a small share of the line-up, is not enough', () => {
+  const a = { name: 'Elrow', venue: 'X', djs: ['A', 'B', 'C', 'D'] };
+  assert.equal(sameEventOtherCity(a, { name: 'Elrow', venue: 'Y', djs: ['A', 'Z'] }), false);
+  assert.equal(sameEventOtherCity(a, { name: 'Elrow', venue: 'Y', djs: ['A', 'B', 'P', 'Q', 'R', 'S'] }), true);
+  assert.equal(sameEventOtherCity({ ...a, djs: ['A', 'B', 'C', 'D', 'E', 'F'] }, { name: 'Elrow', venue: 'Y', djs: ['A', 'B', 'P', 'Q', 'R', 'S'] }), false);
+});

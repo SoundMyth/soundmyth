@@ -8,10 +8,10 @@
  * Usage: node steps/04-scrape-festivals-bit.js
  */
 
-import { readFileSync }  from 'fs';
+import { readFileSync, existsSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, resolve } from 'path';
-import { cleanEvent, cleanVenue, todayISO, localDate, resolveLDDate } from '../lib/normalize.js';
+import { cleanEvent, cleanVenue, todayISO, localDate, resolveLDDate, manualLineupRows } from '../lib/normalize.js';
 import { makeClient, loadEnv } from '../lib/db.js';
 import { SK_HEADERS, withRetry } from '../lib/http.js';
 
@@ -22,6 +22,7 @@ const SB_URL         = process.env.SUPABASE_URL;
 const SB_KEY         = process.env.SUPABASE_SERVICE_KEY;
 const BIT_APP_ID     = process.env.BIT_APP_ID || 'js_bandsintown';
 const FESTIVALS_PATH = resolve(__dirname, '../data/festivals_all.json');
+const LINEUPS_PATH   = resolve(__dirname, '../data/festival_lineups.json');
 
 const DELAY_BIT = 650;   // ms between BIT calls
 const DELAY_SK  = 900;   // ms between SK calls (more polite)
@@ -350,6 +351,15 @@ async function main() {
     process.stdout.write(`[–]   no events`);
     stats.none++;
     await sleep(DELAY_SK);
+  }
+
+  // Line-ups typed in by hand (data/festival_lineups.json): dedupe folds them into the edition above
+  const manual = existsSync(LINEUPS_PATH)
+    ? manualLineupRows(JSON.parse(readFileSync(LINEUPS_PATH, 'utf8')), festivals, TODAY) : [];
+  if (manual.length) {
+    for (const r of manual) r.country = normCountry(r.country);
+    console.log(`\n\n📝  Manual line-ups: ${manual.map(r => `${r.name} (${r.djs.length} acts)`).join(', ')}`);
+    buffer.push(...manual);
   }
 
   await flushBuffer(true);

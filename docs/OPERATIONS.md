@@ -68,6 +68,7 @@ Kind: **input** = curated by hand, **cache** = safe to delete (rebuilt on demand
 | `festivals_top100.json` | reference | none | Kept for reference; not read by any step |
 | `festival_brands.json` | input | step 03 | 18 touring brands with aliases, exclusions and style |
 | `festivals_candidates.json` | output | step 03 | Created on the first run that finds candidates. `status`: pending, added or rejected. Set `rejected` to stop re-listing |
+| `festival_lineups.json` | input | step 04 | Line-ups typed in by hand for festivals whose full line-up no source gives (official site JS-rendered, not on RA, Songkick incomplete). One row per entry; dedupe Pass 3 folds it into the edition. Past dates are ignored |
 | `ra_slugs.json` | cache | step 08b | RA artist slug found by RA search when the name guess fails ("HI-LO" → `hi-lo`); `""` = not on RA, searched again after 30 days. Safe to delete |
 | `dj_images_overrides.json` | input | step 14, 15 | Manual photo decisions: `{djKey: url}` or `""` to force initials. Wins over the cache |
 | `dj_images_cache.json` | cache | step 14 | Keyed by djKey. Bump `DJ_CACHE_VERSION` in `steps/14-enrich-images.js` to retry failures |
@@ -95,6 +96,12 @@ Either add a row to `festivals_all.json` (`name`, `city`, `country`, `website`,
 `sk_url`, `ranking`, optional `style`), or wait for step 03 to find it, then promote or
 reject it in `festivals_candidates.json`. A festival that is not on RA gets events
 only from the website scraper (step 05), so set `website` for those.
+
+### Add a festival line-up by hand
+When a festival shows only a few of its DJs (Tomorrowland Winter 2027 had 5 of 150+), add an entry
+to `scraper/data/festival_lineups.json`: `festival` (its exact name in `festivals_all.json`), `date`
+(the first day, as the scrapers date it), `djs`, and `source`. Step 04 writes it as a festival row and
+dedupe merges it with the edition already in the database on the next weekly run.
 
 ### Add a club
 Add a row to `clubs_all.json` with `name`, `city`, `country`. `ra_url` is optional:

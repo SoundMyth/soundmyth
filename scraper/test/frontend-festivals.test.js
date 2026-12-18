@@ -61,3 +61,13 @@ test('club nights are never touched, and a festival weekend later in the year is
   assert.equal(out.length, 3);
   assert.ok(out.includes(club));
 });
+
+// Frontend twin of lib/normalize.js sameEventOtherCity (dedupeEvents step 4)
+test('frontend sameEventOtherCity: Countdown NYE in two cities is one event; two different shows are not', () => {
+  const normEventName = new Function(fn('normEventName') + '\nreturn normEventName;')();
+  const same = new Function('djKey', 'normEventName', fn('sameEventOtherCity') + '\nreturn sameEventOtherCity;')(djKey, normEventName);
+  const ra = { name: 'Countdown NYE', venue: 'NOS Event Center', djs: ['Alesso', 'Marshmello', 'Seven Lions', 'DJ Snake'] };
+  const sk = { name: 'Countdown Nye 2026', venue: 'National Orange Show (NOS) Event Center', djs: ['Alesso', 'Marshmello', 'Seven Lions'] };
+  assert.equal(same(ra, sk), true);
+  assert.equal(same({ name: "New Year's Eve Festival", venue: 'Delta Center', djs: ['Post Malone', 'Alesso'] }, ra), false);
+});

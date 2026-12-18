@@ -568,6 +568,39 @@ button:focus{outline:none;}
   #events-list .event-row{border-radius:16px;}
   #breadcrumb{padding:20px 0 0!important;}
 }
+/* Search suggestions under the home search fields (custom: <datalist> shows nothing on most phones) */
+.ap-field{position:relative;}
+.ap-field>label{font-size:11px;font-weight:600;color:#9a9aa6;}
+@media (min-width:900px){ .ap-field>label{font-size:12px;} }
+.ap-sugg{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:60;background:#17171e;border:1px solid rgba(199,242,60,.35);border-radius:14px;padding:6px;box-shadow:0 18px 40px rgba(0,0,0,.65);max-height:320px;overflow-y:auto;}
+.ap-sugg[hidden]{display:none;}
+.ap-sugg button{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;border-radius:10px;padding:9px 10px;color:var(--text);font:600 15px var(--font);text-align:left;cursor:pointer;}
+.ap-sugg button:hover,.ap-sugg button.on{background:#24242e;}
+.ap-sugg .sg-ic{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:#24242e;font-size:14px;overflow:hidden;}
+.ap-sugg .sg-ic img{width:100%;height:100%;object-fit:cover;}
+.ap-sugg .sg-av{width:28px;height:28px;font-size:10px;}
+.ap-sugg .sg-nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.ap-sugg .sg-k{font-size:11.5px;font-weight:600;color:var(--text-mute);flex-shrink:0;}
+/* Card date: day, month and weekday */
+.ap-date{height:auto;padding:7px 0;}
+.ap-date .ap-mon{font-size:10.5px;font-weight:800;margin-top:3px;letter-spacing:.06em;color:var(--accent);}
+.ap-card.is-fav .ap-date .ap-mon{color:var(--accent-ink);}
+.ap-date .ap-wd{font-size:9px;font-weight:700;margin-top:2px;letter-spacing:.05em;opacity:.65;}
+/* Detail: event type on top, music styles below; festival line-up filter by style */
+.detail-type{display:inline-block;background:var(--accent);color:var(--accent-ink);font-size:10.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;padding:4px 9px;border-radius:999px;margin-bottom:6px;}
+.det-styles{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;}
+.det-styles::-webkit-scrollbar{height:0;}
+.det-styles button{flex-shrink:0;}
+.det-styles button{background:var(--surface-2);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font:600 12.5px var(--font);color:var(--text-dim);cursor:pointer;}
+.det-styles button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
+.det-styles button i{font-style:normal;opacity:.6;margin-left:4px;font-weight:500;}
+/* Events tab: city chips inside a country */
+.ev-cities{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px;}
+.ev-cities::-webkit-scrollbar{height:0;}
+.ev-cities button{flex-shrink:0;background:transparent;color:#c9c9d2;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 13px;font:600 12.5px var(--font);cursor:pointer;}
+.ev-cities button.on{background:#fff;color:#0d0d11;border-color:#fff;}
+.ev-cities button i{font-style:normal;opacity:.55;margin-left:5px;font-weight:500;}
+.list-sub{color:var(--text-mute);font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:16px 0 8px;}
 </style>
 </head>
 <body>
@@ -614,11 +647,10 @@ button:focus{outline:none;}
       </div>
     </div>
     <form class="ap-search" id="ap-search" autocomplete="off" onsubmit="event.preventDefault();runPlanSearch(true);">
-      <label class="ap-field"><span>Where</span><input id="ap-where" list="ap-cities" placeholder="Any city" oninput="runPlanSearch(false);renderCityChips()"/></label>
-      <label class="ap-field"><span>When</span><select id="ap-when" onchange="runPlanSearch(false)"><option value="week">This week</option><option value="weekend">This weekend</option><option value="30">Next 30 days</option><option value="90">Next 3 months</option><option value="any">Any date</option></select></label>
-      <label class="ap-field ap-field-what"><span>Styles or DJs</span><input id="ap-what" placeholder="Techno, HI-LO…" oninput="runPlanSearch(false)"/></label>
+      <div class="ap-field"><label for="ap-where">Where</label><input id="ap-where" placeholder="Anywhere" autocomplete="off" autocapitalize="words" spellcheck="false" oninput="runPlanSearch(false);renderCityChips();apSuggest('where')" onfocus="apSuggest('where')" onkeydown="apSuggKey(event,'where')" onblur="apSuggHide('where')"/><div class="ap-sugg" id="ap-sugg-where" role="listbox" hidden></div></div>
+      <label class="ap-field"><span>When</span><select id="ap-when" onchange="runPlanSearch(false)"><option value="any" selected>Any date</option><option value="week">This week</option><option value="weekend">This weekend</option><option value="30">Next 30 days</option><option value="90">Next 3 months</option></select></label>
+      <div class="ap-field ap-field-what"><label for="ap-what">Styles or DJs</label><input id="ap-what" placeholder="Techno, Don Diablo…" autocomplete="off" spellcheck="false" oninput="runPlanSearch(false);apSuggest('what')" onfocus="apSuggest('what')" onkeydown="apSuggKey(event,'what')" onblur="apSuggHide('what')"/><div class="ap-sugg" id="ap-sugg-what" role="listbox" hidden></div></div>
       <button type="submit" class="ap-go">Search</button>
-      <datalist id="ap-cities"></datalist>
     </form>
     <div class="ap-chips" id="ap-chips" aria-label="Popular cities"></div>
     <div class="ap-results-wrap">
@@ -697,6 +729,7 @@ button:focus{outline:none;}
 
     <div id="step-events" style="padding:16px 20px;display:none;">
       <div class="section-label" id="events-label" style="margin-bottom:8px;"></div>
+      <div class="ev-cities" id="ev-cities" role="group" aria-label="Cities" style="display:none;"></div>
       <div class="ev-when" id="ev-when" role="group" aria-label="Dates"><button type="button" data-w="any" class="on" onclick="setPlanWhen('any')">All dates</button><button type="button" data-w="week" onclick="setPlanWhen('week')">This week</button><button type="button" data-w="weekend" onclick="setPlanWhen('weekend')">This weekend</button><button type="button" data-w="30" onclick="setPlanWhen('30')">Next 30 days</button><button type="button" data-w="90" onclick="setPlanWhen('90')">Next 3 months</button></div>
       <div id="events-list"></div>
     </div>
@@ -792,13 +825,14 @@ button:focus{outline:none;}
     <button class="det-back" onclick="history.back()" aria-label="Back">←</button>
     <div class="det-stub"><div class="det-stub-d" id="det-day"></div><div class="det-stub-m" id="det-mon"></div></div>
     <div class="det-hero-info">
-      <div class="detail-genre" id="det-genre"></div>
+      <div class="detail-type" id="det-type"></div>
       <div class="detail-name" id="det-name"></div>
     </div>
   </div>
   <div class="det-body">
     <div class="det-kv"><div class="det-k">When</div><div class="det-v" id="det-when"></div></div>
     <div class="det-kv"><div class="det-k">Where</div><div class="det-v" id="det-where"></div></div>
+    <div class="det-kv" id="det-styles-row" style="display:none;"><div class="det-k">Styles</div><div class="det-v"><div class="det-styles" id="det-styles" role="group" aria-label="Filter the line-up by style"></div></div></div>
     <div class="det-kv det-kv-lineup"><div class="det-k">Line-up</div><div class="det-v"><div class="det-lineup" id="det-lineup"></div></div></div>
     <div class="tags" id="det-tags"></div>
     <div id="det-source" style="margin-top:14px;"></div>
@@ -1146,6 +1180,14 @@ function mergeBy(list,keyFn){
   }
   return [...map.values()];
 }
+function sameEventOtherCity(a,b){
+  const ka=new Set((a.djs||[]).map(djKey).filter(Boolean)), kb=[...new Set((b.djs||[]).map(djKey).filter(Boolean))];
+  const shared=kb.filter(k=>ka.has(k)).length, small=Math.min(ka.size,kb.length);
+  if(shared<2||shared*2<small) return false;
+  const va=djKey(a.venue||''), vb=djKey(b.venue||'');
+  const sameVenue=va.length>=5&&vb.length>=5&&(va.includes(vb)||vb.includes(va));
+  return normEventName(a.name)===normEventName(b.name) || sameVenue;
+}
 function dedupeEvents(list){
   // 1) same date+city+normalized-name → one event
   const out=mergeBy(list, e=>`${e.date}|${djKey(e.city)}|${normEventName(e.name)}`);
@@ -1170,6 +1212,17 @@ function dedupeEvents(list){
   const byDDC={};
   out.forEach(e=>{ if(remove.has(e)||(e.tags&&e.tags.includes('festival'))||!e.djs||!e.djs.length) return; const k=`${e.date}|${djKey(e.city)}|${djKey(e.djs[0])}`; (byDDC[k]=byDDC[k]||[]).push(e); });
   for(const k in byDDC){ const evs=byDDC[k]; if(evs.length<2) continue; evs.sort((a,b)=>(SRC_RANK[a.source]??9)-(SRC_RANK[b.source]??9)); const keep=evs[0]; for(let i=1;i<evs.length;i++){ mergeInto(keep,evs[i]); remove.add(evs[i]); } }
+  // 4) one event listed under two city names ("Countdown NYE", NOS Event Center: "Los Angeles" on RA, "San Bernardino"
+  //    on Songkick): same day and country, same name or venue, and most of the smaller line-up shared → one event.
+  //    Same rule as sameEventOtherCity() in scraper/lib/conflicts.js, which merges them in the database.
+  const byDayCountry={};
+  out.forEach(e=>{ if(remove.has(e)||!e.country||(e.djs||[]).length<2) return; const k=`${e.date}|${djKey(e.country)}`; (byDayCountry[k]=byDayCountry[k]||[]).push(e); });
+  for(const k in byDayCountry){
+    const evs=byDayCountry[k].sort((a,b)=>(b.djs||[]).length-(a.djs||[]).length);
+    for(let i=0;i<evs.length;i++){ const a=evs[i]; if(remove.has(a)) continue;
+      for(let j=i+1;j<evs.length;j++){ const b=evs[j]; if(remove.has(b)||djKey(a.city)===djKey(b.city)) continue;
+        if(sameEventOtherCity(a,b)){ mergeInto(a,b); remove.add(b); } } }
+  }
   const kept=out.filter(e=>!remove.has(e));
   return consolidateFestivalEditions(kept);
 }
@@ -1773,7 +1826,7 @@ function applyDerived(){
 
 
 // ── PLAN SEARCH (home, A+): where · when · styles or DJs → the plans, artists you follow first ──
-let apShowAll=false, apCitiesFilled=false, apCitiesFilled2=false;
+let apShowAll=false;
 function apRange(v){
   const t=parseYMD(todayYMD()), add=n=>{ const d=new Date(t); d.setDate(d.getDate()+n); return ymdOf(d); };
   if(v==='week') return {from:todayYMD(), to:add(6), label:'this week'};
@@ -1796,7 +1849,7 @@ function apCardHTML(ev){
   const meta=[ev.venue&&ev.venue!==ev.name?ev.venue:'', ev.city].filter(Boolean).join(' · ');
   const chip=f?`You follow ${esc(f)}`:(isFest(ev)?'Festival':esc(eventGenre(ev)));
   return `<div class="ap-card${f?' is-fav':''}" role="button" tabindex="0" onclick='openDetail(${JSON.stringify(ev.id)})'>
-    <div class="ap-date"><b>${pad2(d.getDate())}</b><span>${wd}</span></div>
+    <div class="ap-date"><b>${pad2(d.getDate())}</b><span class="ap-mon">${MONTHS[d.getMonth()].toUpperCase()}${yrSfx(d)}</span><span class="ap-wd">${wd}</span></div>
     <div class="ap-info"><div class="ap-name">${esc(ev.name)}</div><div class="ap-meta">${FLAGS[ev.country]||''} ${esc(meta)}${f?'':''}</div></div>
     <span class="ap-chip${f?' fav':''}">${chip}</span>
   </div>`;
@@ -1825,21 +1878,57 @@ function runPlanSearch(submitted,showAll){
   if(submitted){ const sec=document.querySelector('.ap-results'); if(sec) sec.scrollIntoView({behavior:'smooth',block:'start'}); }
 }
 
-// ── HOME: popular-city chips, a sensible default city, and "Your DJs, playing soon" ──
-const TZ_CITY={'Europe/Madrid':'Madrid','Atlantic/Canary':'Tenerife','Europe/London':'London','Europe/Berlin':'Berlin','Europe/Paris':'Paris',
-  'Europe/Amsterdam':'Amsterdam','Europe/Brussels':'Brussels','Europe/Lisbon':'Lisbon','Europe/Rome':'Milan','Europe/Prague':'Prague',
-  'Europe/Vienna':'Vienna','Europe/Warsaw':'Warsaw','Europe/Zurich':'Zurich','Europe/Dublin':'Dublin','Europe/Stockholm':'Stockholm',
-  'America/New_York':'New York','America/Los_Angeles':'Los Angeles','America/Chicago':'Chicago','America/Mexico_City':'Mexico City',
-  'America/Sao_Paulo':'Sao Paulo','America/Argentina/Buenos_Aires':'Buenos Aires','America/Bogota':'Bogota','Australia/Sydney':'Sydney',
-  'Australia/Melbourne':'Melbourne','Asia/Tokyo':'Tokyo','Asia/Bangkok':'Bangkok','Asia/Singapore':'Singapore','Asia/Dubai':'Dubai'};
-function apCityCounts(){ const m=new Map(); for(const e of UPCOMING) if(e.city) m.set(e.city,(m.get(e.city)||0)+1); return m; }
-function apDefaultCity(counts){
-  if(prefs.cities&&prefs.cities[0]) return prefs.cities[0];
-  let tz=''; try{ tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''; }catch(e){}
-  const guess=TZ_CITY[tz]; if(!guess) return '';
-  for(const c of counts.keys()) if(djKey(c)===djKey(guess)) return c;
-  return '';
+// ── SEARCH SUGGESTIONS (home "Where" and "Styles or DJs") ─────────────────────
+// A custom list instead of <datalist>, which most phones never show: Asis typed "Don Diablo" and "Madrid" on
+// mobile and got no hint whether the name existed or was misspelt.
+const apSugg={where:{items:[],i:-1},what:{items:[],i:-1}};
+function apRankMatch(name,q){ const n=sfold(name); if(n.startsWith(q)) return 0; if(n.split(/[^a-z0-9]+/).some(w=>w.startsWith(q))) return 1; return n.includes(q)?2:-1; }
+function apSuggest(kind){
+  const inp=document.getElementById('ap-'+kind), box=document.getElementById('ap-sugg-'+kind); if(!inp||!box) return;
+  const raw=kind==='what'?(inp.value.split(',').pop()||''):inp.value;
+  const q=sfold(raw.trim());
+  const out=[];
+  if(kind==='where'){
+    if(!q){ apSuggHide(kind,true); return; }
+    const counts=apCityCounts(), cc=new Map(); for(const e of UPCOMING) if(e.country) cc.set(e.country,(cc.get(e.country)||0)+1);
+    const add=(name,n,type)=>{ const r=apRankMatch(name,q); if(r>=0) out.push({name,n,type,r}); };
+    for(const [c,n] of cc) add(c,n,'country');
+    for(const [c,n] of counts) add(c,n,'city');
+    out.sort((a,b)=>a.r-b.r||b.n-a.n);
+  } else {
+    if(q.length<1){ apSuggHide(kind,true); return; }
+    for(const s of CANON_STYLES){ const r=apRankMatch(s,q); if(r>=0) out.push({name:s,type:'style',r:r-0.5,n:0}); }
+    for(const x of DJ_INDEX.values()){ const r=apRankMatch(x.name,q); if(r>=0) out.push({name:x.name,n:x.evs.length,type:'dj',r}); }
+    out.sort((a,b)=>a.r-b.r||b.n-a.n);
+  }
+  const st=apSugg[kind]; st.items=out.slice(0,7); st.i=-1;
+  if(!st.items.length){ box.innerHTML=`<div style="padding:10px 12px;color:var(--text-mute);font-size:13px;">No ${kind==='where'?'city or country':'DJ or style'} matches “${esc(raw.trim())}”</div>`; box.hidden=false; return; }
+  box.innerHTML=st.items.map((x,i)=>{
+    const ic=x.type==='dj'?djAvatarHTML(x.name,'sg-av'):(x.type==='style'?'♪':(x.type==='country'?(FLAGS[x.name]||'🌍'):'📍'));
+    const k=x.type==='style'?'Style':x.type==='dj'?nEvents(x.n):x.type==='country'?`Country · ${nEvents(x.n)}`:nEvents(x.n);
+    return `<button type="button" role="option" data-i="${i}" onpointerdown="event.preventDefault()" onclick="apSuggPick('${kind}',${i})"><span class="sg-ic">${ic}</span><span class="sg-nm">${esc(x.name)}</span><span class="sg-k">${esc(k)}</span></button>`;
+  }).join('');
+  box.hidden=false;
 }
+function apSuggPick(kind,i){
+  const x=apSugg[kind].items[i], inp=document.getElementById('ap-'+kind); if(!x||!inp) return;
+  if(kind==='what'){ const parts=inp.value.split(','); parts[parts.length-1]=(parts.length>1?' ':'')+x.name; inp.value=parts.join(','); }
+  else inp.value=x.name;
+  apSuggHide(kind,true);
+  runPlanSearch(true); if(kind==='where') renderCityChips();
+  inp.blur();
+}
+function apSuggHide(kind,now){ const box=document.getElementById('ap-sugg-'+kind); if(!box) return; if(now) box.hidden=true; else setTimeout(()=>{ box.hidden=true; },150); }
+function apSuggKey(e,kind){
+  const box=document.getElementById('ap-sugg-'+kind), st=apSugg[kind];
+  if(e.key==='Escape'){ apSuggHide(kind,true); return; }
+  if(!box||box.hidden||!st.items.length) return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){ e.preventDefault(); st.i=(st.i+(e.key==='ArrowDown'?1:-1)+st.items.length)%st.items.length; box.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('on',i===st.i)); }
+  else if(e.key==='Enter'&&st.i>=0){ e.preventDefault(); apSuggPick(kind,st.i); }
+}
+
+// ── HOME: popular-city chips and "Your DJs, playing soon" ──
+function apCityCounts(){ const m=new Map(); for(const e of UPCOMING) if(e.city) m.set(e.city,(m.get(e.city)||0)+1); return m; }
 function apPickCity(c){ const w=document.getElementById('ap-where'); if(w){ w.value=c; runPlanSearch(false); renderCityChips(); } }
 function renderCityChips(counts){
   const el=document.getElementById('ap-chips'); if(!el) return;
@@ -1866,10 +1955,9 @@ function renderYourDJs(){
 }
 function renderPlanHome(){
   const c=document.getElementById('ap-count'); if(c) c.textContent=`${UPCOMING.length.toLocaleString('en')} events · ${ALL_COUNTRIES.length} countries`;
-  const dl=document.getElementById('ap-cities');
-  if(dl&&!apCitiesFilled&&ALL_CITIES.length){ dl.innerHTML=[...ALL_COUNTRIES,...ALL_CITIES].slice(0,600).map(n=>`<option value="${esc(n)}"></option>`).join(''); apCitiesFilled=true; }
+  // Opens on Anywhere + Any date (agreed with Asis, 2026-12-17): a global view first, like Skyscanner;
+  // the city chips narrow it down in one tap.
   const counts=apCityCounts();
-  const w=document.getElementById('ap-where'); if(w&&!w.value&&!apCitiesFilled2){ w.value=apDefaultCity(counts); apCitiesFilled2=true; }
   runPlanSearch(false);
   renderCityChips(counts);
   renderYourDJs();
@@ -2001,8 +2089,8 @@ function updatePlanBC(){
   if(!show) return;
   const cBtn=document.getElementById('bc-country'), mBtn=document.getElementById('bc-city'), eBtn=document.getElementById('bc-events');
   cBtn.textContent=cityFlow?selCountry:(searchMode==='dj'?'DJs':searchMode==='venue'?'Clubs':'Festivals');
-  mBtn.textContent=cityFlow?(selCity===''?'Other locations':(selCity||'')):(searchMode==='dj'?(selDJ||''):(selVenue||''));
-  mBtn.setAttribute('onclick', cityFlow?'goToCityList()':'goStep(0)');
+  mBtn.textContent=cityFlow?(selCity==='*'?'All cities':selCity===''?'Other locations':(selCity||'')):(searchMode==='dj'?(selDJ||''):(selVenue||''));
+  mBtn.setAttribute('onclick', cityFlow?"setPlanCity('*')":'goStep(0)');
   document.getElementById('bc-sep1').style.display=inEvents?'':'none';
   document.getElementById('bc-sep2').style.display=inEvents?'':'none';
   mBtn.style.display=inEvents?'':'none';
@@ -2030,12 +2118,26 @@ function renderCountries(){
     </button>`;
   }).join('');
 }
+// A country opens straight on all its events; city chips on top narrow it down. Many festivals happen
+// outside the city people know (Arganda del Rey for Mad Cool), so no city step in between (Asis, 2026-12-17).
 function selectCountry(country){
-  selCountry=country; selCity=null;
-  document.getElementById('city-view-label').textContent=`Cities in ${country}`;
+  selCountry=country; selCity='*';
   const cs=document.getElementById('city-search'); if(cs) cs.value='';
-  renderPickerView();
+  renderEventsView(); window.scrollTo(0,0);
   try{ history.pushState({smPlan:1},''); }catch(e){}   // so Back/edge-swipe returns to the country list
+}
+function setPlanCity(city){ selCity=city; renderEventsView(); window.scrollTo(0,0); }
+function renderPlanCities(){
+  const el=document.getElementById('ev-cities'); if(!el) return;
+  if(searchMode!=='city'||!selCountry){ el.style.display='none'; el.innerHTML=''; return; }
+  const counts=new Map();
+  for(const e of UPCOMING) if(e.country===selCountry) counts.set(e.city||'', (counts.get(e.city||'')||0)+1);
+  const total=[...counts.values()].reduce((a,b)=>a+b,0);
+  const cities=[...counts.entries()].filter(([c])=>c).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  if(cities.length<2&&!counts.get('')){ el.style.display='none'; el.innerHTML=''; return; }
+  const btn=(val,label,n)=>`<button type="button" class="${selCity===val?'on':''}" onclick='setPlanCity(${esc(JSON.stringify(val))})'>${esc(label)}<i>${n}</i></button>`;
+  el.innerHTML=btn('*','All cities',total)+cities.map(([c,n])=>btn(c,c,n)).join('')+(counts.get('')?btn('','Other locations',counts.get('')):'');
+  el.style.display='';
 }
 function clearCountry(){ selCountry=null; selCity=null; renderPickerView(); }
 function goToCityList(){ selCity=null; renderPickerView(); }
@@ -2062,8 +2164,16 @@ function renderDJs(){
   const q=(document.getElementById('dj-search')||{value:''}).value.toLowerCase();
   const djs=q ? ALL_DJS.filter(d=>sHas(d,q)).slice(0,150)
               : [...new Set(DJ_MAG_ORDER.map(n=>(DJ_INDEX.get(djKey(n))||{}).name).filter(Boolean))];
-  const hint=!q?`<div style="color:var(--text-mute);font-size:12px;text-align:center;padding:12px 0;">DJ Mag ranking · type to search among ${ALL_DJS.length} DJs</div>`:'';
-  el.innerHTML=djs.map(dj=>{
+  // Typing a city or country also lists the DJs playing there, after the name matches
+  let place=[];
+  if(q.length>=3){
+    const byName=new Set(djs.map(djKey));
+    place=[...DJ_INDEX.values()].filter(x=>!byName.has(djKey(x.name))&&x.evs.some(e=>sHas(e.city||'',q)||sHas(e.country||'',q)))
+      .sort((a,b)=>(magIndex(a.name)<0?9999:magIndex(a.name))-(magIndex(b.name)<0?9999:magIndex(b.name))||b.evs.length-a.evs.length).slice(0,150).map(x=>x.name);
+  }
+  const hint=!q?`<div style="color:var(--text-mute);font-size:12px;text-align:center;padding:12px 0;">DJ Mag ranking · type to search among ${ALL_DJS.length} DJs</div>`
+    :(!djs.length&&!place.length?`<div style="color:var(--text-mute);font-size:13px;padding:14px 0;">No DJ or place matches “${esc(q)}”.</div>`:'');
+  const row=dj=>{
     const k=djKey(dj);
     const evs=djEvents(dj);
     const countries=[...new Set(evs.map(e=>e.country).filter(Boolean))];
@@ -2080,7 +2190,8 @@ function renderDJs(){
       <span class="city-count">${countries.length} countr${countries.length!==1?'ies':'y'}</span>
       <span class="city-arrow">›</span>
     </button>`;
-  }).join('')+hint;
+  };
+  el.innerHTML=djs.map(row).join('')+(place.length?`<div class="list-sub">Playing in places matching “${esc(q)}”</div>`+place.map(row).join(''):'')+hint;
 }
 
 function renderFestList(){
@@ -2088,7 +2199,8 @@ function renderFestList(){
   const q=(document.getElementById('fest-search')||{value:''}).value.toLowerCase();
   const festMap=new Map();
   for(const ev of UPCOMING){ if(!isFest(ev)||festMap.has(ev.name)) continue; festMap.set(ev.name,ev); }
-  const fests=[...festMap.values()].filter(f=>sHas(f.name,q)).sort(byDate);
+  // Typing a city or country lists the festivals there too, not only names that contain it
+  const fests=[...festMap.values()].filter(f=>sHas(f.name,q)||sHas(f.city||'',q)||sHas(f.country||'',q)).sort(byDate);
   const hint=!q?`<div style="color:var(--text-mute);font-size:12px;text-align:center;padding:12px 0;">Upcoming festivals sorted by date</div>`:'';
   el.innerHTML=fests.slice(0,50).map(f=>`<button class="city-btn" onclick='openDetail(${JSON.stringify(f.id)})'>
       <span style="font-size:20px">${FLAGS[f.country]||'🎪'}</span>
@@ -2107,11 +2219,11 @@ function renderVenues(){
   // Only club events from RA or SK-venue sources (not DJ residency/tour events)
   const venueMap=new Map();
   for(const ev of UPCOMING){
-    if(!ev.venue||!isClubNight(ev)) continue;
+    if(!ev.venue||!isClubNight(ev)||/^(tba|tbc|tbd|tba venue|secret location)$/i.test(ev.venue.trim())) continue;
     const v=venueMap.get(ev.venue)||{name:ev.venue,city:ev.city,country:ev.country,count:0};
     v.count++; venueMap.set(ev.venue,v);
   }
-  const venues=[...venueMap.values()].filter(v=>sHas(v.name,q))
+  const venues=[...venueMap.values()].filter(v=>sHas(v.name,q)||sHas(v.city||'',q)||sHas(v.country||'',q))
     .sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name));
   const hint=!q?`<div style="color:var(--text-mute);font-size:12px;text-align:center;padding:12px 0;">Top clubs by event count · type to search</div>`:'';
   el.innerHTML=venues.map(v=>`
@@ -2132,7 +2244,7 @@ function planEvents(){
   if(searchMode==='dj') return selDJ===null?[]:win.filter(e=>e.djs.some(d=>djKey(d)===djKey(selDJ)));
   if(searchMode==='venue') return selVenue===null?[]:win.filter(e=>e.venue===selVenue);
   if(selCountry===null||selCity===null) return [];
-  return win.filter(e=>e.country===selCountry && (selCity===''?!e.city:e.city===selCity));
+  return win.filter(e=>e.country===selCountry && (selCity==='*'||(selCity===''?!e.city:e.city===selCity)));
 }
 // Event list with a month separator ALWAYS carrying the year ("October 2026")
 function renderEventList(el,evs){
@@ -2152,7 +2264,8 @@ function renderEventsView(){
   const up=evs.filter(e=>!isPastEv(e)).length;   // counts never include past events
   document.getElementById('events-label').textContent = searchMode==='dj' ? `${nEvents(up)} with ${selDJ}`
     : searchMode==='venue' ? `${nEvents(up)} · ${selVenue}`
-    : `${nEvents(up)} in ${selCity||'other locations'}`;
+    : `${nEvents(up)} in ${selCity==='*'?selCountry:(selCity||'other locations')}`;
+  renderPlanCities();
   renderEventList(document.getElementById('events-list'), evs);
   currentStep=1;
   document.getElementById('step-city').style.display='none';
@@ -2225,7 +2338,8 @@ function openDetail(id){
   document.getElementById('det-img').src=bestImgHero(ev);
   document.getElementById('det-day').textContent=day;
   document.getElementById('det-mon').textContent=mon;
-  document.getElementById('det-genre').textContent=eventGenre(ev);
+  // Top: what kind of event it is. Bottom (tags): its music styles. Agreed with Asis, 2026-12-17.
+  document.getElementById('det-type').textContent=isFest(ev)?'Festival':isClubNight(ev)?'Club night':'Show';
   document.getElementById('det-name').textContent=ev.name;
   const dleft=days>0?`In ${days} day${days===1?'':'s'}`:days===0?'Today':'Past';
   document.getElementById('det-when').innerHTML=`${esc(dateLong(ev.date))}<small>${dleft}</small>`;
@@ -2234,15 +2348,14 @@ function openDetail(id){
     ? `<a href="https://maps.google.com/?q=${encodeURIComponent(ev.venue+', '+ev.city)}" target="_blank" rel="noopener" style="color:var(--text);text-decoration:none;cursor:pointer;border-bottom:1px solid var(--accent-line);">📍 ${esc(ev.venue)}</a><small>${esc(ev.city||'')}${ev.country?', '+esc(ev.country):''} ${flag}</small>`
     : `${esc(ev.city||'TBA')}<small>${ev.country?esc(ev.country)+' ':''}${flag}</small>`;
   const lu=document.getElementById('det-lineup');
-  lu.innerHTML=ev.djs.length
-    ? ev.djs.map(dj=>`<div class="det-dj" role="button" tabindex="0" onclick='openDJ(${esc(JSON.stringify(dj))})'>${djAvatarHTML(dj,'det-dj-av')}<div class="det-dj-nm">${esc(dj)}</div></div>`).join('')
-    : `<div style="color:var(--text-mute);font-size:13px;">Line-up TBA</div>`;
+  detStyle=''; renderDetLineup(ev);
+  renderDetStyles(ev);
   // Festivals: our line-up shows only the DJs we follow, so say so and link the official line-up
   const site=isFest(ev)?festivalSite(ev):'';
   const oldNote=document.getElementById('det-lineup-note'); if(oldNote) oldNote.remove();
   if(isFest(ev)) lu.insertAdjacentHTML('afterend',`<div class="det-lineup-note" id="det-lineup-note">${ev.djs.length?`${ev.djs.length} artist${ev.djs.length===1?'':'s'} we follow`:'No artists we follow announced yet'}${site?` · <a href="${esc(site)}" target="_blank" rel="noopener">Full line-up ↗</a>`:''}</div>`);
-  // Tags: type chip + up to 3 vibes only (genre is shown in the hero eyebrow)
-  const chips=[isFest(ev)?'Festival':'Club night', ...(ev.vibes||[]).map(v=>v.charAt(0).toUpperCase()+v.slice(1))];
+  // Tags: the music style first, then up to 3 vibes (the event type is shown on top, in the hero)
+  const chips=[eventGenre(ev), ...(ev.vibes||[]).map(v=>v.charAt(0).toUpperCase()+v.slice(1))].filter(Boolean);
   document.getElementById('det-tags').innerHTML=chips.map((t,i)=>`<span class="tag${i===0?' tag-type':''}">${esc(t)}</span>`).join('');
   // Source badge
   const srcLabel={'bandsintown':'Bandsintown','songkick':'Songkick','ra':'Resident Advisor','direct':'Official Site','website':'Website'};
@@ -2278,6 +2391,26 @@ function openDetail(id){
   // push a history entry so the browser Back / edge-swipe CLOSES the detail
   try{ history.pushState({smDetail:1},''); }catch(e){}
 }
+// Festival line-up filtered by style: a festival of 40 DJs is easier to read one style at a time (Asis, 2026-12-17)
+let detStyle='';
+function renderDetLineup(ev){
+  const lu=document.getElementById('det-lineup');
+  const djs=detStyle?ev.djs.filter(dj=>artistGenre(dj)===detStyle):ev.djs;
+  lu.innerHTML=djs.length
+    ? djs.map(dj=>`<div class="det-dj" role="button" tabindex="0" onclick='openDJ(${esc(JSON.stringify(dj))})'>${djAvatarHTML(dj,'det-dj-av')}<div class="det-dj-nm">${esc(dj)}</div></div>`).join('')
+    : `<div style="color:var(--text-mute);font-size:13px;">Line-up TBA</div>`;
+  lu.scrollLeft=0;
+}
+function renderDetStyles(ev){
+  const row=document.getElementById('det-styles-row'), box=document.getElementById('det-styles');
+  const cnt=new Map(); for(const dj of ev.djs){ const g=artistGenre(dj); if(g) cnt.set(g,(cnt.get(g)||0)+1); }
+  if(!isFest(ev)||cnt.size<2){ row.style.display='none'; box.innerHTML=''; return; }
+  const styles=[...cnt.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  box.innerHTML=`<button type="button" class="${detStyle?'':'on'}" onclick="setDetStyle('')">All<i>${ev.djs.length}</i></button>`
+    +styles.map(([g,n])=>`<button type="button" class="${detStyle===g?'on':''}" onclick='setDetStyle(${esc(JSON.stringify(g))})'>${esc(g)}<i>${n}</i></button>`).join('');
+  row.style.display='';
+}
+function setDetStyle(g){ if(!detailEv) return; detStyle=detStyle===g?'':g; renderDetLineup(detailEv); renderDetStyles(detailEv); }
 // Desktop: dim the page behind the right-hand panel while the event detail or a DJ profile is open
 function syncPanelDim(){ const open=document.getElementById('detail').className==='open'||document.getElementById('dj-detail').className==='open'; document.body.classList.toggle('panel-open',open); }
 function closeDetail(){
@@ -2302,13 +2435,28 @@ function shareEvent(){
   }
 }
 // Back / edge-swipe closes the TOP-MOST overlay (whichever was opened last) instead of leaving.
+let swallowPops=0;   // history entries popped by closePanelsOutside(): already closed, nothing more to do
 window.addEventListener('popstate', function(){
+  if(swallowPops>0){ swallowPops--; return; }
   const d=document.getElementById('detail'), j=document.getElementById('dj-detail');
   const dO=d.className==='open', jO=j.className==='open';
   if(dO&&jO){ ((parseInt(d.style.zIndex)||0)>=(parseInt(j.style.zIndex)||0) ? closeDetail() : closeDJ()); return; }
   if(jO){ closeDJ(); return; }
   if(dO){ closeDetail(); return; }
   planBack();   // step back one plan level (country/city/month/events)
+});
+
+// Desktop: a click outside the right-hand panel (on the dimmed page) closes it, like any side sheet.
+// pointerdown, not click: the click that OPENS a panel must not also count as a click outside it.
+document.addEventListener('pointerdown', function(e){
+  if(!document.body.classList.contains('panel-open') || !window.matchMedia('(min-width:900px)').matches) return;
+  if(e.target.closest && e.target.closest('#detail,#dj-detail,#sm-mask,#load-error')) return;
+  const n=(document.getElementById('detail').className==='open'?1:0)+(document.getElementById('dj-detail').className==='open'?1:0);
+  if(!n) return;
+  e.preventDefault();
+  if(document.getElementById('dj-detail').className==='open') closeDJ();
+  if(document.getElementById('detail').className==='open') closeDetail();
+  swallowPops++; try{ history.go(-n); }catch(x){ swallowPops--; }   // drop the entries the panels pushed
 });
 
 // ── DJ PROFILE OVERLAY ──────────────────────────────────────────────────────
@@ -2361,7 +2509,7 @@ function toggleFollowDJ(name){
 function planBack(){
   const planTab=document.getElementById('tab-plan');
   if(!planTab||!planTab.classList.contains('active')) return false;
-  if(currentStep===1){ if(searchMode==='city') goToCityList(); else goStep(0); return true; }
+  if(currentStep===1){ if(searchMode==='city') clearCountry(); else goStep(0); return true; }
   if(searchMode==='city'&&selCountry){ clearCountry(); return true; }   // city list → country list
   return false;                                                         // country list → let it leave the tab
 }

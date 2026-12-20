@@ -1,32 +1,34 @@
 {
   "festivals": {
-    "added": [],
-    "candidates": 151
+    "added": [
+      "Music On Festival"
+    ],
+    "candidates": 33
   },
   "dedupe": {
-    "generated": "2026-12-13T16:54:22.077Z",
+    "generated": "2026-12-20T08:53:15.259Z",
     "likelyErrors": 11,
-    "possibleDoubleHeaders": 130,
-    "ignoredFestival": 565,
+    "possibleDoubleHeaders": 131,
+    "ignoredFestival": 648,
     "fragmentsMerged": 8,
-    "keepersMerged": 686,
-    "rowsDeleted": 1705
+    "keepersMerged": 718,
+    "rowsDeleted": 1775
   },
   "validate": {
-    "generated": "2026-12-13T16:55:59.557Z",
-    "future": 4380,
+    "generated": "2026-12-20T08:54:27.316Z",
+    "future": 4453,
     "cityCanonicalized": 0,
     "cityFromVenue": 0,
     "countryFilled": 0,
     "hubCountryFixed": 0,
     "djListsCleaned": 0,
-    "droppedNoGeo": 70,
+    "droppedNoGeo": 68,
     "droppedDate": 2,
     "droppedLegacyWebsite": 0,
     "blocked": 0,
     "namesakeDropped": 0,
-    "namesakeReview": 245,
-    "dropped": 72,
+    "namesakeReview": 239,
+    "dropped": 70,
     "geoFlags": {
       "hubMismatch": [],
       "hubMismatchCount": 0,
@@ -34,7 +36,7 @@
         {
           "city": "Birmingham",
           "countries": [
-            "United Kingdom (15)",
+            "United Kingdom (14)",
             "United States (1)"
           ]
         },
@@ -49,7 +51,7 @@
           "city": "Saint Martin",
           "countries": [
             "Saint Martin (1)",
-            "Anguilla (1)"
+            "Anguilla (2)"
           ]
         },
         {
@@ -81,33 +83,41 @@
           ]
         },
         {
+          "city": "Cambridge",
+          "countries": [
+            "United Kingdom (3)",
+            "United States (1)"
+          ]
+        },
+        {
           "city": "Santa Fe",
           "countries": [
             "Argentina (1)",
             "United States (1)"
           ]
+        },
+        {
+          "city": "Peterborough",
+          "countries": [
+            "Canada (1)",
+            "United Kingdom (3)"
+          ]
         }
       ],
-      "multiCountryCount": 8
+      "multiCountryCount": 10
     },
     "droppedSamples": [
       {
-        "name": "EDC Thailand 2026",
-        "date": "2026-12-18",
+        "name": "Terminal V Croatia 2027",
+        "date": "2027-07-15",
         "source": "ra",
-        "source_id": "ra_2466189"
+        "source_id": "ra_2537360"
       },
       {
         "name": "Snowbombing 2027",
         "date": "2027-04-05",
         "source": "ra",
         "source_id": "ra_2577505"
-      },
-      {
-        "name": "Tignes Unlimited - Charlotte de Witte",
-        "date": "2027-04-02",
-        "source": "ra",
-        "source_id": "ra_2599460"
       },
       {
         "name": "ALLMusicParties Diciembre 2026",
@@ -152,12 +162,6 @@
         "source_id": "ra_2525398"
       },
       {
-        "name": "Amelie Lens",
-        "date": "2027-04-10",
-        "source": "ra",
-        "source_id": "ra_2594584"
-      },
-      {
         "name": "Wonderworld",
         "date": "2027-03-06",
         "source": "ra",
@@ -182,16 +186,16 @@
         "source_id": "ra_2555803"
       },
       {
+        "name": "3AM PRESENTS: Joseph Capriati",
+        "date": "2027-01-08",
+        "source": "ra",
+        "source_id": "ra_2611431"
+      },
+      {
         "name": "Fort X Festival",
         "date": "2027-09-02",
         "source": "ra",
         "source_id": "ra_2605345"
-      },
-      {
-        "name": "DON'T LET DADY KNOW PERÚ",
-        "date": "2026-12-19",
-        "source": "ra",
-        "source_id": "ra_2570099"
       },
       {
         "name": "Hibernation Festival Andorra",
@@ -210,27 +214,39 @@
         "date": "2027-08-12",
         "source": "ra",
         "source_id": "ra_2320495"
+      },
+      {
+        "name": "Hot Since 82 Año Nuevo en Medellín Polo Club, Punta del Este",
+        "date": "2026-12-31",
+        "source": "ra",
+        "source_id": "ra_2532289"
+      },
+      {
+        "name": "Hot Since 82 - La Fábrica, Córdoba - ALLMusicParties",
+        "date": "2027-01-02",
+        "source": "ra",
+        "source_id": "ra_2528763"
       }
     ]
   },
   "purge": {
-    "generated": "2026-12-13T17:03:06.249Z",
-    "cutoff": "2026-12-05",
+    "generated": "2026-12-20T09:01:59.853Z",
+    "cutoff": "2026-12-12",
     "retentionDays": 8,
-    "deleted": 420,
+    "deleted": 548,
     "orphanSavedEvents": {
       "status": "ok",
-      "found": 1,
-      "deleted": 1
+      "found": 3,
+      "deleted": 3
     }
   },
   "namesake": {
-    "generated": "2026-12-13T16:55:59.557Z",
+    "generated": "2026-12-20T08:54:27.316Z",
     "rules": [],
     "allowListed": 0,
     "droppedCount": 0,
     "dropped": [],
-    "reviewCount": 245,
+    "reviewCount": 239,
     "review": [
       {
         "source_id": "sk_43529602",
@@ -301,6 +317,21 @@
         "country": "Germany",
         "date": "2027-01-09",
         "ticket_url": "https://www.songkick.com/concerts/43567350-stella-at-kapelle-am-urban?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43573878",
+        "name": "HUGEL @ Park Century School",
+        "dj": "Hugel",
+        "venue": "Park Century School",
+        "city": "Culver City",
+        "country": "United States",
+        "date": "2027-02-13",
+        "ticket_url": "https://www.songkick.com/concerts/43573878-50-cent-at-park-century-school?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
@@ -413,32 +444,18 @@
         ]
       },
       {
-        "source_id": "sk_43444137",
-        "name": "Marten Lou @ Hotel Via",
-        "dj": "Marten Lou",
-        "venue": "Hotel Via",
-        "city": "San Francisco",
-        "country": "United States",
-        "date": "2026-12-13",
-        "ticket_url": "https://www.songkick.com/concerts/43444137-marten-lou-at-hotel-via?utm_medium=organic&utm_source=microformat",
+        "source_id": "sk_43580879",
+        "name": "Rossi @ Kulturzentrum Pavillon",
+        "dj": "Rossi.",
+        "venue": "Kulturzentrum Pavillon",
+        "city": "Hannover",
+        "country": "Germany",
+        "date": "2027-12-11",
+        "ticket_url": "https://www.songkick.com/concerts/43580879-krajenski-at-kulturzentrum-pavillon?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
-          "venue name suggests a non-club (church, cabaret, hotel, museum...)"
-        ]
-      },
-      {
-        "source_id": "sk_43459766",
-        "name": "Mozey @ Eddies Haverfordwest",
-        "dj": "Mozey",
-        "venue": "Eddies Haverfordwest",
-        "city": "Haverfordwest",
-        "country": "United Kingdom",
-        "date": "2026-12-18",
-        "ticket_url": "https://www.songkick.com/concerts/43459766-mozey-at-eddies-haverfordwest?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "one-word name (common-name collision risk)",
-          "same DJ listed in another country the next day"
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
         ]
       },
       {

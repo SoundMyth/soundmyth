@@ -2735,5 +2735,15 @@
     "date_raw": "2026-12-20",
     "style": "Indie Dance",
     "discovered": "2026-12-17"
+  },
+  {
+    "ranking": 313,
+    "name": "Music On Festival",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "website": "",
+    "date_raw": "2027-05-01",
+    "style": "Multi-genre",
+    "discovered": "2026-12-20"
   }
 ]

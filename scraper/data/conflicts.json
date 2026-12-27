@@ -1,9 +1,36 @@
 {
-  "generated": "2026-12-20T08:49:55.987Z",
-  "likelyErrors": 11,
+  "generated": "2026-12-27T09:33:31.097Z",
+  "likelyErrors": 13,
   "possibleDoubleHeaders": 131,
-  "ignoredFestival": 648,
+  "ignoredFestival": 707,
   "conflicts": [
+    {
+      "category": "likely-error",
+      "dj": "Todd Terry",
+      "date": "2026-12-27",
+      "a": {
+        "id": 294347,
+        "source_id": "ra_2616306",
+        "name": "STREETrave Festive Soiree",
+        "venue": "Sub Club",
+        "city": "Glasgow",
+        "country": "United Kingdom",
+        "date": "2026-12-27",
+        "source": "ra",
+        "ticket_url": "https://ra.co/events/2616306"
+      },
+      "b": {
+        "id": 291441,
+        "source_id": "sk_43512341",
+        "name": "Todd Terry @ Brewdog Dublin",
+        "venue": "Brewdog Dublin",
+        "city": "Dublin",
+        "country": "Ireland",
+        "date": "2026-12-27",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43512341-todd-terry-at-brewdog-dublin?utm_medium=organic&utm_source=microformat"
+      }
+    },
     {
       "category": "likely-error",
       "dj": "Claptone",
@@ -47,7 +74,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43536836-horse-meat-disco-at-tbd?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 284578,
+        "id": 291074,
         "source_id": "sk_43522876",
         "name": "Horse Meat Disco @ Outernet Live (previously Here at Outernet)",
         "venue": "Outernet Live (previously Here at Outernet)",
@@ -74,7 +101,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43536836-horse-meat-disco-at-tbd?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 284579,
+        "id": 291075,
         "source_id": "sk_43525271",
         "name": "Horse Meat Disco @ The Baltic Market",
         "venue": "The Baltic Market",
@@ -168,6 +195,33 @@
     },
     {
       "category": "likely-error",
+      "dj": "Horse Meat Disco",
+      "date": "2027-01-17",
+      "a": {
+        "id": 294046,
+        "source_id": "ra_2617753",
+        "name": "Horse Meat Disco at Eagle London",
+        "venue": "The Eagle",
+        "city": "London",
+        "country": "United Kingdom",
+        "date": "2027-01-17",
+        "source": "ra",
+        "ticket_url": "https://ra.co/events/2617753"
+      },
+      "b": {
+        "id": 278322,
+        "source_id": "sk_43570411",
+        "name": "Horse Meat Disco @ A.i. Warehouse at Union Market",
+        "venue": "A.i. Warehouse at Union Market",
+        "city": "Washington",
+        "country": "United States",
+        "date": "2027-01-17",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43570411-horse-meat-disco-at-ai-warehouse-at-union-market?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "likely-error",
       "dj": "Oskar med k",
       "date": "2027-02-11",
       "a": {
@@ -209,7 +263,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43517126-a-night-in-texas-at-glazart?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 283716,
+        "id": 290179,
         "source_id": "sk_43551976",
         "name": "Kanine @ Sankey's Manchester",
         "venue": "Sankey's Manchester",
@@ -441,7 +495,7 @@
       "dj": "Ben Hemsley",
       "date": "2026-12-31",
       "a": {
-        "id": 282699,
+        "id": 289110,
         "source_id": "sk_43531201",
         "name": "Ben Hemsley @ Live House",
         "venue": "Live House",
@@ -452,7 +506,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43531201-ben-hemsley-at-live-house?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 282700,
+        "id": 289111,
         "source_id": "sk_43531202",
         "name": "Ben Hemsley @ Liquid Room",
         "venue": "Liquid Room",
@@ -533,7 +587,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43453819-dusky-at-waves-towradgi-beach-hotel?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 285059,
+        "id": 291573,
         "source_id": "sk_43295351",
         "name": "Dusky @ Selinas",
         "venue": "Selinas",
@@ -560,7 +614,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43405524-dusky-at-huskisson-hotel?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 285059,
+        "id": 291573,
         "source_id": "sk_43295351",
         "name": "Dusky @ Selinas",
         "venue": "Selinas",
@@ -668,7 +722,7 @@
         "ticket_url": "https://ra.co/events/2528206"
       },
       "b": {
-        "id": 285059,
+        "id": 291573,
         "source_id": "sk_43295351",
         "name": "Dusky @ Selinas",
         "venue": "Selinas",
@@ -776,7 +830,7 @@
         "ticket_url": "https://ra.co/events/2578955"
       },
       "b": {
-        "id": 284578,
+        "id": 291074,
         "source_id": "sk_43522876",
         "name": "Horse Meat Disco @ Outernet Live (previously Here at Outernet)",
         "venue": "Outernet Live (previously Here at Outernet)",
@@ -803,7 +857,7 @@
         "ticket_url": "https://ra.co/events/2578955"
       },
       "b": {
-        "id": 284579,
+        "id": 291075,
         "source_id": "sk_43525271",
         "name": "Horse Meat Disco @ The Baltic Market",
         "venue": "The Baltic Market",
@@ -819,7 +873,7 @@
       "dj": "Horse Meat Disco",
       "date": "2026-12-31",
       "a": {
-        "id": 284578,
+        "id": 291074,
         "source_id": "sk_43522876",
         "name": "Horse Meat Disco @ Outernet Live (previously Here at Outernet)",
         "venue": "Outernet Live (previously Here at Outernet)",
@@ -830,7 +884,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43522876-crazy-p-at-outernet-live?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 284579,
+        "id": 291075,
         "source_id": "sk_43525271",
         "name": "Horse Meat Disco @ The Baltic Market",
         "venue": "The Baltic Market",
@@ -873,7 +927,7 @@
       "dj": "Lowsteppa",
       "date": "2026-12-31",
       "a": {
-        "id": 282950,
+        "id": 289382,
         "source_id": "sk_43531185",
         "name": "Low Steppa @ OVO Arena",
         "venue": "OVO Arena",
@@ -884,7 +938,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43531185-basement-jaxx-at-ovo-arena?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 282951,
+        "id": 289383,
         "source_id": "sk_43428383",
         "name": "Low Steppa @ Depot Mayfield",
         "venue": "Depot Mayfield",
@@ -1028,33 +1082,6 @@
         "date": "2027-01-01",
         "source": "ra",
         "ticket_url": "https://ra.co/events/2599632"
-      }
-    },
-    {
-      "category": "possible-double-header",
-      "dj": "Richie Hawtin",
-      "date": "2027-01-01",
-      "a": {
-        "id": 198156,
-        "source_id": "sk_43418832",
-        "name": "Richie Hawtin @ Diverbosc",
-        "venue": "Diverbosc",
-        "city": "Cerdanyola Del Valles",
-        "country": "Spain",
-        "date": "2027-01-01",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43418832-richie-hawtin-at-diverbosc?utm_medium=organic&utm_source=microformat"
-      },
-      "b": {
-        "id": 283090,
-        "source_id": "sk_43393349",
-        "name": "Richie Hawtin @ OUTPUT",
-        "venue": "OUTPUT",
-        "city": "Barcelona",
-        "country": "Spain",
-        "date": "2027-01-01",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43393349-richie-hawtin-at-output?utm_medium=organic&utm_source=microformat"
       }
     },
     {
@@ -1356,33 +1383,6 @@
     },
     {
       "category": "possible-double-header",
-      "dj": "Adam Beyer",
-      "date": "2027-01-16",
-      "a": {
-        "id": 254613,
-        "source_id": "ra_2591896",
-        "name": "Resistance - Adam Beyer",
-        "venue": "Club M2 Miami",
-        "city": "Miami",
-        "country": "United States",
-        "date": "2027-01-16",
-        "source": "ra",
-        "ticket_url": "https://ra.co/events/2591896"
-      },
-      "b": {
-        "id": 251334,
-        "source_id": "sk_43551820",
-        "name": "Adam Beyer @ M2 Miami",
-        "venue": "M2 Miami",
-        "city": "Miami Beach",
-        "country": "United States",
-        "date": "2027-01-16",
-        "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43551820-adam-beyer-at-m2-miami?utm_medium=organic&utm_source=microformat"
-      }
-    },
-    {
-      "category": "possible-double-header",
       "dj": "Joyhauser",
       "date": "2027-01-17",
       "a": {
@@ -1626,6 +1626,33 @@
     },
     {
       "category": "possible-double-header",
+      "dj": "Marsolo",
+      "date": "2027-01-29",
+      "a": {
+        "id": 293709,
+        "source_id": "ra_2615911",
+        "name": "Marsolo",
+        "venue": "Howler",
+        "city": "Melbourne",
+        "country": "Australia",
+        "date": "2027-01-29",
+        "source": "ra",
+        "ticket_url": "https://ra.co/events/2615911"
+      },
+      "b": {
+        "id": 277993,
+        "source_id": "sk_43567983",
+        "name": "Marsolo @ Howler",
+        "venue": "Howler",
+        "city": "Brunswick",
+        "country": "Australia",
+        "date": "2027-01-29",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43567983-marsolo-at-howler?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
       "dj": "Rossi.",
       "date": "2027-01-29",
       "a": {
@@ -1721,7 +1748,7 @@
         "ticket_url": "https://ra.co/events/2600888"
       },
       "b": {
-        "id": 284784,
+        "id": 291287,
         "source_id": "sk_43585924",
         "name": "DJ Minx @ Zeyzey Miami",
         "venue": "Zeyzey Miami",
@@ -2115,7 +2142,7 @@
       "dj": "Egyptian Lover",
       "date": "2027-02-12",
       "a": {
-        "id": 287871,
+        "id": 294508,
         "source_id": "ra_2500900",
         "name": "The Egyptian Lover (Live)",
         "venue": "The Jazz Cafe",
@@ -2142,7 +2169,7 @@
       "dj": "Egyptian Lover",
       "date": "2027-02-12",
       "a": {
-        "id": 287871,
+        "id": 294508,
         "source_id": "ra_2500900",
         "name": "The Egyptian Lover (Live)",
         "venue": "The Jazz Cafe",
@@ -2153,7 +2180,7 @@
         "ticket_url": "https://ra.co/events/2500900"
       },
       "b": {
-        "id": 285076,
+        "id": 291590,
         "source_id": "sk_43494103",
         "name": "The Egyptian Lover @ The Jazz Cafe",
         "venue": "The Jazz Cafe",
@@ -2169,15 +2196,15 @@
       "dj": "Ely Oaks",
       "date": "2027-02-12",
       "a": {
-        "id": 256375,
-        "source_id": "ra_2546220",
-        "name": "Ely Oaks",
+        "id": 287891,
+        "source_id": "ra_2610852",
+        "name": "Ely Oaks - North America Tour",
         "venue": "The Independent",
         "city": "San Francisco/Oakland",
         "country": "United States",
         "date": "2027-02-12",
         "source": "ra",
-        "ticket_url": "https://ra.co/events/2546220"
+        "ticket_url": "https://ra.co/events/2610852"
       },
       "b": {
         "id": 204115,
@@ -2196,15 +2223,15 @@
       "dj": "Ely Oaks",
       "date": "2027-02-12",
       "a": {
-        "id": 287891,
-        "source_id": "ra_2610852",
-        "name": "Ely Oaks - North America Tour",
+        "id": 294530,
+        "source_id": "ra_2546220",
+        "name": "Ely Oaks",
         "venue": "The Independent",
         "city": "San Francisco/Oakland",
         "country": "United States",
         "date": "2027-02-12",
         "source": "ra",
-        "ticket_url": "https://ra.co/events/2610852"
+        "ticket_url": "https://ra.co/events/2546220"
       },
       "b": {
         "id": 204115,
@@ -2369,7 +2396,7 @@
         "ticket_url": "https://ra.co/events/2607616"
       },
       "b": {
-        "id": 282858,
+        "id": 289289,
         "source_id": "sk_43542060",
         "name": "Tiga @ It'll Do",
         "venue": "It'll Do",
@@ -2504,7 +2531,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43545109-kream-at-level-one?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 282774,
+        "id": 289198,
         "source_id": "sk_43474201",
         "name": "KREAM @ Level 1, Cannonball Arts",
         "venue": "Level 1, Cannonball Arts",
@@ -2736,15 +2763,15 @@
       "dj": "Ely Oaks",
       "date": "2027-02-20",
       "a": {
-        "id": 256376,
-        "source_id": "ra_2552338",
-        "name": "Ely Oaks",
+        "id": 287895,
+        "source_id": "ra_2610867",
+        "name": "Ely Oaks - North America Tour",
         "venue": "The Fruit",
         "city": "North Carolina",
         "country": "United States",
         "date": "2027-02-20",
         "source": "ra",
-        "ticket_url": "https://ra.co/events/2552338"
+        "ticket_url": "https://ra.co/events/2610867"
       },
       "b": {
         "id": 204118,
@@ -2763,15 +2790,15 @@
       "dj": "Ely Oaks",
       "date": "2027-02-20",
       "a": {
-        "id": 287895,
-        "source_id": "ra_2610867",
-        "name": "Ely Oaks - North America Tour",
+        "id": 294534,
+        "source_id": "ra_2552338",
+        "name": "Ely Oaks",
         "venue": "The Fruit",
         "city": "North Carolina",
         "country": "United States",
         "date": "2027-02-20",
         "source": "ra",
-        "ticket_url": "https://ra.co/events/2610867"
+        "ticket_url": "https://ra.co/events/2552338"
       },
       "b": {
         "id": 204118,
@@ -2898,15 +2925,15 @@
       "dj": "Ely Oaks",
       "date": "2027-02-26",
       "a": {
-        "id": 256377,
-        "source_id": "ra_2587401",
-        "name": "Ely Oaks inside Dprtmnt",
+        "id": 287898,
+        "source_id": "ra_2610879",
+        "name": "Ely Oaks - North America Tour",
         "venue": "Dprtmnt",
         "city": "Ontario",
         "country": "Canada",
         "date": "2027-02-26",
         "source": "ra",
-        "ticket_url": "https://ra.co/events/2587401"
+        "ticket_url": "https://ra.co/events/2610879"
       },
       "b": {
         "id": 204119,
@@ -2925,15 +2952,15 @@
       "dj": "Ely Oaks",
       "date": "2027-02-26",
       "a": {
-        "id": 287898,
-        "source_id": "ra_2610879",
-        "name": "Ely Oaks - North America Tour",
+        "id": 294535,
+        "source_id": "ra_2587401",
+        "name": "Ely Oaks inside Dprtmnt",
         "venue": "Dprtmnt",
         "city": "Ontario",
         "country": "Canada",
         "date": "2027-02-26",
         "source": "ra",
-        "ticket_url": "https://ra.co/events/2610879"
+        "ticket_url": "https://ra.co/events/2587401"
       },
       "b": {
         "id": 204119,
@@ -3233,7 +3260,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43570608-dennis-quin-at-void?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 284558,
+        "id": 291052,
         "source_id": "sk_43574593",
         "name": "Dennis Quin @ The Warehouse",
         "venue": "The Warehouse",
@@ -3341,7 +3368,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43502056-john-summit-at-big-sky-events-arena?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 281988,
+        "id": 288372,
         "source_id": "sk_43526693",
         "name": "John Summit @ Big Sky Events Arena",
         "venue": "Big Sky Events Arena",
@@ -3503,7 +3530,7 @@
         "ticket_url": "https://www.songkick.com/concerts/43543488-marsh-at-origin-boutique-nightclub?utm_medium=organic&utm_source=microformat"
       },
       "b": {
-        "id": 282994,
+        "id": 289428,
         "source_id": "sk_43522004",
         "name": "Marsh @ Origin",
         "venue": "Origin",
@@ -3559,13 +3586,40 @@
       "b": {
         "id": 284644,
         "source_id": "sk_43579037",
-        "name": "Oskar med k @ Shed a at Pier 48",
-        "venue": "Shed a at Pier 48",
+        "name": "Oskar med k @ Pier 48",
+        "venue": "Pier 48",
         "city": "San Francisco",
         "country": "United States",
         "date": "2027-04-03",
         "source": "songkick",
-        "ticket_url": "https://www.songkick.com/concerts/43579037-jigitz-at-shed-a-at-pier-48?utm_medium=organic&utm_source=microformat"
+        "ticket_url": "https://www.songkick.com/concerts/43579037-jigitz-at-pier-48?utm_medium=organic&utm_source=microformat"
+      }
+    },
+    {
+      "category": "possible-double-header",
+      "dj": "Todd Terry",
+      "date": "2027-04-03",
+      "a": {
+        "id": 291452,
+        "source_id": "sk_43567967",
+        "name": "Todd Terry @ White Bay Power Station",
+        "venue": "White Bay Power Station",
+        "city": "Sydney",
+        "country": "Australia",
+        "date": "2027-04-03",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43567967-testament-at-white-bay-power-station?utm_medium=organic&utm_source=microformat"
+      },
+      "b": {
+        "id": 291453,
+        "source_id": "sk_43588065",
+        "name": "Todd Terry @ Superordinary",
+        "venue": "Superordinary",
+        "city": "Hamilton",
+        "country": "Australia",
+        "date": "2027-04-03",
+        "source": "songkick",
+        "ticket_url": "https://www.songkick.com/concerts/43588065-sandy-rivera-at-superordinary?utm_medium=organic&utm_source=microformat"
       }
     },
     {

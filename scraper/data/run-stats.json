@@ -1,34 +1,32 @@
 {
   "festivals": {
-    "added": [
-      "Music On Festival"
-    ],
-    "candidates": 33
+    "added": [],
+    "candidates": 57
   },
   "dedupe": {
-    "generated": "2026-12-20T08:53:15.259Z",
-    "likelyErrors": 11,
+    "generated": "2026-12-27T09:37:08.893Z",
+    "likelyErrors": 13,
     "possibleDoubleHeaders": 131,
-    "ignoredFestival": 648,
+    "ignoredFestival": 707,
     "fragmentsMerged": 8,
-    "keepersMerged": 718,
-    "rowsDeleted": 1775
+    "keepersMerged": 760,
+    "rowsDeleted": 1930
   },
   "validate": {
-    "generated": "2026-12-20T08:54:27.316Z",
-    "future": 4453,
+    "generated": "2026-12-27T09:38:03.246Z",
+    "future": 4574,
     "cityCanonicalized": 0,
     "cityFromVenue": 0,
     "countryFilled": 0,
     "hubCountryFixed": 0,
     "djListsCleaned": 0,
-    "droppedNoGeo": 68,
+    "droppedNoGeo": 67,
     "droppedDate": 2,
     "droppedLegacyWebsite": 0,
     "blocked": 0,
     "namesakeDropped": 0,
     "namesakeReview": 239,
-    "dropped": 70,
+    "dropped": 69,
     "geoFlags": {
       "hubMismatch": [],
       "hubMismatchCount": 0,
@@ -36,7 +34,7 @@
         {
           "city": "Birmingham",
           "countries": [
-            "United Kingdom (14)",
+            "United Kingdom (15)",
             "United States (1)"
           ]
         },
@@ -57,7 +55,7 @@
         {
           "city": "Hamilton",
           "countries": [
-            "Australia (2)",
+            "Australia (3)",
             "Canada (1)"
           ]
         },
@@ -76,20 +74,6 @@
           ]
         },
         {
-          "city": "Hesse",
-          "countries": [
-            "Australia (1)",
-            "Germany (10)"
-          ]
-        },
-        {
-          "city": "Cambridge",
-          "countries": [
-            "United Kingdom (3)",
-            "United States (1)"
-          ]
-        },
-        {
           "city": "Santa Fe",
           "countries": [
             "Argentina (1)",
@@ -102,9 +86,16 @@
             "Canada (1)",
             "United Kingdom (3)"
           ]
+        },
+        {
+          "city": "Hesse",
+          "countries": [
+            "Germany (15)",
+            "Australia (1)"
+          ]
         }
       ],
-      "multiCountryCount": 10
+      "multiCountryCount": 9
     },
     "droppedSamples": [
       {
@@ -118,12 +109,6 @@
         "date": "2027-04-05",
         "source": "ra",
         "source_id": "ra_2577505"
-      },
-      {
-        "name": "ALLMusicParties Diciembre 2026",
-        "date": "2026-12-21",
-        "source": "ra",
-        "source_id": "ra_2579530"
       },
       {
         "name": "Vintage Culture en P12 Jurerê",
@@ -144,10 +129,10 @@
         "source_id": "ra_2569974"
       },
       {
-        "name": "Solomun en Open Park, Punta del Este",
-        "date": "2026-12-29",
+        "name": "Hide&Seek 2027",
+        "date": "2027-07-30",
         "source": "ra",
-        "source_id": "ra_2602166"
+        "source_id": "ra_2614680"
       },
       {
         "name": "Solomun en el Teatro Griego Frank Romero Day, Mendoza",
@@ -162,22 +147,22 @@
         "source_id": "ra_2525398"
       },
       {
+        "name": "ÁNIMA presents Hugel",
+        "date": "2027-03-25",
+        "source": "ra",
+        "source_id": "ra_2617153"
+      },
+      {
         "name": "Wonderworld",
         "date": "2027-03-06",
         "source": "ra",
         "source_id": "ra_2598050"
       },
       {
-        "name": "Marco Carola B2B Dennis Cruz - Open Park, Punta del Este - ALLMusicParties",
-        "date": "2027-01-02",
+        "name": "EXE WINTER FESTIVAL at BANSKO 2027",
+        "date": "2027-03-19",
         "source": "ra",
-        "source_id": "ra_2489895"
-      },
-      {
-        "name": "Miss Monique y Juan Hansen - Open Park, Punta del Este - ALLMusicParties",
-        "date": "2027-01-04",
-        "source": "ra",
-        "source_id": "ra_2602189"
+        "source_id": "ra_2613946"
       },
       {
         "name": "THE 5TH ELEMENT FESTIVAL",
@@ -198,6 +183,12 @@
         "source_id": "ra_2605345"
       },
       {
+        "name": "SIGNAL FESTIVAL [Pyramide Takeover]",
+        "date": "2027-03-05",
+        "source": "ra",
+        "source_id": "ra_2608566"
+      },
+      {
         "name": "Hibernation Festival Andorra",
         "date": "2027-03-19",
         "source": "ra",
@@ -216,32 +207,32 @@
         "source_id": "ra_2320495"
       },
       {
-        "name": "Hot Since 82 Año Nuevo en Medellín Polo Club, Punta del Este",
-        "date": "2026-12-31",
-        "source": "ra",
-        "source_id": "ra_2532289"
-      },
-      {
         "name": "Hot Since 82 - La Fábrica, Córdoba - ALLMusicParties",
         "date": "2027-01-02",
         "source": "ra",
         "source_id": "ra_2528763"
+      },
+      {
+        "name": "Adriatique x Arcana en Museo Atchugarry, Punta del Este",
+        "date": "2027-01-03",
+        "source": "ra",
+        "source_id": "ra_2602183"
       }
     ]
   },
   "purge": {
-    "generated": "2026-12-20T09:01:59.853Z",
-    "cutoff": "2026-12-12",
+    "generated": "2026-12-27T09:44:35.538Z",
+    "cutoff": "2026-12-19",
     "retentionDays": 8,
-    "deleted": 548,
+    "deleted": 462,
     "orphanSavedEvents": {
       "status": "ok",
-      "found": 3,
-      "deleted": 3
+      "found": 0,
+      "deleted": 0
     }
   },
   "namesake": {
-    "generated": "2026-12-20T08:54:27.316Z",
+    "generated": "2026-12-27T09:38:03.247Z",
     "rules": [],
     "allowListed": 0,
     "droppedCount": 0,
@@ -317,6 +308,21 @@
         "country": "Germany",
         "date": "2027-01-09",
         "ticket_url": "https://www.songkick.com/concerts/43567350-stella-at-kapelle-am-urban?utm_medium=organic&utm_source=microformat",
+        "reasons": [
+          "no other known DJ plays this venue",
+          "venue name suggests a non-club (church, cabaret, hotel, museum...)",
+          "one-word name (common-name collision risk)"
+        ]
+      },
+      {
+        "source_id": "sk_43587721",
+        "name": "Magda @ George Tavern",
+        "dj": "Magda",
+        "venue": "George Tavern",
+        "city": "London",
+        "country": "United Kingdom",
+        "date": "2027-01-28",
+        "ticket_url": "https://www.songkick.com/concerts/43587721-scuttlers-at-george-tavern?utm_medium=organic&utm_source=microformat",
         "reasons": [
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
@@ -456,21 +462,6 @@
           "no other known DJ plays this venue",
           "venue name suggests a non-club (church, cabaret, hotel, museum...)",
           "one-word name (common-name collision risk)"
-        ]
-      },
-      {
-        "source_id": "sk_43509086",
-        "name": "Maddix @ Sonik Arena",
-        "dj": "Maddix",
-        "venue": "Sonik Arena",
-        "city": "Thessaloniki",
-        "country": "Greece",
-        "date": "2026-12-25",
-        "ticket_url": "https://www.songkick.com/concerts/43509086-maddix-at-sonik-arena?utm_medium=organic&utm_source=microformat",
-        "reasons": [
-          "no other known DJ plays this venue",
-          "one-word name (common-name collision risk)",
-          "same DJ listed in another country the next day"
         ]
       }
     ]
